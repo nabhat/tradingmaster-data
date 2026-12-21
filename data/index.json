@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "latest_market_date": "2026-12-18",
+  "generated_at_utc": "2026-12-21T11:11:59.774606+00:00",
+  "universe": "nifty50",
+  "model": "NeoQuasar/Kronos-base",
+  "pred_len": 5,
+  "summary": {
+    "total_stocks": 50,
+    "bullish_count": 15,
+    "bearish_count": 35,
+    "avg_pred_return_pct": -3.44,
+    "top_gainers": [
+      "TMPV",
+      "TATASTEEL",
+      "RELIANCE",
+      "COALINDIA",
+      "ONGC"
+    ],
+    "top_losers": [
+      "ETERNAL",
+      "KOTAKBANK",
+      "BSE",
+      "TECHM",
+      "ICICIBANK"
+    ]
+  },
+  "latest_path": "data/latest.json",
+  "history_count": 1,
+  "history_dates": [
+    "2026-12-18"
+  ]
+}

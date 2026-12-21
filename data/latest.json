@@ -1,0 +1,2286 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-21T11:11:59.774606+00:00",
+  "last_market_date": "2026-12-18",
+  "universe": "nifty50",
+  "model": "NeoQuasar/Kronos-base",
+  "pred_len": 5,
+  "elapsed_seconds": 54.52,
+  "devices": [
+    "cuda:0",
+    "cuda:1"
+  ],
+  "summary": {
+    "total_stocks": 50,
+    "bullish_count": 15,
+    "bearish_count": 35,
+    "avg_pred_return_pct": -3.44,
+    "top_gainers": [
+      "TMPV",
+      "TATASTEEL",
+      "RELIANCE",
+      "COALINDIA",
+      "ONGC"
+    ],
+    "top_losers": [
+      "ETERNAL",
+      "KOTAKBANK",
+      "BSE",
+      "TECHM",
+      "ICICIBANK"
+    ]
+  },
+  "results": [
+    {
+      "symbol": "TMPV",
+      "name": "TATA MOTORS PASS VEH LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 257.1,
+      "pred_end_close": 283.54,
+      "pred_return_pct": 10.28,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 255.52,
+          "high": 258.33,
+          "low": 252.87,
+          "close": 255.42
+        },
+        {
+          "date": "2026-12-22",
+          "open": 258.69,
+          "high": 264.51,
+          "low": 251.78,
+          "close": 255.75
+        },
+        {
+          "date": "2026-12-23",
+          "open": 264.12,
+          "high": 277.45,
+          "low": 252.89,
+          "close": 268.31
+        },
+        {
+          "date": "2026-12-24",
+          "open": 256.7,
+          "high": 291.46,
+          "low": 224.27,
+          "close": 271.87
+        },
+        {
+          "date": "2026-12-25",
+          "open": 258.05,
+          "high": 293.34,
+          "low": 256.84,
+          "close": 283.54
+        }
+      ]
+    },
+    {
+      "symbol": "TATASTEEL",
+      "name": "TATA STEEL LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 163.04,
+      "pred_end_close": 177.22,
+      "pred_return_pct": 8.7,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 161.31,
+          "high": 168.2,
+          "low": 159.7,
+          "close": 164.51
+        },
+        {
+          "date": "2026-12-22",
+          "open": 162.22,
+          "high": 168.48,
+          "low": 159.63,
+          "close": 166.03
+        },
+        {
+          "date": "2026-12-23",
+          "open": 167.69,
+          "high": 170.85,
+          "low": 165.46,
+          "close": 168.26
+        },
+        {
+          "date": "2026-12-24",
+          "open": 169.04,
+          "high": 173.41,
+          "low": 169.65,
+          "close": 173.73
+        },
+        {
+          "date": "2026-12-25",
+          "open": 174.85,
+          "high": 179.97,
+          "low": 173.02,
+          "close": 177.22
+        }
+      ]
+    },
+    {
+      "symbol": "RELIANCE",
+      "name": "RELIANCE INDUSTRIES LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 1246.0,
+      "pred_end_close": 1325.07,
+      "pred_return_pct": 6.35,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 1243.47,
+          "high": 1294.25,
+          "low": 1219.86,
+          "close": 1264.41
+        },
+        {
+          "date": "2026-12-22",
+          "open": 1269.99,
+          "high": 1303.58,
+          "low": 1256.5,
+          "close": 1286.34
+        },
+        {
+          "date": "2026-12-23",
+          "open": 1280.14,
+          "high": 1322.2,
+          "low": 1258.55,
+          "close": 1311.17
+        },
+        {
+          "date": "2026-12-24",
+          "open": 1297.28,
+          "high": 1334.49,
+          "low": 1257.58,
+          "close": 1314.89
+        },
+        {
+          "date": "2026-12-25",
+          "open": 1301.89,
+          "high": 1339.6,
+          "low": 1278.82,
+          "close": 1325.07
+        }
+      ]
+    },
+    {
+      "symbol": "COALINDIA",
+      "name": "COAL INDIA LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 388.15,
+      "pred_end_close": 406.56,
+      "pred_return_pct": 4.74,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 383.25,
+          "high": 398.74,
+          "low": 372.09,
+          "close": 392.74
+        },
+        {
+          "date": "2026-12-22",
+          "open": 389.46,
+          "high": 403.77,
+          "low": 382.76,
+          "close": 393.85
+        },
+        {
+          "date": "2026-12-23",
+          "open": 392.15,
+          "high": 402.16,
+          "low": 386.72,
+          "close": 396.63
+        },
+        {
+          "date": "2026-12-24",
+          "open": 400.49,
+          "high": 413.23,
+          "low": 395.78,
+          "close": 405.63
+        },
+        {
+          "date": "2026-12-25",
+          "open": 406.56,
+          "high": 413.1,
+          "low": 401.0,
+          "close": 406.56
+        }
+      ]
+    },
+    {
+      "symbol": "ONGC",
+      "name": "OIL AND NATURAL GAS CORP.",
+      "last_market_date": "2026-12-18",
+      "last_close": 217.0,
+      "pred_end_close": 225.0,
+      "pred_return_pct": 3.69,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 217.48,
+          "high": 219.19,
+          "low": 215.56,
+          "close": 217.22
+        },
+        {
+          "date": "2026-12-22",
+          "open": 218.47,
+          "high": 221.18,
+          "low": 216.64,
+          "close": 219.48
+        },
+        {
+          "date": "2026-12-23",
+          "open": 219.09,
+          "high": 224.54,
+          "low": 217.57,
+          "close": 222.4
+        },
+        {
+          "date": "2026-12-24",
+          "open": 222.35,
+          "high": 226.13,
+          "low": 219.39,
+          "close": 223.42
+        },
+        {
+          "date": "2026-12-25",
+          "open": 224.78,
+          "high": 228.12,
+          "low": 221.78,
+          "close": 225.0
+        }
+      ]
+    },
+    {
+      "symbol": "JIOFIN",
+      "name": "JIO FIN SERVICES LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 210.12,
+      "pred_end_close": 216.9,
+      "pred_return_pct": 3.22,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 211.33,
+          "high": 213.87,
+          "low": 208.43,
+          "close": 211.06
+        },
+        {
+          "date": "2026-12-22",
+          "open": 211.15,
+          "high": 214.99,
+          "low": 207.55,
+          "close": 212.61
+        },
+        {
+          "date": "2026-12-23",
+          "open": 213.4,
+          "high": 215.45,
+          "low": 210.85,
+          "close": 212.91
+        },
+        {
+          "date": "2026-12-24",
+          "open": 213.82,
+          "high": 215.9,
+          "low": 211.53,
+          "close": 213.57
+        },
+        {
+          "date": "2026-12-25",
+          "open": 212.63,
+          "high": 218.37,
+          "low": 204.92,
+          "close": 216.9
+        }
+      ]
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "name": "ASIAN PAINTS LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 2536.7,
+      "pred_end_close": 2595.94,
+      "pred_return_pct": 2.34,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 2516.64,
+          "high": 2580.56,
+          "low": 2499.19,
+          "close": 2547.27
+        },
+        {
+          "date": "2026-12-22",
+          "open": 2553.88,
+          "high": 2574.54,
+          "low": 2534.18,
+          "close": 2551.66
+        },
+        {
+          "date": "2026-12-23",
+          "open": 2553.68,
+          "high": 2617.53,
+          "low": 2534.05,
+          "close": 2583.76
+        },
+        {
+          "date": "2026-12-24",
+          "open": 2581.25,
+          "high": 2607.84,
+          "low": 2550.95,
+          "close": 2580.28
+        },
+        {
+          "date": "2026-12-25",
+          "open": 2588.69,
+          "high": 2636.13,
+          "low": 2558.35,
+          "close": 2595.94
+        }
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "name": "INFOSYS LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 1098.9,
+      "pred_end_close": 1116.25,
+      "pred_return_pct": 1.58,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 1104.48,
+          "high": 1110.79,
+          "low": 1091.88,
+          "close": 1097.46
+        },
+        {
+          "date": "2026-12-22",
+          "open": 1106.81,
+          "high": 1108.74,
+          "low": 1089.85,
+          "close": 1085.86
+        },
+        {
+          "date": "2026-12-23",
+          "open": 1093.39,
+          "high": 1112.59,
+          "low": 1071.39,
+          "close": 1095.87
+        },
+        {
+          "date": "2026-12-24",
+          "open": 1093.42,
+          "high": 1146.21,
+          "low": 1054.92,
+          "close": 1105.8
+        },
+        {
+          "date": "2026-12-25",
+          "open": 1101.88,
+          "high": 1141.01,
+          "low": 1083.75,
+          "close": 1116.25
+        }
+      ]
+    },
+    {
+      "symbol": "MARUTI",
+      "name": "MARUTI SUZUKI INDIA LTD.",
+      "last_market_date": "2026-12-18",
+      "last_close": 13576.0,
+      "pred_end_close": 13784.41,
+      "pred_return_pct": 1.54,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 13423.92,
+          "high": 13728.37,
+          "low": 13368.54,
+          "close": 13493.32
+        },
+        {
+          "date": "2026-12-22",
+          "open": 13500.11,
+          "high": 13735.4,
+          "low": 13408.78,
+          "close": 13623.32
+        },
+        {
+          "date": "2026-12-23",
+          "open": 13374.25,
+          "high": 13871.9,
+          "low": 13087.72,
+          "close": 13584.92
+        },
+        {
+          "date": "2026-12-24",
+          "open": 13651.27,
+          "high": 13810.36,
+          "low": 13494.16,
+          "close": 13653.93
+        },
+        {
+          "date": "2026-12-25",
+          "open": 13690.93,
+          "high": 14009.36,
+          "low": 13533.85,
+          "close": 13784.41
+        }
+      ]
+    },
+    {
+      "symbol": "NTPC",
+      "name": "NTPC LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 322.55,
+      "pred_end_close": 327.26,
+      "pred_return_pct": 1.46,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 323.07,
+          "high": 325.79,
+          "low": 319.37,
+          "close": 321.75
+        },
+        {
+          "date": "2026-12-22",
+          "open": 323.77,
+          "high": 328.45,
+          "low": 321.81,
+          "close": 326.03
+        },
+        {
+          "date": "2026-12-23",
+          "open": 325.52,
+          "high": 334.64,
+          "low": 321.53,
+          "close": 326.19
+        },
+        {
+          "date": "2026-12-24",
+          "open": 326.14,
+          "high": 330.59,
+          "low": 322.07,
+          "close": 326.16
+        },
+        {
+          "date": "2026-12-25",
+          "open": 325.49,
+          "high": 332.72,
+          "low": 322.06,
+          "close": 327.26
+        }
+      ]
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "name": "SHRIRAM FINANCE LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 889.0,
+      "pred_end_close": 900.53,
+      "pred_return_pct": 1.3,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 866.83,
+          "high": 876.34,
+          "low": 848.01,
+          "close": 856.37
+        },
+        {
+          "date": "2026-12-22",
+          "open": 857.26,
+          "high": 889.38,
+          "low": 849.89,
+          "close": 875.22
+        },
+        {
+          "date": "2026-12-23",
+          "open": 878.09,
+          "high": 894.97,
+          "low": 868.63,
+          "close": 885.37
+        },
+        {
+          "date": "2026-12-24",
+          "open": 884.8,
+          "high": 915.69,
+          "low": 872.97,
+          "close": 898.11
+        },
+        {
+          "date": "2026-12-25",
+          "open": 878.52,
+          "high": 921.51,
+          "low": 841.24,
+          "close": 900.53
+        }
+      ]
+    },
+    {
+      "symbol": "ADANIENT",
+      "name": "ADANI ENTERPRISES LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 2385.8,
+      "pred_end_close": 2415.7,
+      "pred_return_pct": 1.25,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 2412.76,
+          "high": 2428.37,
+          "low": 2358.19,
+          "close": 2371.36
+        },
+        {
+          "date": "2026-12-22",
+          "open": 2388.09,
+          "high": 2431.38,
+          "low": 2360.56,
+          "close": 2392.27
+        },
+        {
+          "date": "2026-12-23",
+          "open": 2396.12,
+          "high": 2446.26,
+          "low": 2368.67,
+          "close": 2403.39
+        },
+        {
+          "date": "2026-12-24",
+          "open": 2421.57,
+          "high": 2449.47,
+          "low": 2380.48,
+          "close": 2404.97
+        },
+        {
+          "date": "2026-12-25",
+          "open": 2405.79,
+          "high": 2469.01,
+          "low": 2338.37,
+          "close": 2415.7
+        }
+      ]
+    },
+    {
+      "symbol": "HDFCLIFE",
+      "name": "HDFC LIFE INS CO LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 596.7,
+      "pred_end_close": 603.51,
+      "pred_return_pct": 1.14,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 597.43,
+          "high": 604.21,
+          "low": 577.44,
+          "close": 593.97
+        },
+        {
+          "date": "2026-12-22",
+          "open": 578.7,
+          "high": 599.23,
+          "low": 565.44,
+          "close": 584.36
+        },
+        {
+          "date": "2026-12-23",
+          "open": 581.22,
+          "high": 601.36,
+          "low": 564.52,
+          "close": 587.25
+        },
+        {
+          "date": "2026-12-24",
+          "open": 591.07,
+          "high": 608.71,
+          "low": 583.46,
+          "close": 597.94
+        },
+        {
+          "date": "2026-12-25",
+          "open": 606.24,
+          "high": 620.2,
+          "low": 594.16,
+          "close": 603.51
+        }
+      ]
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "name": "BAJAJ FINSERV LTD.",
+      "last_market_date": "2026-12-18",
+      "last_close": 1860.1,
+      "pred_end_close": 1873.39,
+      "pred_return_pct": 0.71,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 1848.84,
+          "high": 1874.09,
+          "low": 1828.59,
+          "close": 1852.91
+        },
+        {
+          "date": "2026-12-22",
+          "open": 1855.52,
+          "high": 1867.5,
+          "low": 1837.48,
+          "close": 1852.05
+        },
+        {
+          "date": "2026-12-23",
+          "open": 1862.06,
+          "high": 1887.43,
+          "low": 1856.09,
+          "close": 1880.03
+        },
+        {
+          "date": "2026-12-24",
+          "open": 1882.62,
+          "high": 1903.89,
+          "low": 1863.89,
+          "close": 1875.46
+        },
+        {
+          "date": "2026-12-25",
+          "open": 1873.5,
+          "high": 1897.8,
+          "low": 1855.17,
+          "close": 1873.39
+        }
+      ]
+    },
+    {
+      "symbol": "POWERGRID",
+      "name": "POWER GRID CORP. LTD.",
+      "last_market_date": "2026-12-18",
+      "last_close": 266.4,
+      "pred_end_close": 266.93,
+      "pred_return_pct": 0.2,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 265.2,
+          "high": 270.66,
+          "low": 260.8,
+          "close": 267.48
+        },
+        {
+          "date": "2026-12-22",
+          "open": 267.38,
+          "high": 269.13,
+          "low": 262.44,
+          "close": 265.75
+        },
+        {
+          "date": "2026-12-23",
+          "open": 264.77,
+          "high": 270.74,
+          "low": 260.62,
+          "close": 266.98
+        },
+        {
+          "date": "2026-12-24",
+          "open": 266.72,
+          "high": 269.96,
+          "low": 260.54,
+          "close": 264.77
+        },
+        {
+          "date": "2026-12-25",
+          "open": 264.87,
+          "high": 268.92,
+          "low": 263.09,
+          "close": 266.93
+        }
+      ]
+    },
+    {
+      "symbol": "ITC",
+      "name": "ITC LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 305.0,
+      "pred_end_close": 304.87,
+      "pred_return_pct": -0.04,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 305.38,
+          "high": 307.35,
+          "low": 297.4,
+          "close": 303.31
+        },
+        {
+          "date": "2026-12-22",
+          "open": 304.81,
+          "high": 307.26,
+          "low": 287.06,
+          "close": 303.56
+        },
+        {
+          "date": "2026-12-23",
+          "open": 302.79,
+          "high": 308.56,
+          "low": 300.56,
+          "close": 306.22
+        },
+        {
+          "date": "2026-12-24",
+          "open": 306.62,
+          "high": 309.11,
+          "low": 304.88,
+          "close": 306.66
+        },
+        {
+          "date": "2026-12-25",
+          "open": 306.99,
+          "high": 307.95,
+          "low": 304.16,
+          "close": 304.87
+        }
+      ]
+    },
+    {
+      "symbol": "NESTLEIND",
+      "name": "NESTLE INDIA LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 1318.1,
+      "pred_end_close": 1316.36,
+      "pred_return_pct": -0.13,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 1309.74,
+          "high": 1335.29,
+          "low": 1294.62,
+          "close": 1313.68
+        },
+        {
+          "date": "2026-12-22",
+          "open": 1318.14,
+          "high": 1338.87,
+          "low": 1304.37,
+          "close": 1318.81
+        },
+        {
+          "date": "2026-12-23",
+          "open": 1317.85,
+          "high": 1330.11,
+          "low": 1302.93,
+          "close": 1313.91
+        },
+        {
+          "date": "2026-12-24",
+          "open": 1313.03,
+          "high": 1324.61,
+          "low": 1306.38,
+          "close": 1316.64
+        },
+        {
+          "date": "2026-12-25",
+          "open": 1289.28,
+          "high": 1348.86,
+          "low": 1277.76,
+          "close": 1316.36
+        }
+      ]
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "name": "ULTRATECH CEMENT LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 12119.0,
+      "pred_end_close": 12086.7,
+      "pred_return_pct": -0.27,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 11994.8,
+          "high": 12108.46,
+          "low": 11757.81,
+          "close": 11866.54
+        },
+        {
+          "date": "2026-12-22",
+          "open": 11717.94,
+          "high": 12086.79,
+          "low": 11596.86,
+          "close": 11923.98
+        },
+        {
+          "date": "2026-12-23",
+          "open": 11821.96,
+          "high": 12028.07,
+          "low": 11752.55,
+          "close": 11933.97
+        },
+        {
+          "date": "2026-12-24",
+          "open": 11920.49,
+          "high": 12052.48,
+          "low": 11852.06,
+          "close": 11982.3
+        },
+        {
+          "date": "2026-12-25",
+          "open": 11993.96,
+          "high": 12143.64,
+          "low": 11950.16,
+          "close": 12086.7
+        }
+      ]
+    },
+    {
+      "symbol": "BEL",
+      "name": "BHARAT ELECTRONICS LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 419.2,
+      "pred_end_close": 417.63,
+      "pred_return_pct": -0.38,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 423.52,
+          "high": 426.74,
+          "low": 417.31,
+          "close": 420.16
+        },
+        {
+          "date": "2026-12-22",
+          "open": 418.16,
+          "high": 425.03,
+          "low": 412.37,
+          "close": 418.94
+        },
+        {
+          "date": "2026-12-23",
+          "open": 417.8,
+          "high": 423.22,
+          "low": 414.11,
+          "close": 416.65
+        },
+        {
+          "date": "2026-12-24",
+          "open": 415.81,
+          "high": 423.25,
+          "low": 411.17,
+          "close": 416.4
+        },
+        {
+          "date": "2026-12-25",
+          "open": 418.05,
+          "high": 426.01,
+          "low": 411.58,
+          "close": 417.63
+        }
+      ]
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "name": "HINDUSTAN UNILEVER LTD.",
+      "last_market_date": "2026-12-18",
+      "last_close": 2177.6,
+      "pred_end_close": 2168.05,
+      "pred_return_pct": -0.44,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 2167.19,
+          "high": 2202.44,
+          "low": 2113.87,
+          "close": 2145.46
+        },
+        {
+          "date": "2026-12-22",
+          "open": 2126.1,
+          "high": 2166.36,
+          "low": 2084.98,
+          "close": 2143.07
+        },
+        {
+          "date": "2026-12-23",
+          "open": 2135.91,
+          "high": 2179.94,
+          "low": 2097.97,
+          "close": 2119.6
+        },
+        {
+          "date": "2026-12-24",
+          "open": 2147.48,
+          "high": 2194.95,
+          "low": 2120.48,
+          "close": 2151.92
+        },
+        {
+          "date": "2026-12-25",
+          "open": 2154.44,
+          "high": 2188.44,
+          "low": 2137.26,
+          "close": 2168.05
+        }
+      ]
+    },
+    {
+      "symbol": "HINDALCO",
+      "name": "HINDALCO  INDUSTRIES  LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 925.6,
+      "pred_end_close": 918.05,
+      "pred_return_pct": -0.82,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 925.54,
+          "high": 934.28,
+          "low": 911.59,
+          "close": 919.96
+        },
+        {
+          "date": "2026-12-22",
+          "open": 920.11,
+          "high": 933.84,
+          "low": 909.73,
+          "close": 922.62
+        },
+        {
+          "date": "2026-12-23",
+          "open": 915.68,
+          "high": 941.38,
+          "low": 910.7,
+          "close": 918.59
+        },
+        {
+          "date": "2026-12-24",
+          "open": 913.08,
+          "high": 943.84,
+          "low": 906.69,
+          "close": 923.66
+        },
+        {
+          "date": "2026-12-25",
+          "open": 930.58,
+          "high": 940.97,
+          "low": 909.82,
+          "close": 918.05
+        }
+      ]
+    },
+    {
+      "symbol": "SBILIFE",
+      "name": "SBI LIFE INSURANCE CO LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 1809.7,
+      "pred_end_close": 1784.75,
+      "pred_return_pct": -1.38,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 1803.4,
+          "high": 1845.02,
+          "low": 1784.01,
+          "close": 1807.01
+        },
+        {
+          "date": "2026-12-22",
+          "open": 1802.15,
+          "high": 1833.99,
+          "low": 1760.21,
+          "close": 1801.97
+        },
+        {
+          "date": "2026-12-23",
+          "open": 1778.06,
+          "high": 1835.08,
+          "low": 1746.06,
+          "close": 1794.65
+        },
+        {
+          "date": "2026-12-24",
+          "open": 1798.26,
+          "high": 1819.13,
+          "low": 1744.96,
+          "close": 1795.09
+        },
+        {
+          "date": "2026-12-25",
+          "open": 1768.42,
+          "high": 1822.2,
+          "low": 1718.39,
+          "close": 1784.75
+        }
+      ]
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "name": "MAX HEALTHCARE INS LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 1142.9,
+      "pred_end_close": 1125.07,
+      "pred_return_pct": -1.56,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 1133.55,
+          "high": 1152.12,
+          "low": 1122.35,
+          "close": 1141.08
+        },
+        {
+          "date": "2026-12-22",
+          "open": 1138.77,
+          "high": 1156.98,
+          "low": 1125.54,
+          "close": 1139.38
+        },
+        {
+          "date": "2026-12-23",
+          "open": 1133.51,
+          "high": 1153.95,
+          "low": 1115.81,
+          "close": 1132.18
+        },
+        {
+          "date": "2026-12-24",
+          "open": 1126.04,
+          "high": 1152.09,
+          "low": 1104.56,
+          "close": 1125.73
+        },
+        {
+          "date": "2026-12-25",
+          "open": 1127.23,
+          "high": 1154.77,
+          "low": 1106.89,
+          "close": 1125.07
+        }
+      ]
+    },
+    {
+      "symbol": "TRENT",
+      "name": "TRENT LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 3195.9,
+      "pred_end_close": 3140.04,
+      "pred_return_pct": -1.75,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 3184.77,
+          "high": 3325.94,
+          "low": 2968.32,
+          "close": 3162.9
+        },
+        {
+          "date": "2026-12-22",
+          "open": 3183.77,
+          "high": 3254.9,
+          "low": 2971.69,
+          "close": 3166.74
+        },
+        {
+          "date": "2026-12-23",
+          "open": 3166.99,
+          "high": 3225.63,
+          "low": 3120.26,
+          "close": 3175.29
+        },
+        {
+          "date": "2026-12-24",
+          "open": 3184.95,
+          "high": 3220.61,
+          "low": 3131.43,
+          "close": 3155.73
+        },
+        {
+          "date": "2026-12-25",
+          "open": 3184.46,
+          "high": 3199.7,
+          "low": 3134.41,
+          "close": 3140.04
+        }
+      ]
+    },
+    {
+      "symbol": "M&M",
+      "name": "MAHINDRA & MAHINDRA LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 3462.0,
+      "pred_end_close": 3397.06,
+      "pred_return_pct": -1.88,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 3437.69,
+          "high": 3486.29,
+          "low": 3383.73,
+          "close": 3437.81
+        },
+        {
+          "date": "2026-12-22",
+          "open": 3408.04,
+          "high": 3457.71,
+          "low": 3370.2,
+          "close": 3407.41
+        },
+        {
+          "date": "2026-12-23",
+          "open": 3409.74,
+          "high": 3443.97,
+          "low": 3356.78,
+          "close": 3390.59
+        },
+        {
+          "date": "2026-12-24",
+          "open": 3396.69,
+          "high": 3441.17,
+          "low": 3358.87,
+          "close": 3393.1
+        },
+        {
+          "date": "2026-12-25",
+          "open": 3380.81,
+          "high": 3455.68,
+          "low": 3352.18,
+          "close": 3397.06
+        }
+      ]
+    },
+    {
+      "symbol": "HDFCBANK",
+      "name": "HDFC BANK LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 876.45,
+      "pred_end_close": 859.81,
+      "pred_return_pct": -1.9,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 848.13,
+          "high": 879.17,
+          "low": 823.73,
+          "close": 863.33
+        },
+        {
+          "date": "2026-12-22",
+          "open": 861.37,
+          "high": 873.94,
+          "low": 851.85,
+          "close": 862.24
+        },
+        {
+          "date": "2026-12-23",
+          "open": 859.09,
+          "high": 874.7,
+          "low": 845.91,
+          "close": 858.07
+        },
+        {
+          "date": "2026-12-24",
+          "open": 856.23,
+          "high": 873.22,
+          "low": 832.21,
+          "close": 861.79
+        },
+        {
+          "date": "2026-12-25",
+          "open": 844.66,
+          "high": 868.49,
+          "low": 826.85,
+          "close": 859.81
+        }
+      ]
+    },
+    {
+      "symbol": "TATACONSUM",
+      "name": "TATA CONSUMER PRODUCT LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 1166.2,
+      "pred_end_close": 1140.06,
+      "pred_return_pct": -2.24,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 1154.86,
+          "high": 1171.11,
+          "low": 1138.13,
+          "close": 1148.02
+        },
+        {
+          "date": "2026-12-22",
+          "open": 1145.2,
+          "high": 1163.05,
+          "low": 1136.24,
+          "close": 1144.75
+        },
+        {
+          "date": "2026-12-23",
+          "open": 1142.26,
+          "high": 1159.22,
+          "low": 1129.88,
+          "close": 1143.47
+        },
+        {
+          "date": "2026-12-24",
+          "open": 1141.83,
+          "high": 1161.28,
+          "low": 1131.28,
+          "close": 1143.91
+        },
+        {
+          "date": "2026-12-25",
+          "open": 1144.25,
+          "high": 1157.54,
+          "low": 1131.94,
+          "close": 1140.06
+        }
+      ]
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "name": "BAJAJ AUTO LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 10351.0,
+      "pred_end_close": 10064.36,
+      "pred_return_pct": -2.77,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 10345.16,
+          "high": 10468.62,
+          "low": 10143.94,
+          "close": 10299.3
+        },
+        {
+          "date": "2026-12-22",
+          "open": 10256.29,
+          "high": 10409.3,
+          "low": 10088.69,
+          "close": 10192.55
+        },
+        {
+          "date": "2026-12-23",
+          "open": 10141.8,
+          "high": 10298.42,
+          "low": 9993.94,
+          "close": 10142.8
+        },
+        {
+          "date": "2026-12-24",
+          "open": 10131.66,
+          "high": 10380.43,
+          "low": 9905.67,
+          "close": 10115.81
+        },
+        {
+          "date": "2026-12-25",
+          "open": 10060.79,
+          "high": 10361.25,
+          "low": 9708.91,
+          "close": 10064.36
+        }
+      ]
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "name": "BHARTI AIRTEL LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 2002.4,
+      "pred_end_close": 1945.64,
+      "pred_return_pct": -2.83,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 2013.74,
+          "high": 2024.93,
+          "low": 1982.59,
+          "close": 1995.38
+        },
+        {
+          "date": "2026-12-22",
+          "open": 1990.67,
+          "high": 2006.36,
+          "low": 1966.04,
+          "close": 1976.0
+        },
+        {
+          "date": "2026-12-23",
+          "open": 1974.55,
+          "high": 1990.9,
+          "low": 1949.99,
+          "close": 1968.73
+        },
+        {
+          "date": "2026-12-24",
+          "open": 1968.36,
+          "high": 1983.55,
+          "low": 1945.96,
+          "close": 1958.38
+        },
+        {
+          "date": "2026-12-25",
+          "open": 1962.65,
+          "high": 1972.96,
+          "low": 1937.69,
+          "close": 1945.64
+        }
+      ]
+    },
+    {
+      "symbol": "TITAN",
+      "name": "TITAN COMPANY LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 4662.6,
+      "pred_end_close": 4516.64,
+      "pred_return_pct": -3.13,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 4608.41,
+          "high": 4682.97,
+          "low": 4527.58,
+          "close": 4616.68
+        },
+        {
+          "date": "2026-12-22",
+          "open": 4561.92,
+          "high": 4664.77,
+          "low": 4492.56,
+          "close": 4598.58
+        },
+        {
+          "date": "2026-12-23",
+          "open": 4553.97,
+          "high": 4641.43,
+          "low": 4458.39,
+          "close": 4498.65
+        },
+        {
+          "date": "2026-12-24",
+          "open": 4486.27,
+          "high": 4534.33,
+          "low": 4421.11,
+          "close": 4475.16
+        },
+        {
+          "date": "2026-12-25",
+          "open": 4461.31,
+          "high": 4563.18,
+          "low": 4419.76,
+          "close": 4516.64
+        }
+      ]
+    },
+    {
+      "symbol": "INDIGO",
+      "name": "INTERGLOBE AVIATION LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 5582.0,
+      "pred_end_close": 5404.94,
+      "pred_return_pct": -3.17,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 5500.3,
+          "high": 5681.73,
+          "low": 5420.54,
+          "close": 5509.55
+        },
+        {
+          "date": "2026-12-22",
+          "open": 5448.69,
+          "high": 5544.83,
+          "low": 5369.81,
+          "close": 5428.17
+        },
+        {
+          "date": "2026-12-23",
+          "open": 5438.04,
+          "high": 5502.45,
+          "low": 5378.36,
+          "close": 5442.57
+        },
+        {
+          "date": "2026-12-24",
+          "open": 5427.09,
+          "high": 5470.76,
+          "low": 5351.64,
+          "close": 5403.83
+        },
+        {
+          "date": "2026-12-25",
+          "open": 5375.03,
+          "high": 5479.13,
+          "low": 5334.79,
+          "close": 5404.94
+        }
+      ]
+    },
+    {
+      "symbol": "CIPLA",
+      "name": "CIPLA LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 1589.5,
+      "pred_end_close": 1537.37,
+      "pred_return_pct": -3.28,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 1574.08,
+          "high": 1589.14,
+          "low": 1553.04,
+          "close": 1569.16
+        },
+        {
+          "date": "2026-12-22",
+          "open": 1567.49,
+          "high": 1587.12,
+          "low": 1554.45,
+          "close": 1571.78
+        },
+        {
+          "date": "2026-12-23",
+          "open": 1569.91,
+          "high": 1578.91,
+          "low": 1545.65,
+          "close": 1555.34
+        },
+        {
+          "date": "2026-12-24",
+          "open": 1555.56,
+          "high": 1575.54,
+          "low": 1538.35,
+          "close": 1555.96
+        },
+        {
+          "date": "2026-12-25",
+          "open": 1556.08,
+          "high": 1568.96,
+          "low": 1525.91,
+          "close": 1537.37
+        }
+      ]
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "name": "ADANI PORT & SEZ LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 1825.4,
+      "pred_end_close": 1742.3,
+      "pred_return_pct": -4.55,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 1810.84,
+          "high": 1830.44,
+          "low": 1759.94,
+          "close": 1786.8
+        },
+        {
+          "date": "2026-12-22",
+          "open": 1787.56,
+          "high": 1819.78,
+          "low": 1744.3,
+          "close": 1770.49
+        },
+        {
+          "date": "2026-12-23",
+          "open": 1748.4,
+          "high": 1792.96,
+          "low": 1718.89,
+          "close": 1741.74
+        },
+        {
+          "date": "2026-12-24",
+          "open": 1725.47,
+          "high": 1771.02,
+          "low": 1694.02,
+          "close": 1715.66
+        },
+        {
+          "date": "2026-12-25",
+          "open": 1705.66,
+          "high": 1771.11,
+          "low": 1689.45,
+          "close": 1742.3
+        }
+      ]
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "name": "BAJAJ FINANCE LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 1088.0,
+      "pred_end_close": 1037.53,
+      "pred_return_pct": -4.64,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 1078.01,
+          "high": 1094.84,
+          "low": 1056.46,
+          "close": 1072.47
+        },
+        {
+          "date": "2026-12-22",
+          "open": 1064.97,
+          "high": 1071.84,
+          "low": 1040.74,
+          "close": 1049.7
+        },
+        {
+          "date": "2026-12-23",
+          "open": 1048.21,
+          "high": 1072.26,
+          "low": 1021.62,
+          "close": 1036.19
+        },
+        {
+          "date": "2026-12-24",
+          "open": 1031.31,
+          "high": 1050.11,
+          "low": 1012.71,
+          "close": 1026.73
+        },
+        {
+          "date": "2026-12-25",
+          "open": 1028.69,
+          "high": 1051.15,
+          "low": 1019.86,
+          "close": 1037.53
+        }
+      ]
+    },
+    {
+      "symbol": "GRASIM",
+      "name": "GRASIM INDUSTRIES LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 3136.8,
+      "pred_end_close": 2990.69,
+      "pred_return_pct": -4.66,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 3122.36,
+          "high": 3142.15,
+          "low": 3086.18,
+          "close": 3103.44
+        },
+        {
+          "date": "2026-12-22",
+          "open": 3086.15,
+          "high": 3109.64,
+          "low": 3023.82,
+          "close": 3055.44
+        },
+        {
+          "date": "2026-12-23",
+          "open": 3036.83,
+          "high": 3068.23,
+          "low": 2995.5,
+          "close": 3031.76
+        },
+        {
+          "date": "2026-12-24",
+          "open": 3017.34,
+          "high": 3048.22,
+          "low": 2967.63,
+          "close": 3003.59
+        },
+        {
+          "date": "2026-12-25",
+          "open": 2980.96,
+          "high": 3027.68,
+          "low": 2940.13,
+          "close": 2990.69
+        }
+      ]
+    },
+    {
+      "symbol": "HCLTECH",
+      "name": "HCL TECHNOLOGIES LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 1446.1,
+      "pred_end_close": 1377.54,
+      "pred_return_pct": -4.74,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 1442.07,
+          "high": 1474.71,
+          "low": 1318.16,
+          "close": 1426.05
+        },
+        {
+          "date": "2026-12-22",
+          "open": 1427.87,
+          "high": 1450.96,
+          "low": 1386.88,
+          "close": 1418.35
+        },
+        {
+          "date": "2026-12-23",
+          "open": 1417.65,
+          "high": 1429.29,
+          "low": 1372.48,
+          "close": 1392.3
+        },
+        {
+          "date": "2026-12-24",
+          "open": 1376.23,
+          "high": 1415.14,
+          "low": 1329.68,
+          "close": 1391.84
+        },
+        {
+          "date": "2026-12-25",
+          "open": 1394.82,
+          "high": 1418.64,
+          "low": 1363.53,
+          "close": 1377.54
+        }
+      ]
+    },
+    {
+      "symbol": "TCS",
+      "name": "TATA CONSULTANCY SERV LT",
+      "last_market_date": "2026-12-18",
+      "last_close": 2540.0,
+      "pred_end_close": 2409.22,
+      "pred_return_pct": -5.15,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 2459.4,
+          "high": 2548.99,
+          "low": 2428.58,
+          "close": 2494.74
+        },
+        {
+          "date": "2026-12-22",
+          "open": 2493.12,
+          "high": 2511.97,
+          "low": 2447.41,
+          "close": 2471.26
+        },
+        {
+          "date": "2026-12-23",
+          "open": 2480.8,
+          "high": 2496.92,
+          "low": 2435.65,
+          "close": 2455.52
+        },
+        {
+          "date": "2026-12-24",
+          "open": 2449.13,
+          "high": 2467.27,
+          "low": 2413.2,
+          "close": 2416.01
+        },
+        {
+          "date": "2026-12-25",
+          "open": 2435.53,
+          "high": 2462.95,
+          "low": 2392.2,
+          "close": 2409.22
+        }
+      ]
+    },
+    {
+      "symbol": "SBIN",
+      "name": "STATE BANK OF INDIA",
+      "last_market_date": "2026-12-18",
+      "last_close": 1112.0,
+      "pred_end_close": 1046.68,
+      "pred_return_pct": -5.87,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 1096.86,
+          "high": 1119.71,
+          "low": 1081.34,
+          "close": 1092.57
+        },
+        {
+          "date": "2026-12-22",
+          "open": 1084.28,
+          "high": 1095.05,
+          "low": 1060.37,
+          "close": 1075.84
+        },
+        {
+          "date": "2026-12-23",
+          "open": 1071.3,
+          "high": 1090.23,
+          "low": 1056.71,
+          "close": 1074.43
+        },
+        {
+          "date": "2026-12-24",
+          "open": 1067.2,
+          "high": 1076.93,
+          "low": 1046.48,
+          "close": 1056.92
+        },
+        {
+          "date": "2026-12-25",
+          "open": 1047.68,
+          "high": 1063.79,
+          "low": 1032.29,
+          "close": 1046.68
+        }
+      ]
+    },
+    {
+      "symbol": "LT",
+      "name": "LARSEN & TOUBRO LTD.",
+      "last_market_date": "2026-12-18",
+      "last_close": 4324.8,
+      "pred_end_close": 4023.71,
+      "pred_return_pct": -6.96,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 4312.64,
+          "high": 4324.02,
+          "low": 4201.31,
+          "close": 4225.54
+        },
+        {
+          "date": "2026-12-22",
+          "open": 4203.33,
+          "high": 4241.24,
+          "low": 4132.19,
+          "close": 4176.96
+        },
+        {
+          "date": "2026-12-23",
+          "open": 4164.79,
+          "high": 4195.05,
+          "low": 4113.87,
+          "close": 4152.33
+        },
+        {
+          "date": "2026-12-24",
+          "open": 4134.6,
+          "high": 4163.56,
+          "low": 4077.56,
+          "close": 4090.86
+        },
+        {
+          "date": "2026-12-25",
+          "open": 4071.1,
+          "high": 4101.29,
+          "low": 3981.43,
+          "close": 4023.71
+        }
+      ]
+    },
+    {
+      "symbol": "AXISBANK",
+      "name": "AXIS BANK LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 1405.4,
+      "pred_end_close": 1302.9,
+      "pred_return_pct": -7.29,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 1379.79,
+          "high": 1390.18,
+          "low": 1339.76,
+          "close": 1356.29
+        },
+        {
+          "date": "2026-12-22",
+          "open": 1345.27,
+          "high": 1358.04,
+          "low": 1308.35,
+          "close": 1325.74
+        },
+        {
+          "date": "2026-12-23",
+          "open": 1317.84,
+          "high": 1345.13,
+          "low": 1300.16,
+          "close": 1326.12
+        },
+        {
+          "date": "2026-12-24",
+          "open": 1321.75,
+          "high": 1344.05,
+          "low": 1302.1,
+          "close": 1317.82
+        },
+        {
+          "date": "2026-12-25",
+          "open": 1313.8,
+          "high": 1323.91,
+          "low": 1290.59,
+          "close": 1302.9
+        }
+      ]
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "name": "JSW STEEL LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 1325.4,
+      "pred_end_close": 1220.26,
+      "pred_return_pct": -7.93,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 1309.44,
+          "high": 1327.22,
+          "low": 1271.96,
+          "close": 1290.41
+        },
+        {
+          "date": "2026-12-22",
+          "open": 1282.88,
+          "high": 1296.4,
+          "low": 1262.67,
+          "close": 1278.55
+        },
+        {
+          "date": "2026-12-23",
+          "open": 1268.95,
+          "high": 1302.57,
+          "low": 1254.86,
+          "close": 1276.1
+        },
+        {
+          "date": "2026-12-24",
+          "open": 1255.89,
+          "high": 1275.07,
+          "low": 1207.08,
+          "close": 1245.76
+        },
+        {
+          "date": "2026-12-25",
+          "open": 1211.01,
+          "high": 1242.84,
+          "low": 1174.08,
+          "close": 1220.26
+        }
+      ]
+    },
+    {
+      "symbol": "DRREDDY",
+      "name": "DR. REDDY S LABORATORIES",
+      "last_market_date": "2026-12-18",
+      "last_close": 1385.7,
+      "pred_end_close": 1265.15,
+      "pred_return_pct": -8.7,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 1371.17,
+          "high": 1383.3,
+          "low": 1302.15,
+          "close": 1329.9
+        },
+        {
+          "date": "2026-12-22",
+          "open": 1331.26,
+          "high": 1350.35,
+          "low": 1271.94,
+          "close": 1298.97
+        },
+        {
+          "date": "2026-12-23",
+          "open": 1293.26,
+          "high": 1316.81,
+          "low": 1274.57,
+          "close": 1297.49
+        },
+        {
+          "date": "2026-12-24",
+          "open": 1286.51,
+          "high": 1305.89,
+          "low": 1258.12,
+          "close": 1276.96
+        },
+        {
+          "date": "2026-12-25",
+          "open": 1262.92,
+          "high": 1285.82,
+          "low": 1244.22,
+          "close": 1265.15
+        }
+      ]
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "name": "APOLLO HOSPITALS ENTER. L",
+      "last_market_date": "2026-12-18",
+      "last_close": 9628.0,
+      "pred_end_close": 8494.32,
+      "pred_return_pct": -11.77,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 9349.35,
+          "high": 9569.16,
+          "low": 8997.54,
+          "close": 9217.68
+        },
+        {
+          "date": "2026-12-22",
+          "open": 9157.26,
+          "high": 9262.73,
+          "low": 8848.01,
+          "close": 8943.42
+        },
+        {
+          "date": "2026-12-23",
+          "open": 8887.95,
+          "high": 8989.44,
+          "low": 8670.19,
+          "close": 8792.67
+        },
+        {
+          "date": "2026-12-24",
+          "open": 8717.51,
+          "high": 8795.56,
+          "low": 8391.03,
+          "close": 8499.9
+        },
+        {
+          "date": "2026-12-25",
+          "open": 8488.95,
+          "high": 8658.93,
+          "low": 8352.55,
+          "close": 8494.32
+        }
+      ]
+    },
+    {
+      "symbol": "EICHERMOT",
+      "name": "EICHER MOTORS LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 8411.0,
+      "pred_end_close": 7350.85,
+      "pred_return_pct": -12.6,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 8295.09,
+          "high": 8405.0,
+          "low": 8042.14,
+          "close": 8134.64
+        },
+        {
+          "date": "2026-12-22",
+          "open": 8015.98,
+          "high": 8086.41,
+          "low": 7776.78,
+          "close": 7891.6
+        },
+        {
+          "date": "2026-12-23",
+          "open": 7777.73,
+          "high": 7991.95,
+          "low": 7608.71,
+          "close": 7772.14
+        },
+        {
+          "date": "2026-12-24",
+          "open": 7703.68,
+          "high": 7769.17,
+          "low": 7392.37,
+          "close": 7488.77
+        },
+        {
+          "date": "2026-12-25",
+          "open": 7430.19,
+          "high": 7510.7,
+          "low": 7250.5,
+          "close": 7350.85
+        }
+      ]
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "name": "SUN PHARMACEUTICAL IND L",
+      "last_market_date": "2026-12-18",
+      "last_close": 2170.8,
+      "pred_end_close": 1845.37,
+      "pred_return_pct": -14.99,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 2011.13,
+          "high": 2034.32,
+          "low": 1880.14,
+          "close": 1922.87
+        },
+        {
+          "date": "2026-12-22",
+          "open": 1903.82,
+          "high": 1942.19,
+          "low": 1830.99,
+          "close": 1873.77
+        },
+        {
+          "date": "2026-12-23",
+          "open": 1856.46,
+          "high": 1895.2,
+          "low": 1807.31,
+          "close": 1854.55
+        },
+        {
+          "date": "2026-12-24",
+          "open": 1849.93,
+          "high": 1881.92,
+          "low": 1810.46,
+          "close": 1845.72
+        },
+        {
+          "date": "2026-12-25",
+          "open": 1839.66,
+          "high": 1877.15,
+          "low": 1819.82,
+          "close": 1845.37
+        }
+      ]
+    },
+    {
+      "symbol": "ICICIBANK",
+      "name": "ICICI BANK LTD.",
+      "last_market_date": "2026-12-18",
+      "last_close": 1636.3,
+      "pred_end_close": 1387.79,
+      "pred_return_pct": -15.19,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 1603.42,
+          "high": 1612.59,
+          "low": 1493.17,
+          "close": 1523.75
+        },
+        {
+          "date": "2026-12-22",
+          "open": 1515.33,
+          "high": 1536.57,
+          "low": 1427.82,
+          "close": 1477.86
+        },
+        {
+          "date": "2026-12-23",
+          "open": 1457.34,
+          "high": 1475.32,
+          "low": 1422.38,
+          "close": 1446.77
+        },
+        {
+          "date": "2026-12-24",
+          "open": 1432.3,
+          "high": 1440.32,
+          "low": 1387.12,
+          "close": 1403.57
+        },
+        {
+          "date": "2026-12-25",
+          "open": 1386.83,
+          "high": 1415.36,
+          "low": 1364.77,
+          "close": 1387.79
+        }
+      ]
+    },
+    {
+      "symbol": "TECHM",
+      "name": "TECH MAHINDRA LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 960.8,
+      "pred_end_close": 814.15,
+      "pred_return_pct": -15.26,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 943.69,
+          "high": 954.97,
+          "low": 871.97,
+          "close": 886.09
+        },
+        {
+          "date": "2026-12-22",
+          "open": 882.91,
+          "high": 895.09,
+          "low": 823.69,
+          "close": 850.43
+        },
+        {
+          "date": "2026-12-23",
+          "open": 834.33,
+          "high": 859.75,
+          "low": 807.55,
+          "close": 835.27
+        },
+        {
+          "date": "2026-12-24",
+          "open": 822.05,
+          "high": 837.62,
+          "low": 800.85,
+          "close": 817.64
+        },
+        {
+          "date": "2026-12-25",
+          "open": 813.31,
+          "high": 827.71,
+          "low": 799.21,
+          "close": 814.15
+        }
+      ]
+    },
+    {
+      "symbol": "BSE",
+      "name": "BSE LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 4317.1,
+      "pred_end_close": 3560.81,
+      "pred_return_pct": -17.52,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 3776.48,
+          "high": 3832.71,
+          "low": 3575.51,
+          "close": 3626.98
+        },
+        {
+          "date": "2026-12-22",
+          "open": 3614.75,
+          "high": 3707.09,
+          "low": 3523.67,
+          "close": 3609.96
+        },
+        {
+          "date": "2026-12-23",
+          "open": 3627.26,
+          "high": 3722.64,
+          "low": 3545.45,
+          "close": 3621.25
+        },
+        {
+          "date": "2026-12-24",
+          "open": 3586.1,
+          "high": 3672.12,
+          "low": 3495.75,
+          "close": 3558.75
+        },
+        {
+          "date": "2026-12-25",
+          "open": 3574.0,
+          "high": 3642.61,
+          "low": 3489.21,
+          "close": 3560.81
+        }
+      ]
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "name": "KOTAK MAHINDRA BANK LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 520.85,
+      "pred_end_close": 416.13,
+      "pred_return_pct": -20.11,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 492.54,
+          "high": 500.2,
+          "low": 455.79,
+          "close": 470.3
+        },
+        {
+          "date": "2026-12-22",
+          "open": 459.4,
+          "high": 462.43,
+          "low": 430.17,
+          "close": 438.46
+        },
+        {
+          "date": "2026-12-23",
+          "open": 431.64,
+          "high": 437.78,
+          "low": 420.39,
+          "close": 428.59
+        },
+        {
+          "date": "2026-12-24",
+          "open": 422.88,
+          "high": 431.19,
+          "low": 416.75,
+          "close": 423.64
+        },
+        {
+          "date": "2026-12-25",
+          "open": 417.86,
+          "high": 427.13,
+          "low": 402.96,
+          "close": 416.13
+        }
+      ]
+    },
+    {
+      "symbol": "ETERNAL",
+      "name": "ETERNAL LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 410.25,
+      "pred_end_close": 308.82,
+      "pred_return_pct": -24.72,
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "open": 401.4,
+          "high": 411.12,
+          "low": 368.25,
+          "close": 374.38
+        },
+        {
+          "date": "2026-12-22",
+          "open": 353.02,
+          "high": 364.61,
+          "low": 322.69,
+          "close": 338.06
+        },
+        {
+          "date": "2026-12-23",
+          "open": 325.29,
+          "high": 338.97,
+          "low": 299.89,
+          "close": 312.24
+        },
+        {
+          "date": "2026-12-24",
+          "open": 312.02,
+          "high": 319.75,
+          "low": 301.98,
+          "close": 310.56
+        },
+        {
+          "date": "2026-12-25",
+          "open": 308.96,
+          "high": 315.56,
+          "low": 302.69,
+          "close": 308.82
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
