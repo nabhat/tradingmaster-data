@@ -1,0 +1,6173 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-21T12:24:13.536385+00:00",
+  "last_market_date": "2026-12-18",
+  "reference": "Steve Nison (1991), Japanese Candlestick Charting Techniques",
+  "elapsed_seconds": 4.3,
+  "summary": {
+    "total_stocks": 50,
+    "with_patterns": 25,
+    "bullish_patterns": 6,
+    "bearish_patterns": 5,
+    "pattern_counts": {
+      "Long-Legged Doji": 9,
+      "Spinning Top": 5,
+      "Bullish Marubozu": 3,
+      "Bearish Marubozu": 2,
+      "Harami Cross": 2,
+      "Hammer": 2,
+      "Tweezer Top": 1,
+      "Dragonfly Doji": 1,
+      "Doji": 1,
+      "Hanging Man": 1
+    }
+  },
+  "stocks": {
+    "ADANIENT": {
+      "symbol": "ADANIENT",
+      "name": "ADANI ENTERPRISES LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 2385.8,
+      "dominant_bias": "neutral",
+      "patterns": [],
+      "technicals": {
+        "trend_10d": "down",
+        "rsi14": 4.6,
+        "ema20_gap_pct": -5.8,
+        "ema50_gap_pct": -9.44,
+        "ema20_above_50": false,
+        "atr14_pct": 2.5,
+        "vol_ratio20": 1.11,
+        "ret_5d_pct": -3.62,
+        "ret_20d_pct": -11.74
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 2618.0,
+          "high": 2625.1,
+          "low": 2570.0,
+          "close": 2601.0,
+          "volume": 1113913
+        },
+        {
+          "date": "2026-12-04",
+          "open": 2611.1,
+          "high": 2648.2,
+          "low": 2595.0,
+          "close": 2612.9,
+          "volume": 1392712
+        },
+        {
+          "date": "2026-12-07",
+          "open": 2614.0,
+          "high": 2626.0,
+          "low": 2592.4,
+          "close": 2613.9,
+          "volume": 826320
+        },
+        {
+          "date": "2026-12-08",
+          "open": 2614.9,
+          "high": 2630.4,
+          "low": 2547.1,
+          "close": 2566.8,
+          "volume": 2286715
+        },
+        {
+          "date": "2026-12-09",
+          "open": 2555.0,
+          "high": 2577.5,
+          "low": 2506.6,
+          "close": 2514.0,
+          "volume": 2282549
+        },
+        {
+          "date": "2026-12-10",
+          "open": 2526.0,
+          "high": 2561.0,
+          "low": 2501.0,
+          "close": 2512.7,
+          "volume": 1430576
+        },
+        {
+          "date": "2026-12-11",
+          "open": 2502.0,
+          "high": 2506.0,
+          "low": 2455.1,
+          "close": 2475.4,
+          "volume": 2850108
+        },
+        {
+          "date": "2026-12-14",
+          "open": 2490.0,
+          "high": 2518.7,
+          "low": 2460.1,
+          "close": 2466.0,
+          "volume": 839878
+        },
+        {
+          "date": "2026-12-15",
+          "open": 2490.0,
+          "high": 2490.3,
+          "low": 2443.0,
+          "close": 2444.7,
+          "volume": 1311719
+        },
+        {
+          "date": "2026-12-16",
+          "open": 2444.0,
+          "high": 2473.5,
+          "low": 2412.7,
+          "close": 2423.9,
+          "volume": 1301169
+        },
+        {
+          "date": "2026-12-17",
+          "open": 2416.1,
+          "high": 2429.6,
+          "low": 2388.1,
+          "close": 2401.7,
+          "volume": 1311868
+        },
+        {
+          "date": "2026-12-18",
+          "open": 2413.7,
+          "high": 2453.0,
+          "low": 2385.8,
+          "close": 2385.8,
+          "volume": 1859403
+        }
+      ]
+    },
+    "ADANIPORTS": {
+      "symbol": "ADANIPORTS",
+      "name": "ADANI PORT & SEZ LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 1825.4,
+      "dominant_bias": "neutral",
+      "patterns": [],
+      "technicals": {
+        "trend_10d": "down",
+        "rsi14": 42.0,
+        "ema20_gap_pct": -2.47,
+        "ema50_gap_pct": -1.55,
+        "ema20_above_50": true,
+        "atr14_pct": 1.95,
+        "vol_ratio20": 0.9,
+        "ret_5d_pct": -2.52,
+        "ret_20d_pct": -4.78
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 1913.0,
+          "high": 1921.9,
+          "low": 1902.1,
+          "close": 1921.9,
+          "volume": 1834585
+        },
+        {
+          "date": "2026-12-04",
+          "open": 1925.9,
+          "high": 1936.8,
+          "low": 1902.1,
+          "close": 1917.0,
+          "volume": 1400771
+        },
+        {
+          "date": "2026-12-07",
+          "open": 1929.0,
+          "high": 1934.6,
+          "low": 1904.4,
+          "close": 1922.5,
+          "volume": 1491358
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1923.7,
+          "high": 1940.0,
+          "low": 1892.3,
+          "close": 1907.1,
+          "volume": 1874237
+        },
+        {
+          "date": "2026-12-09",
+          "open": 1898.0,
+          "high": 1922.4,
+          "low": 1892.9,
+          "close": 1909.0,
+          "volume": 1491728
+        },
+        {
+          "date": "2026-12-10",
+          "open": 1909.0,
+          "high": 1917.0,
+          "low": 1882.0,
+          "close": 1882.8,
+          "volume": 6955146
+        },
+        {
+          "date": "2026-12-11",
+          "open": 1879.8,
+          "high": 1889.9,
+          "low": 1862.1,
+          "close": 1872.6,
+          "volume": 1814904
+        },
+        {
+          "date": "2026-12-14",
+          "open": 1885.0,
+          "high": 1895.4,
+          "low": 1848.1,
+          "close": 1862.5,
+          "volume": 3965667
+        },
+        {
+          "date": "2026-12-15",
+          "open": 1878.5,
+          "high": 1879.6,
+          "low": 1834.0,
+          "close": 1837.9,
+          "volume": 2196309
+        },
+        {
+          "date": "2026-12-16",
+          "open": 1828.0,
+          "high": 1842.0,
+          "low": 1821.0,
+          "close": 1837.2,
+          "volume": 1185392
+        },
+        {
+          "date": "2026-12-17",
+          "open": 1837.2,
+          "high": 1842.0,
+          "low": 1810.5,
+          "close": 1832.2,
+          "volume": 1292869
+        },
+        {
+          "date": "2026-12-18",
+          "open": 1852.8,
+          "high": 1863.0,
+          "low": 1825.4,
+          "close": 1825.4,
+          "volume": 2588284
+        }
+      ]
+    },
+    "APOLLOHOSP": {
+      "symbol": "APOLLOHOSP",
+      "name": "APOLLO HOSPITALS ENTER. L",
+      "last_market_date": "2026-12-18",
+      "last_close": 9628.0,
+      "dominant_bias": "neutral",
+      "patterns": [
+        {
+          "id": "long_legged_doji",
+          "name": "Long-Legged Doji",
+          "japanese": "Juji",
+          "kanji": "\u957f\u817f\u5341\u5b57",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 1,
+          "note": "Wide battle between bulls and bears ending in complete stalemate."
+        }
+      ],
+      "technicals": {
+        "trend_10d": "up",
+        "rsi14": 78.6,
+        "ema20_gap_pct": 3.73,
+        "ema50_gap_pct": 7.72,
+        "ema20_above_50": true,
+        "atr14_pct": 1.77,
+        "vol_ratio20": 0.79,
+        "ret_5d_pct": 2.86,
+        "ret_20d_pct": 10.19
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 9100.0,
+          "high": 9384.0,
+          "low": 9097.0,
+          "close": 9384.0,
+          "volume": 386989
+        },
+        {
+          "date": "2026-12-04",
+          "open": 9410.0,
+          "high": 9412.5,
+          "low": 9251.0,
+          "close": 9281.0,
+          "volume": 207038
+        },
+        {
+          "date": "2026-12-07",
+          "open": 9240.0,
+          "high": 9348.0,
+          "low": 9224.5,
+          "close": 9348.0,
+          "volume": 164585
+        },
+        {
+          "date": "2026-12-08",
+          "open": 9341.0,
+          "high": 9415.0,
+          "low": 9255.0,
+          "close": 9350.0,
+          "volume": 238143
+        },
+        {
+          "date": "2026-12-09",
+          "open": 9350.0,
+          "high": 9393.0,
+          "low": 9292.0,
+          "close": 9360.0,
+          "volume": 314303
+        },
+        {
+          "date": "2026-12-10",
+          "open": 9350.0,
+          "high": 9384.5,
+          "low": 9275.0,
+          "close": 9275.0,
+          "volume": 197498
+        },
+        {
+          "date": "2026-12-11",
+          "open": 9269.0,
+          "high": 9432.0,
+          "low": 9258.0,
+          "close": 9360.0,
+          "volume": 244204
+        },
+        {
+          "date": "2026-12-14",
+          "open": 9373.0,
+          "high": 9540.0,
+          "low": 9352.5,
+          "close": 9440.0,
+          "volume": 324216
+        },
+        {
+          "date": "2026-12-15",
+          "open": 9488.5,
+          "high": 9640.0,
+          "low": 9451.0,
+          "close": 9576.5,
+          "volume": 509191
+        },
+        {
+          "date": "2026-12-16",
+          "open": 9517.0,
+          "high": 9645.0,
+          "low": 9504.5,
+          "close": 9566.0,
+          "volume": 335996
+        },
+        {
+          "date": "2026-12-17",
+          "open": 9542.0,
+          "high": 9669.0,
+          "low": 9505.0,
+          "close": 9575.5,
+          "volume": 278328
+        },
+        {
+          "date": "2026-12-18",
+          "open": 9619.0,
+          "high": 9720.0,
+          "low": 9526.0,
+          "close": 9628.0,
+          "volume": 336688
+        }
+      ]
+    },
+    "ASIANPAINT": {
+      "symbol": "ASIANPAINT",
+      "name": "ASIAN PAINTS LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 2536.7,
+      "dominant_bias": "neutral",
+      "patterns": [
+        {
+          "id": "spinning_top",
+          "name": "Spinning Top",
+          "japanese": "Koma",
+          "kanji": "\u7eba\u9524\u7ebf",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 1,
+          "note": "Small real body flanked by shadows \u2014 equilibrium and indecision."
+        }
+      ],
+      "technicals": {
+        "trend_10d": "sideways",
+        "rsi14": 48.5,
+        "ema20_gap_pct": -1.23,
+        "ema50_gap_pct": 0.18,
+        "ema20_above_50": true,
+        "atr14_pct": 2.01,
+        "vol_ratio20": 1.13,
+        "ret_5d_pct": -3.05,
+        "ret_20d_pct": -2.25
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 2573.8,
+          "high": 2586.8,
+          "low": 2559.0,
+          "close": 2586.8,
+          "volume": 668545
+        },
+        {
+          "date": "2026-12-04",
+          "open": 2600.0,
+          "high": 2620.6,
+          "low": 2569.9,
+          "close": 2576.3,
+          "volume": 535746
+        },
+        {
+          "date": "2026-12-07",
+          "open": 2560.0,
+          "high": 2582.1,
+          "low": 2541.7,
+          "close": 2553.0,
+          "volume": 307103
+        },
+        {
+          "date": "2026-12-08",
+          "open": 2572.1,
+          "high": 2643.6,
+          "low": 2570.9,
+          "close": 2599.6,
+          "volume": 1205606
+        },
+        {
+          "date": "2026-12-09",
+          "open": 2599.4,
+          "high": 2599.4,
+          "low": 2556.0,
+          "close": 2575.8,
+          "volume": 597881
+        },
+        {
+          "date": "2026-12-10",
+          "open": 2563.1,
+          "high": 2584.3,
+          "low": 2557.1,
+          "close": 2572.7,
+          "volume": 299941
+        },
+        {
+          "date": "2026-12-11",
+          "open": 2560.0,
+          "high": 2643.1,
+          "low": 2555.0,
+          "close": 2616.6,
+          "volume": 719468
+        },
+        {
+          "date": "2026-12-14",
+          "open": 2640.0,
+          "high": 2655.0,
+          "low": 2608.3,
+          "close": 2628.7,
+          "volume": 887873
+        },
+        {
+          "date": "2026-12-15",
+          "open": 2635.0,
+          "high": 2635.6,
+          "low": 2603.3,
+          "close": 2611.2,
+          "volume": 517501
+        },
+        {
+          "date": "2026-12-16",
+          "open": 2611.9,
+          "high": 2627.8,
+          "low": 2581.9,
+          "close": 2583.3,
+          "volume": 649636
+        },
+        {
+          "date": "2026-12-17",
+          "open": 2572.1,
+          "high": 2575.0,
+          "low": 2532.0,
+          "close": 2559.4,
+          "volume": 424492
+        },
+        {
+          "date": "2026-12-18",
+          "open": 2547.7,
+          "high": 2563.8,
+          "low": 2512.7,
+          "close": 2536.7,
+          "volume": 913726
+        }
+      ]
+    },
+    "AXISBANK": {
+      "symbol": "AXISBANK",
+      "name": "AXIS BANK LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 1405.4,
+      "dominant_bias": "bearish",
+      "patterns": [
+        {
+          "id": "bearish_marubozu",
+          "name": "Bearish Marubozu",
+          "japanese": "Marubozu",
+          "kanji": "\u5149\u5934\u5149\u811a\u00b7\u8dcc",
+          "bias": "bearish",
+          "candles": 1,
+          "strength": 2,
+          "note": "Sellers controlled the session from open to close with negligible shadows."
+        }
+      ],
+      "technicals": {
+        "trend_10d": "sideways",
+        "rsi14": 53.3,
+        "ema20_gap_pct": -0.59,
+        "ema50_gap_pct": 3.43,
+        "ema20_above_50": true,
+        "atr14_pct": 2.12,
+        "vol_ratio20": 1.02,
+        "ret_5d_pct": -4.23,
+        "ret_20d_pct": 1.78
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 1415.8,
+          "high": 1419.3,
+          "low": 1403.9,
+          "close": 1407.5,
+          "volume": 5497801
+        },
+        {
+          "date": "2026-12-04",
+          "open": 1411.8,
+          "high": 1462.7,
+          "low": 1400.0,
+          "close": 1443.0,
+          "volume": 12956996
+        },
+        {
+          "date": "2026-12-07",
+          "open": 1444.0,
+          "high": 1454.0,
+          "low": 1428.0,
+          "close": 1454.0,
+          "volume": 4041362
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1448.9,
+          "high": 1457.2,
+          "low": 1427.0,
+          "close": 1427.0,
+          "volume": 6927421
+        },
+        {
+          "date": "2026-12-09",
+          "open": 1435.0,
+          "high": 1442.8,
+          "low": 1414.7,
+          "close": 1418.3,
+          "volume": 5345668
+        },
+        {
+          "date": "2026-12-10",
+          "open": 1415.0,
+          "high": 1429.7,
+          "low": 1414.1,
+          "close": 1424.0,
+          "volume": 3290755
+        },
+        {
+          "date": "2026-12-11",
+          "open": 1416.9,
+          "high": 1470.0,
+          "low": 1415.9,
+          "close": 1467.5,
+          "volume": 8952219
+        },
+        {
+          "date": "2026-12-14",
+          "open": 1472.0,
+          "high": 1481.0,
+          "low": 1457.0,
+          "close": 1462.9,
+          "volume": 4085848
+        },
+        {
+          "date": "2026-12-15",
+          "open": 1460.0,
+          "high": 1479.0,
+          "low": 1452.1,
+          "close": 1462.3,
+          "volume": 4969998
+        },
+        {
+          "date": "2026-12-16",
+          "open": 1450.0,
+          "high": 1462.0,
+          "low": 1435.0,
+          "close": 1440.0,
+          "volume": 5138429
+        },
+        {
+          "date": "2026-12-17",
+          "open": 1433.9,
+          "high": 1442.3,
+          "low": 1422.8,
+          "close": 1429.7,
+          "volume": 4682539
+        },
+        {
+          "date": "2026-12-18",
+          "open": 1436.0,
+          "high": 1436.0,
+          "low": 1405.4,
+          "close": 1405.4,
+          "volume": 7846008
+        }
+      ]
+    },
+    "BAJAJ-AUTO": {
+      "symbol": "BAJAJ-AUTO",
+      "name": "BAJAJ AUTO LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 10351.0,
+      "dominant_bias": "neutral",
+      "patterns": [
+        {
+          "id": "spinning_top",
+          "name": "Spinning Top",
+          "japanese": "Koma",
+          "kanji": "\u7eba\u9524\u7ebf",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 1,
+          "note": "Small real body flanked by shadows \u2014 equilibrium and indecision."
+        }
+      ],
+      "technicals": {
+        "trend_10d": "up",
+        "rsi14": 45.1,
+        "ema20_gap_pct": -0.94,
+        "ema50_gap_pct": -2.03,
+        "ema20_above_50": false,
+        "atr14_pct": 2.58,
+        "vol_ratio20": 0.69,
+        "ret_5d_pct": -0.95,
+        "ret_20d_pct": -4.31
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 10293.0,
+          "high": 10345.0,
+          "low": 10119.0,
+          "close": 10170.0,
+          "volume": 362738
+        },
+        {
+          "date": "2026-12-04",
+          "open": 10200.0,
+          "high": 10200.0,
+          "low": 9967.0,
+          "close": 10027.0,
+          "volume": 272713
+        },
+        {
+          "date": "2026-12-07",
+          "open": 10001.0,
+          "high": 10274.0,
+          "low": 9986.0,
+          "close": 10150.0,
+          "volume": 562572
+        },
+        {
+          "date": "2026-12-08",
+          "open": 10219.0,
+          "high": 10365.0,
+          "low": 10183.0,
+          "close": 10250.0,
+          "volume": 477775
+        },
+        {
+          "date": "2026-12-09",
+          "open": 10201.0,
+          "high": 10330.0,
+          "low": 10133.0,
+          "close": 10304.0,
+          "volume": 320842
+        },
+        {
+          "date": "2026-12-10",
+          "open": 10248.0,
+          "high": 10365.0,
+          "low": 10225.0,
+          "close": 10225.0,
+          "volume": 235341
+        },
+        {
+          "date": "2026-12-11",
+          "open": 10191.0,
+          "high": 10491.0,
+          "low": 10157.0,
+          "close": 10450.0,
+          "volume": 479618
+        },
+        {
+          "date": "2026-12-14",
+          "open": 10450.0,
+          "high": 10665.0,
+          "low": 10218.0,
+          "close": 10633.0,
+          "volume": 583475
+        },
+        {
+          "date": "2026-12-15",
+          "open": 10650.0,
+          "high": 10911.0,
+          "low": 10566.0,
+          "close": 10763.0,
+          "volume": 551224
+        },
+        {
+          "date": "2026-12-16",
+          "open": 10512.0,
+          "high": 10780.0,
+          "low": 10458.0,
+          "close": 10480.0,
+          "volume": 374764
+        },
+        {
+          "date": "2026-12-17",
+          "open": 10415.0,
+          "high": 10478.0,
+          "low": 10291.0,
+          "close": 10311.0,
+          "volume": 261449
+        },
+        {
+          "date": "2026-12-18",
+          "open": 10397.0,
+          "high": 10425.0,
+          "low": 10316.0,
+          "close": 10351.0,
+          "volume": 308430
+        }
+      ]
+    },
+    "BAJAJFINSV": {
+      "symbol": "BAJAJFINSV",
+      "name": "BAJAJ FINSERV LTD.",
+      "last_market_date": "2026-12-18",
+      "last_close": 1860.1,
+      "dominant_bias": "neutral",
+      "patterns": [
+        {
+          "id": "spinning_top",
+          "name": "Spinning Top",
+          "japanese": "Koma",
+          "kanji": "\u7eba\u9524\u7ebf",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 1,
+          "note": "Small real body flanked by shadows \u2014 equilibrium and indecision."
+        }
+      ],
+      "technicals": {
+        "trend_10d": "up",
+        "rsi14": 46.0,
+        "ema20_gap_pct": 0.56,
+        "ema50_gap_pct": 1.46,
+        "ema20_above_50": true,
+        "atr14_pct": 2.37,
+        "vol_ratio20": 0.52,
+        "ret_5d_pct": -0.26,
+        "ret_20d_pct": -1.32
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 1821.7,
+          "high": 1824.9,
+          "low": 1793.2,
+          "close": 1818.0,
+          "volume": 1306778
+        },
+        {
+          "date": "2026-12-04",
+          "open": 1821.0,
+          "high": 1821.0,
+          "low": 1772.1,
+          "close": 1776.6,
+          "volume": 852503
+        },
+        {
+          "date": "2026-12-07",
+          "open": 1777.1,
+          "high": 1799.2,
+          "low": 1746.0,
+          "close": 1799.2,
+          "volume": 1127911
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1789.9,
+          "high": 1855.9,
+          "low": 1789.4,
+          "close": 1834.3,
+          "volume": 2211226
+        },
+        {
+          "date": "2026-12-09",
+          "open": 1834.3,
+          "high": 1852.5,
+          "low": 1819.0,
+          "close": 1831.0,
+          "volume": 834618
+        },
+        {
+          "date": "2026-12-10",
+          "open": 1830.0,
+          "high": 1850.8,
+          "low": 1824.0,
+          "close": 1835.5,
+          "volume": 980295
+        },
+        {
+          "date": "2026-12-11",
+          "open": 1821.0,
+          "high": 1881.0,
+          "low": 1815.7,
+          "close": 1865.0,
+          "volume": 938505
+        },
+        {
+          "date": "2026-12-14",
+          "open": 1880.0,
+          "high": 1908.5,
+          "low": 1873.6,
+          "close": 1890.9,
+          "volume": 1577875
+        },
+        {
+          "date": "2026-12-15",
+          "open": 1902.7,
+          "high": 1909.5,
+          "low": 1877.7,
+          "close": 1899.5,
+          "volume": 1039564
+        },
+        {
+          "date": "2026-12-16",
+          "open": 1886.5,
+          "high": 1893.3,
+          "low": 1858.8,
+          "close": 1872.4,
+          "volume": 679298
+        },
+        {
+          "date": "2026-12-17",
+          "open": 1865.0,
+          "high": 1871.2,
+          "low": 1844.6,
+          "close": 1855.0,
+          "volume": 628453
+        },
+        {
+          "date": "2026-12-18",
+          "open": 1856.0,
+          "high": 1872.6,
+          "low": 1842.1,
+          "close": 1860.1,
+          "volume": 696074
+        }
+      ]
+    },
+    "BAJFINANCE": {
+      "symbol": "BAJFINANCE",
+      "name": "BAJAJ FINANCE LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 1088.0,
+      "dominant_bias": "bullish",
+      "patterns": [
+        {
+          "id": "bullish_marubozu",
+          "name": "Bullish Marubozu",
+          "japanese": "Marubozu",
+          "kanji": "\u5149\u5934\u5149\u811a\u00b7\u6da8",
+          "bias": "bullish",
+          "candles": 1,
+          "strength": 2,
+          "note": "Buyers controlled the session from open to close with negligible shadows."
+        }
+      ],
+      "technicals": {
+        "trend_10d": "sideways",
+        "rsi14": 47.5,
+        "ema20_gap_pct": 0.51,
+        "ema50_gap_pct": 2.69,
+        "ema20_above_50": true,
+        "atr14_pct": 2.48,
+        "vol_ratio20": 1.27,
+        "ret_5d_pct": -0.73,
+        "ret_20d_pct": -0.44
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 1080.0,
+          "high": 1098.0,
+          "low": 1077.2,
+          "close": 1091.1,
+          "volume": 9995768
+        },
+        {
+          "date": "2026-12-04",
+          "open": 1088.0,
+          "high": 1089.0,
+          "low": 1053.4,
+          "close": 1060.5,
+          "volume": 10326512
+        },
+        {
+          "date": "2026-12-07",
+          "open": 1064.0,
+          "high": 1088.8,
+          "low": 1050.1,
+          "close": 1087.9,
+          "volume": 6766291
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1077.4,
+          "high": 1112.9,
+          "low": 1072.2,
+          "close": 1080.5,
+          "volume": 9006931
+        },
+        {
+          "date": "2026-12-09",
+          "open": 1082.0,
+          "high": 1097.1,
+          "low": 1080.0,
+          "close": 1090.9,
+          "volume": 6421878
+        },
+        {
+          "date": "2026-12-10",
+          "open": 1088.9,
+          "high": 1099.5,
+          "low": 1073.4,
+          "close": 1073.4,
+          "volume": 3128687
+        },
+        {
+          "date": "2026-12-11",
+          "open": 1070.0,
+          "high": 1103.0,
+          "low": 1064.0,
+          "close": 1096.0,
+          "volume": 5974095
+        },
+        {
+          "date": "2026-12-14",
+          "open": 1091.9,
+          "high": 1110.8,
+          "low": 1091.5,
+          "close": 1103.5,
+          "volume": 6416789
+        },
+        {
+          "date": "2026-12-15",
+          "open": 1110.0,
+          "high": 1110.9,
+          "low": 1087.7,
+          "close": 1094.7,
+          "volume": 3960028
+        },
+        {
+          "date": "2026-12-16",
+          "open": 1086.0,
+          "high": 1093.8,
+          "low": 1077.3,
+          "close": 1079.2,
+          "volume": 4144337
+        },
+        {
+          "date": "2026-12-17",
+          "open": 1059.0,
+          "high": 1086.7,
+          "low": 1043.6,
+          "close": 1072.6,
+          "volume": 5818028
+        },
+        {
+          "date": "2026-12-18",
+          "open": 1066.0,
+          "high": 1088.0,
+          "low": 1065.9,
+          "close": 1088.0,
+          "volume": 9315018
+        }
+      ]
+    },
+    "BEL": {
+      "symbol": "BEL",
+      "name": "BHARAT ELECTRONICS LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 419.2,
+      "dominant_bias": "neutral",
+      "patterns": [],
+      "technicals": {
+        "trend_10d": "sideways",
+        "rsi14": 57.3,
+        "ema20_gap_pct": 0.99,
+        "ema50_gap_pct": 3.52,
+        "ema20_above_50": true,
+        "atr14_pct": 2.08,
+        "vol_ratio20": 0.66,
+        "ret_5d_pct": -0.43,
+        "ret_20d_pct": 3.71
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 421.45,
+          "high": 428.8,
+          "low": 421.1,
+          "close": 424.2,
+          "volume": 18408919
+        },
+        {
+          "date": "2026-12-04",
+          "open": 424.2,
+          "high": 424.95,
+          "low": 417.4,
+          "close": 420.55,
+          "volume": 6190262
+        },
+        {
+          "date": "2026-12-07",
+          "open": 421.8,
+          "high": 423.75,
+          "low": 416.6,
+          "close": 420.9,
+          "volume": 5774371
+        },
+        {
+          "date": "2026-12-08",
+          "open": 414.4,
+          "high": 414.55,
+          "low": 402.2,
+          "close": 409.25,
+          "volume": 27585929
+        },
+        {
+          "date": "2026-12-09",
+          "open": 408.05,
+          "high": 417.35,
+          "low": 408.05,
+          "close": 411.7,
+          "volume": 10907194
+        },
+        {
+          "date": "2026-12-10",
+          "open": 411.75,
+          "high": 422.0,
+          "low": 411.7,
+          "close": 419.3,
+          "volume": 17044936
+        },
+        {
+          "date": "2026-12-11",
+          "open": 417.45,
+          "high": 421.9,
+          "low": 416.6,
+          "close": 421.0,
+          "volume": 8425618
+        },
+        {
+          "date": "2026-12-14",
+          "open": 422.6,
+          "high": 429.6,
+          "low": 422.05,
+          "close": 424.4,
+          "volume": 11382823
+        },
+        {
+          "date": "2026-12-15",
+          "open": 425.0,
+          "high": 426.9,
+          "low": 418.7,
+          "close": 426.9,
+          "volume": 7287700
+        },
+        {
+          "date": "2026-12-16",
+          "open": 424.9,
+          "high": 428.4,
+          "low": 421.95,
+          "close": 423.2,
+          "volume": 9914799
+        },
+        {
+          "date": "2026-12-17",
+          "open": 423.5,
+          "high": 426.2,
+          "low": 419.95,
+          "close": 423.0,
+          "volume": 7682059
+        },
+        {
+          "date": "2026-12-18",
+          "open": 423.0,
+          "high": 424.3,
+          "low": 419.1,
+          "close": 419.2,
+          "volume": 7959598
+        }
+      ]
+    },
+    "BHARTIARTL": {
+      "symbol": "BHARTIARTL",
+      "name": "BHARTI AIRTEL LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 2002.4,
+      "dominant_bias": "neutral",
+      "patterns": [],
+      "technicals": {
+        "trend_10d": "sideways",
+        "rsi14": 21.9,
+        "ema20_gap_pct": -1.94,
+        "ema50_gap_pct": -0.6,
+        "ema20_above_50": true,
+        "atr14_pct": 2.1,
+        "vol_ratio20": 2.81,
+        "ret_5d_pct": -1.07,
+        "ret_20d_pct": -6.6
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 2059.4,
+          "high": 2059.4,
+          "low": 2013.8,
+          "close": 2053.9,
+          "volume": 8375891
+        },
+        {
+          "date": "2026-12-04",
+          "open": 2053.7,
+          "high": 2069.0,
+          "low": 2040.7,
+          "close": 2049.0,
+          "volume": 3447757
+        },
+        {
+          "date": "2026-12-07",
+          "open": 2050.6,
+          "high": 2055.0,
+          "low": 2021.5,
+          "close": 2055.0,
+          "volume": 3861537
+        },
+        {
+          "date": "2026-12-08",
+          "open": 2050.0,
+          "high": 2069.1,
+          "low": 2033.1,
+          "close": 2033.8,
+          "volume": 6417791
+        },
+        {
+          "date": "2026-12-09",
+          "open": 2033.8,
+          "high": 2060.5,
+          "low": 2004.7,
+          "close": 2030.9,
+          "volume": 7562417
+        },
+        {
+          "date": "2026-12-10",
+          "open": 2022.0,
+          "high": 2038.0,
+          "low": 1988.2,
+          "close": 2000.0,
+          "volume": 8144854
+        },
+        {
+          "date": "2026-12-11",
+          "open": 1985.1,
+          "high": 2028.1,
+          "low": 1980.7,
+          "close": 2024.0,
+          "volume": 4079179
+        },
+        {
+          "date": "2026-12-14",
+          "open": 2022.0,
+          "high": 2022.0,
+          "low": 1993.3,
+          "close": 2016.3,
+          "volume": 3050770
+        },
+        {
+          "date": "2026-12-15",
+          "open": 2022.9,
+          "high": 2044.5,
+          "low": 2003.5,
+          "close": 2021.2,
+          "volume": 6209892
+        },
+        {
+          "date": "2026-12-16",
+          "open": 2004.6,
+          "high": 2022.1,
+          "low": 2002.5,
+          "close": 2020.8,
+          "volume": 3069953
+        },
+        {
+          "date": "2026-12-17",
+          "open": 2023.8,
+          "high": 2040.0,
+          "low": 1998.2,
+          "close": 2038.0,
+          "volume": 3718708
+        },
+        {
+          "date": "2026-12-18",
+          "open": 2033.7,
+          "high": 2037.0,
+          "low": 1984.0,
+          "close": 2002.4,
+          "volume": 16147158
+        }
+      ]
+    },
+    "BSE": {
+      "symbol": "BSE",
+      "name": "BSE LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 4317.1,
+      "dominant_bias": "neutral",
+      "patterns": [],
+      "technicals": {
+        "trend_10d": "down",
+        "rsi14": 61.9,
+        "ema20_gap_pct": 7.53,
+        "ema50_gap_pct": 13.01,
+        "ema20_above_50": true,
+        "atr14_pct": 3.1,
+        "vol_ratio20": 4.71,
+        "ret_5d_pct": 5.68,
+        "ret_20d_pct": 14.66
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 4025.0,
+          "high": 4086.7,
+          "low": 3982.6,
+          "close": 4078.6,
+          "volume": 4280006
+        },
+        {
+          "date": "2026-12-04",
+          "open": 4050.7,
+          "high": 4128.9,
+          "low": 4034.0,
+          "close": 4121.4,
+          "volume": 2962755
+        },
+        {
+          "date": "2026-12-07",
+          "open": 4135.8,
+          "high": 4139.0,
+          "low": 4041.0,
+          "close": 4078.9,
+          "volume": 2387531
+        },
+        {
+          "date": "2026-12-08",
+          "open": 4085.0,
+          "high": 4089.0,
+          "low": 4026.5,
+          "close": 4048.0,
+          "volume": 1889985
+        },
+        {
+          "date": "2026-12-09",
+          "open": 4050.0,
+          "high": 4175.0,
+          "low": 4025.3,
+          "close": 4114.5,
+          "volume": 3571335
+        },
+        {
+          "date": "2026-12-10",
+          "open": 4105.0,
+          "high": 4122.0,
+          "low": 4005.6,
+          "close": 4039.0,
+          "volume": 3184682
+        },
+        {
+          "date": "2026-12-11",
+          "open": 3994.0,
+          "high": 4130.0,
+          "low": 3965.9,
+          "close": 4085.0,
+          "volume": 3370125
+        },
+        {
+          "date": "2026-12-14",
+          "open": 4090.0,
+          "high": 4148.0,
+          "low": 4035.1,
+          "close": 4119.0,
+          "volume": 3522140
+        },
+        {
+          "date": "2026-12-15",
+          "open": 4130.0,
+          "high": 4163.2,
+          "low": 4036.1,
+          "close": 4060.0,
+          "volume": 2379331
+        },
+        {
+          "date": "2026-12-16",
+          "open": 4043.0,
+          "high": 4082.3,
+          "low": 4018.0,
+          "close": 4038.0,
+          "volume": 1583444
+        },
+        {
+          "date": "2026-12-17",
+          "open": 4037.0,
+          "high": 4037.0,
+          "low": 3923.0,
+          "close": 3953.0,
+          "volume": 3570963
+        },
+        {
+          "date": "2026-12-18",
+          "open": 4174.9,
+          "high": 4328.0,
+          "low": 4078.8,
+          "close": 4317.1,
+          "volume": 15313332
+        }
+      ]
+    },
+    "CIPLA": {
+      "symbol": "CIPLA",
+      "name": "CIPLA LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 1589.5,
+      "dominant_bias": "bullish",
+      "patterns": [
+        {
+          "id": "bullish_marubozu",
+          "name": "Bullish Marubozu",
+          "japanese": "Marubozu",
+          "kanji": "\u5149\u5934\u5149\u811a\u00b7\u6da8",
+          "bias": "bullish",
+          "candles": 1,
+          "strength": 2,
+          "note": "Buyers controlled the session from open to close with negligible shadows."
+        }
+      ],
+      "technicals": {
+        "trend_10d": "up",
+        "rsi14": 78.9,
+        "ema20_gap_pct": 7.1,
+        "ema50_gap_pct": 10.43,
+        "ema20_above_50": true,
+        "atr14_pct": 2.15,
+        "vol_ratio20": 2.44,
+        "ret_5d_pct": 6.25,
+        "ret_20d_pct": 12.05
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 1438.0,
+          "high": 1471.0,
+          "low": 1429.5,
+          "close": 1464.0,
+          "volume": 4544629
+        },
+        {
+          "date": "2026-12-04",
+          "open": 1470.0,
+          "high": 1480.1,
+          "low": 1448.0,
+          "close": 1470.0,
+          "volume": 2271504
+        },
+        {
+          "date": "2026-12-07",
+          "open": 1468.3,
+          "high": 1508.2,
+          "low": 1468.0,
+          "close": 1488.0,
+          "volume": 2580079
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1494.2,
+          "high": 1518.5,
+          "low": 1486.4,
+          "close": 1498.9,
+          "volume": 1827883
+        },
+        {
+          "date": "2026-12-09",
+          "open": 1503.0,
+          "high": 1503.0,
+          "low": 1476.9,
+          "close": 1487.0,
+          "volume": 1314967
+        },
+        {
+          "date": "2026-12-10",
+          "open": 1482.0,
+          "high": 1507.4,
+          "low": 1482.0,
+          "close": 1492.0,
+          "volume": 1604272
+        },
+        {
+          "date": "2026-12-11",
+          "open": 1482.8,
+          "high": 1509.8,
+          "low": 1482.8,
+          "close": 1496.0,
+          "volume": 1143795
+        },
+        {
+          "date": "2026-12-14",
+          "open": 1510.0,
+          "high": 1528.6,
+          "low": 1500.3,
+          "close": 1508.5,
+          "volume": 1271874
+        },
+        {
+          "date": "2026-12-15",
+          "open": 1520.1,
+          "high": 1531.7,
+          "low": 1498.9,
+          "close": 1523.0,
+          "volume": 1821142
+        },
+        {
+          "date": "2026-12-16",
+          "open": 1524.0,
+          "high": 1535.8,
+          "low": 1507.2,
+          "close": 1508.4,
+          "volume": 1339715
+        },
+        {
+          "date": "2026-12-17",
+          "open": 1508.0,
+          "high": 1531.8,
+          "low": 1503.2,
+          "close": 1520.5,
+          "volume": 1248379
+        },
+        {
+          "date": "2026-12-18",
+          "open": 1520.5,
+          "high": 1594.9,
+          "low": 1516.5,
+          "close": 1589.5,
+          "volume": 4638622
+        }
+      ]
+    },
+    "COALINDIA": {
+      "symbol": "COALINDIA",
+      "name": "COAL INDIA LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 388.15,
+      "dominant_bias": "neutral",
+      "patterns": [],
+      "technicals": {
+        "trend_10d": "sideways",
+        "rsi14": 46.0,
+        "ema20_gap_pct": -0.33,
+        "ema50_gap_pct": -2.13,
+        "ema20_above_50": false,
+        "atr14_pct": 1.45,
+        "vol_ratio20": 0.69,
+        "ret_5d_pct": -0.36,
+        "ret_20d_pct": -0.86
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 393.5,
+          "high": 395.5,
+          "low": 388.7,
+          "close": 390.5,
+          "volume": 4896515
+        },
+        {
+          "date": "2026-12-04",
+          "open": 390.5,
+          "high": 392.1,
+          "low": 387.5,
+          "close": 387.5,
+          "volume": 5631573
+        },
+        {
+          "date": "2026-12-07",
+          "open": 388.9,
+          "high": 391.95,
+          "low": 388.15,
+          "close": 390.5,
+          "volume": 7745023
+        },
+        {
+          "date": "2026-12-08",
+          "open": 390.5,
+          "high": 392.3,
+          "low": 389.25,
+          "close": 391.1,
+          "volume": 7197710
+        },
+        {
+          "date": "2026-12-09",
+          "open": 391.5,
+          "high": 392.3,
+          "low": 389.1,
+          "close": 389.2,
+          "volume": 8789504
+        },
+        {
+          "date": "2026-12-10",
+          "open": 393.1,
+          "high": 393.6,
+          "low": 385.35,
+          "close": 385.9,
+          "volume": 8501195
+        },
+        {
+          "date": "2026-12-11",
+          "open": 385.35,
+          "high": 391.55,
+          "low": 384.5,
+          "close": 389.55,
+          "volume": 9212438
+        },
+        {
+          "date": "2026-12-14",
+          "open": 389.55,
+          "high": 390.6,
+          "low": 385.4,
+          "close": 387.75,
+          "volume": 6503516
+        },
+        {
+          "date": "2026-12-15",
+          "open": 389.0,
+          "high": 389.0,
+          "low": 384.75,
+          "close": 384.95,
+          "volume": 6582288
+        },
+        {
+          "date": "2026-12-16",
+          "open": 384.55,
+          "high": 388.0,
+          "low": 382.2,
+          "close": 382.2,
+          "volume": 6278387
+        },
+        {
+          "date": "2026-12-17",
+          "open": 382.2,
+          "high": 388.2,
+          "low": 381.85,
+          "close": 387.3,
+          "volume": 4674419
+        },
+        {
+          "date": "2026-12-18",
+          "open": 387.0,
+          "high": 391.2,
+          "low": 386.25,
+          "close": 388.15,
+          "volume": 5496604
+        }
+      ]
+    },
+    "DRREDDY": {
+      "symbol": "DRREDDY",
+      "name": "DR. REDDY S LABORATORIES",
+      "last_market_date": "2026-12-18",
+      "last_close": 1385.7,
+      "dominant_bias": "neutral",
+      "patterns": [],
+      "technicals": {
+        "trend_10d": "sideways",
+        "rsi14": 53.3,
+        "ema20_gap_pct": -0.13,
+        "ema50_gap_pct": 2.74,
+        "ema20_above_50": true,
+        "atr14_pct": 2.49,
+        "vol_ratio20": 0.95,
+        "ret_5d_pct": 1.31,
+        "ret_20d_pct": -1.09
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 1369.0,
+          "high": 1405.0,
+          "low": 1369.0,
+          "close": 1405.0,
+          "volume": 2538489
+        },
+        {
+          "date": "2026-12-04",
+          "open": 1405.2,
+          "high": 1408.6,
+          "low": 1377.4,
+          "close": 1383.6,
+          "volume": 1959516
+        },
+        {
+          "date": "2026-12-07",
+          "open": 1395.0,
+          "high": 1441.8,
+          "low": 1392.1,
+          "close": 1437.0,
+          "volume": 5166961
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1437.0,
+          "high": 1452.3,
+          "low": 1421.4,
+          "close": 1446.8,
+          "volume": 2648940
+        },
+        {
+          "date": "2026-12-09",
+          "open": 1444.0,
+          "high": 1449.8,
+          "low": 1428.2,
+          "close": 1444.0,
+          "volume": 1870943
+        },
+        {
+          "date": "2026-12-10",
+          "open": 1442.1,
+          "high": 1450.0,
+          "low": 1413.5,
+          "close": 1417.0,
+          "volume": 1617506
+        },
+        {
+          "date": "2026-12-11",
+          "open": 1410.0,
+          "high": 1420.1,
+          "low": 1366.8,
+          "close": 1367.8,
+          "volume": 2850235
+        },
+        {
+          "date": "2026-12-14",
+          "open": 1369.6,
+          "high": 1393.5,
+          "low": 1364.5,
+          "close": 1372.6,
+          "volume": 2821753
+        },
+        {
+          "date": "2026-12-15",
+          "open": 1384.7,
+          "high": 1389.8,
+          "low": 1365.2,
+          "close": 1383.4,
+          "volume": 1492948
+        },
+        {
+          "date": "2026-12-16",
+          "open": 1383.2,
+          "high": 1386.8,
+          "low": 1353.4,
+          "close": 1371.0,
+          "volume": 1316352
+        },
+        {
+          "date": "2026-12-17",
+          "open": 1367.5,
+          "high": 1398.5,
+          "low": 1365.3,
+          "close": 1395.1,
+          "volume": 1457318
+        },
+        {
+          "date": "2026-12-18",
+          "open": 1393.0,
+          "high": 1393.0,
+          "low": 1372.6,
+          "close": 1385.7,
+          "volume": 2031559
+        }
+      ]
+    },
+    "EICHERMOT": {
+      "symbol": "EICHERMOT",
+      "name": "EICHER MOTORS LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 8411.0,
+      "dominant_bias": "neutral",
+      "patterns": [
+        {
+          "id": "long_legged_doji",
+          "name": "Long-Legged Doji",
+          "japanese": "Juji",
+          "kanji": "\u957f\u817f\u5341\u5b57",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 1,
+          "note": "Wide battle between bulls and bears ending in complete stalemate."
+        }
+      ],
+      "technicals": {
+        "trend_10d": "up",
+        "rsi14": 73.5,
+        "ema20_gap_pct": 2.79,
+        "ema50_gap_pct": 6.48,
+        "ema20_above_50": true,
+        "atr14_pct": 2.03,
+        "vol_ratio20": 0.79,
+        "ret_5d_pct": 1.33,
+        "ret_20d_pct": 4.37
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 8100.0,
+          "high": 8172.0,
+          "low": 8051.0,
+          "close": 8172.0,
+          "volume": 421147
+        },
+        {
+          "date": "2026-12-04",
+          "open": 8160.0,
+          "high": 8167.5,
+          "low": 8055.0,
+          "close": 8100.0,
+          "volume": 347000
+        },
+        {
+          "date": "2026-12-07",
+          "open": 8070.0,
+          "high": 8220.0,
+          "low": 8040.0,
+          "close": 8110.0,
+          "volume": 396899
+        },
+        {
+          "date": "2026-12-08",
+          "open": 8180.0,
+          "high": 8285.0,
+          "low": 8160.0,
+          "close": 8246.0,
+          "volume": 426902
+        },
+        {
+          "date": "2026-12-09",
+          "open": 8214.5,
+          "high": 8244.0,
+          "low": 8110.0,
+          "close": 8229.0,
+          "volume": 422789
+        },
+        {
+          "date": "2026-12-10",
+          "open": 8190.0,
+          "high": 8269.0,
+          "low": 8190.0,
+          "close": 8252.0,
+          "volume": 226436
+        },
+        {
+          "date": "2026-12-11",
+          "open": 8240.0,
+          "high": 8400.0,
+          "low": 8190.0,
+          "close": 8301.0,
+          "volume": 343301
+        },
+        {
+          "date": "2026-12-14",
+          "open": 8340.0,
+          "high": 8349.0,
+          "low": 8198.0,
+          "close": 8328.0,
+          "volume": 231146
+        },
+        {
+          "date": "2026-12-15",
+          "open": 8300.0,
+          "high": 8525.0,
+          "low": 8290.0,
+          "close": 8460.0,
+          "volume": 535301
+        },
+        {
+          "date": "2026-12-16",
+          "open": 8471.0,
+          "high": 8525.0,
+          "low": 8361.5,
+          "close": 8430.0,
+          "volume": 319594
+        },
+        {
+          "date": "2026-12-17",
+          "open": 8400.0,
+          "high": 8405.0,
+          "low": 8262.0,
+          "close": 8356.0,
+          "volume": 223257
+        },
+        {
+          "date": "2026-12-18",
+          "open": 8400.0,
+          "high": 8490.0,
+          "low": 8356.5,
+          "close": 8411.0,
+          "volume": 426403
+        }
+      ]
+    },
+    "ETERNAL": {
+      "symbol": "ETERNAL",
+      "name": "ETERNAL LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 410.25,
+      "dominant_bias": "bearish",
+      "patterns": [
+        {
+          "id": "tweezer_top",
+          "name": "Tweezer Top",
+          "japanese": "Kenuki Tenjo",
+          "kanji": "\u5e73\u5934\u9876",
+          "bias": "bearish",
+          "candles": 2,
+          "strength": 2,
+          "note": "Matching session highs rejected twice at resistance."
+        }
+      ],
+      "technicals": {
+        "trend_10d": "up",
+        "rsi14": 71.3,
+        "ema20_gap_pct": 5.2,
+        "ema50_gap_pct": 11.82,
+        "ema20_above_50": true,
+        "atr14_pct": 2.3,
+        "vol_ratio20": 1.26,
+        "ret_5d_pct": 0.55,
+        "ret_20d_pct": 11.83
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 374.15,
+          "high": 378.3,
+          "low": 370.1,
+          "close": 375.95,
+          "volume": 17459596
+        },
+        {
+          "date": "2026-12-04",
+          "open": 375.0,
+          "high": 375.05,
+          "low": 370.35,
+          "close": 371.45,
+          "volume": 9041695
+        },
+        {
+          "date": "2026-12-07",
+          "open": 371.45,
+          "high": 379.25,
+          "low": 371.45,
+          "close": 379.0,
+          "volume": 11771486
+        },
+        {
+          "date": "2026-12-08",
+          "open": 378.0,
+          "high": 383.35,
+          "low": 375.65,
+          "close": 379.4,
+          "volume": 13803804
+        },
+        {
+          "date": "2026-12-09",
+          "open": 382.0,
+          "high": 405.65,
+          "low": 381.5,
+          "close": 402.35,
+          "volume": 75918770
+        },
+        {
+          "date": "2026-12-10",
+          "open": 410.0,
+          "high": 410.0,
+          "low": 402.0,
+          "close": 406.65,
+          "volume": 33642003
+        },
+        {
+          "date": "2026-12-11",
+          "open": 403.0,
+          "high": 408.2,
+          "low": 399.6,
+          "close": 408.0,
+          "volume": 19776612
+        },
+        {
+          "date": "2026-12-14",
+          "open": 410.0,
+          "high": 412.65,
+          "low": 403.75,
+          "close": 405.3,
+          "volume": 16832722
+        },
+        {
+          "date": "2026-12-15",
+          "open": 408.75,
+          "high": 411.35,
+          "low": 404.9,
+          "close": 408.6,
+          "volume": 14353664
+        },
+        {
+          "date": "2026-12-16",
+          "open": 412.5,
+          "high": 413.95,
+          "low": 405.05,
+          "close": 406.95,
+          "volume": 20735212
+        },
+        {
+          "date": "2026-12-17",
+          "open": 408.0,
+          "high": 413.4,
+          "low": 401.5,
+          "close": 412.35,
+          "volume": 19687093
+        },
+        {
+          "date": "2026-12-18",
+          "open": 411.95,
+          "high": 414.0,
+          "low": 406.85,
+          "close": 410.25,
+          "volume": 28751484
+        }
+      ]
+    },
+    "GRASIM": {
+      "symbol": "GRASIM",
+      "name": "GRASIM INDUSTRIES LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 3136.8,
+      "dominant_bias": "neutral",
+      "patterns": [
+        {
+          "id": "spinning_top",
+          "name": "Spinning Top",
+          "japanese": "Koma",
+          "kanji": "\u7eba\u9524\u7ebf",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 1,
+          "note": "Small real body flanked by shadows \u2014 equilibrium and indecision."
+        }
+      ],
+      "technicals": {
+        "trend_10d": "up",
+        "rsi14": 39.7,
+        "ema20_gap_pct": 0.54,
+        "ema50_gap_pct": 1.04,
+        "ema20_above_50": true,
+        "atr14_pct": 2.28,
+        "vol_ratio20": 0.78,
+        "ret_5d_pct": -0.62,
+        "ret_20d_pct": 0.83
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 3129.2,
+          "high": 3129.2,
+          "low": 3037.8,
+          "close": 3037.8,
+          "volume": 722846
+        },
+        {
+          "date": "2026-12-04",
+          "open": 3049.5,
+          "high": 3058.9,
+          "low": 3010.7,
+          "close": 3026.0,
+          "volume": 650938
+        },
+        {
+          "date": "2026-12-07",
+          "open": 3014.7,
+          "high": 3086.0,
+          "low": 3006.2,
+          "close": 3075.0,
+          "volume": 1037136
+        },
+        {
+          "date": "2026-12-08",
+          "open": 3091.1,
+          "high": 3152.0,
+          "low": 3091.1,
+          "close": 3119.1,
+          "volume": 794571
+        },
+        {
+          "date": "2026-12-09",
+          "open": 3115.1,
+          "high": 3140.0,
+          "low": 3083.2,
+          "close": 3139.2,
+          "volume": 568958
+        },
+        {
+          "date": "2026-12-10",
+          "open": 3116.0,
+          "high": 3230.0,
+          "low": 3116.0,
+          "close": 3171.1,
+          "volume": 904280
+        },
+        {
+          "date": "2026-12-11",
+          "open": 3149.1,
+          "high": 3182.9,
+          "low": 3132.0,
+          "close": 3156.3,
+          "volume": 316561
+        },
+        {
+          "date": "2026-12-14",
+          "open": 3178.0,
+          "high": 3187.0,
+          "low": 3118.0,
+          "close": 3122.9,
+          "volume": 736185
+        },
+        {
+          "date": "2026-12-15",
+          "open": 3147.8,
+          "high": 3174.9,
+          "low": 3126.6,
+          "close": 3144.7,
+          "volume": 327250
+        },
+        {
+          "date": "2026-12-16",
+          "open": 3148.0,
+          "high": 3165.0,
+          "low": 3127.2,
+          "close": 3137.1,
+          "volume": 472830
+        },
+        {
+          "date": "2026-12-17",
+          "open": 3137.1,
+          "high": 3177.0,
+          "low": 3078.0,
+          "close": 3107.8,
+          "volume": 378854
+        },
+        {
+          "date": "2026-12-18",
+          "open": 3122.0,
+          "high": 3168.0,
+          "low": 3089.4,
+          "close": 3136.8,
+          "volume": 524399
+        }
+      ]
+    },
+    "HCLTECH": {
+      "symbol": "HCLTECH",
+      "name": "HCL TECHNOLOGIES LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 1446.1,
+      "dominant_bias": "neutral",
+      "patterns": [
+        {
+          "id": "dragonfly_doji",
+          "name": "Dragonfly Doji",
+          "japanese": "Tonbo",
+          "kanji": "\u873b\u8713\u5341\u5b57",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 2,
+          "note": "Long lower shadow rejected intraday lows and closed back at the high."
+        }
+      ],
+      "technicals": {
+        "trend_10d": "sideways",
+        "rsi14": 51.2,
+        "ema20_gap_pct": -1.28,
+        "ema50_gap_pct": 2.29,
+        "ema20_above_50": true,
+        "atr14_pct": 3.5,
+        "vol_ratio20": 0.68,
+        "ret_5d_pct": -5.86,
+        "ret_20d_pct": 8.49
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 1408.3,
+          "high": 1413.3,
+          "low": 1369.2,
+          "close": 1378.5,
+          "volume": 2079054
+        },
+        {
+          "date": "2026-12-04",
+          "open": 1392.3,
+          "high": 1441.0,
+          "low": 1392.3,
+          "close": 1438.8,
+          "volume": 5107889
+        },
+        {
+          "date": "2026-12-07",
+          "open": 1448.0,
+          "high": 1516.4,
+          "low": 1448.0,
+          "close": 1512.0,
+          "volume": 6567702
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1516.0,
+          "high": 1558.8,
+          "low": 1485.2,
+          "close": 1555.0,
+          "volume": 6168913
+        },
+        {
+          "date": "2026-12-09",
+          "open": 1550.0,
+          "high": 1604.8,
+          "low": 1540.2,
+          "close": 1604.6,
+          "volume": 7689096
+        },
+        {
+          "date": "2026-12-10",
+          "open": 1597.0,
+          "high": 1597.6,
+          "low": 1556.5,
+          "close": 1556.5,
+          "volume": 3702215
+        },
+        {
+          "date": "2026-12-11",
+          "open": 1550.0,
+          "high": 1565.0,
+          "low": 1530.0,
+          "close": 1536.1,
+          "volume": 2407703
+        },
+        {
+          "date": "2026-12-14",
+          "open": 1536.1,
+          "high": 1562.0,
+          "low": 1518.4,
+          "close": 1521.0,
+          "volume": 2406953
+        },
+        {
+          "date": "2026-12-15",
+          "open": 1541.9,
+          "high": 1547.5,
+          "low": 1505.9,
+          "close": 1528.8,
+          "volume": 2833829
+        },
+        {
+          "date": "2026-12-16",
+          "open": 1511.0,
+          "high": 1514.0,
+          "low": 1460.0,
+          "close": 1462.0,
+          "volume": 3841684
+        },
+        {
+          "date": "2026-12-17",
+          "open": 1446.0,
+          "high": 1463.4,
+          "low": 1432.6,
+          "close": 1433.5,
+          "volume": 2705727
+        },
+        {
+          "date": "2026-12-18",
+          "open": 1447.2,
+          "high": 1449.9,
+          "low": 1412.1,
+          "close": 1446.1,
+          "volume": 2655708
+        }
+      ]
+    },
+    "HDFCBANK": {
+      "symbol": "HDFCBANK",
+      "name": "HDFC BANK LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 876.45,
+      "dominant_bias": "neutral",
+      "patterns": [
+        {
+          "id": "long_legged_doji",
+          "name": "Long-Legged Doji",
+          "japanese": "Juji",
+          "kanji": "\u957f\u817f\u5341\u5b57",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 1,
+          "note": "Wide battle between bulls and bears ending in complete stalemate."
+        }
+      ],
+      "technicals": {
+        "trend_10d": "up",
+        "rsi14": 51.4,
+        "ema20_gap_pct": 2.45,
+        "ema50_gap_pct": 7.94,
+        "ema20_above_50": true,
+        "atr14_pct": 1.84,
+        "vol_ratio20": 0.7,
+        "ret_5d_pct": 1.01,
+        "ret_20d_pct": 6.65
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 862.8,
+          "high": 871.75,
+          "low": 855.9,
+          "close": 862.0,
+          "volume": 25079973
+        },
+        {
+          "date": "2026-12-04",
+          "open": 857.2,
+          "high": 871.8,
+          "low": 846.0,
+          "close": 862.1,
+          "volume": 31061292
+        },
+        {
+          "date": "2026-12-07",
+          "open": 866.85,
+          "high": 870.65,
+          "low": 859.5,
+          "close": 869.0,
+          "volume": 16619975
+        },
+        {
+          "date": "2026-12-08",
+          "open": 867.9,
+          "high": 877.95,
+          "low": 867.05,
+          "close": 870.9,
+          "volume": 32458821
+        },
+        {
+          "date": "2026-12-09",
+          "open": 870.5,
+          "high": 873.2,
+          "low": 860.05,
+          "close": 866.5,
+          "volume": 23014064
+        },
+        {
+          "date": "2026-12-10",
+          "open": 859.3,
+          "high": 869.05,
+          "low": 854.0,
+          "close": 854.0,
+          "volume": 23576197
+        },
+        {
+          "date": "2026-12-11",
+          "open": 849.0,
+          "high": 874.0,
+          "low": 848.0,
+          "close": 867.65,
+          "volume": 26261620
+        },
+        {
+          "date": "2026-12-14",
+          "open": 874.55,
+          "high": 879.9,
+          "low": 865.05,
+          "close": 875.0,
+          "volume": 14578449
+        },
+        {
+          "date": "2026-12-15",
+          "open": 878.0,
+          "high": 886.3,
+          "low": 874.1,
+          "close": 874.2,
+          "volume": 32269342
+        },
+        {
+          "date": "2026-12-16",
+          "open": 869.3,
+          "high": 880.6,
+          "low": 868.45,
+          "close": 879.0,
+          "volume": 18040741
+        },
+        {
+          "date": "2026-12-17",
+          "open": 872.45,
+          "high": 878.05,
+          "low": 858.0,
+          "close": 877.5,
+          "volume": 28887540
+        },
+        {
+          "date": "2026-12-18",
+          "open": 875.0,
+          "high": 882.85,
+          "low": 866.95,
+          "close": 876.45,
+          "volume": 23724360
+        }
+      ]
+    },
+    "HDFCLIFE": {
+      "symbol": "HDFCLIFE",
+      "name": "HDFC LIFE INS CO LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 596.7,
+      "dominant_bias": "neutral",
+      "patterns": [],
+      "technicals": {
+        "trend_10d": "up",
+        "rsi14": 48.5,
+        "ema20_gap_pct": 1.14,
+        "ema50_gap_pct": 3.92,
+        "ema20_above_50": true,
+        "atr14_pct": 2.32,
+        "vol_ratio20": 0.73,
+        "ret_5d_pct": 0.82,
+        "ret_20d_pct": 3.41
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 585.45,
+          "high": 586.95,
+          "low": 571.5,
+          "close": 574.4,
+          "volume": 2818234
+        },
+        {
+          "date": "2026-12-04",
+          "open": 574.45,
+          "high": 583.9,
+          "low": 571.0,
+          "close": 575.9,
+          "volume": 1911345
+        },
+        {
+          "date": "2026-12-07",
+          "open": 579.1,
+          "high": 586.7,
+          "low": 574.5,
+          "close": 586.15,
+          "volume": 1132156
+        },
+        {
+          "date": "2026-12-08",
+          "open": 584.0,
+          "high": 591.4,
+          "low": 580.0,
+          "close": 582.7,
+          "volume": 2407181
+        },
+        {
+          "date": "2026-12-09",
+          "open": 583.0,
+          "high": 592.5,
+          "low": 575.9,
+          "close": 576.95,
+          "volume": 3554716
+        },
+        {
+          "date": "2026-12-10",
+          "open": 577.25,
+          "high": 586.7,
+          "low": 573.6,
+          "close": 580.75,
+          "volume": 2651264
+        },
+        {
+          "date": "2026-12-11",
+          "open": 578.0,
+          "high": 591.85,
+          "low": 573.2,
+          "close": 591.85,
+          "volume": 2012517
+        },
+        {
+          "date": "2026-12-14",
+          "open": 594.0,
+          "high": 608.35,
+          "low": 591.35,
+          "close": 602.2,
+          "volume": 3482512
+        },
+        {
+          "date": "2026-12-15",
+          "open": 608.3,
+          "high": 616.7,
+          "low": 598.2,
+          "close": 609.3,
+          "volume": 4465701
+        },
+        {
+          "date": "2026-12-16",
+          "open": 606.9,
+          "high": 614.15,
+          "low": 604.0,
+          "close": 612.65,
+          "volume": 1894926
+        },
+        {
+          "date": "2026-12-17",
+          "open": 611.0,
+          "high": 612.75,
+          "low": 598.75,
+          "close": 604.0,
+          "volume": 2145935
+        },
+        {
+          "date": "2026-12-18",
+          "open": 604.2,
+          "high": 606.0,
+          "low": 592.45,
+          "close": 596.7,
+          "volume": 2301279
+        }
+      ]
+    },
+    "HINDALCO": {
+      "symbol": "HINDALCO",
+      "name": "HINDALCO  INDUSTRIES  LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 925.6,
+      "dominant_bias": "bullish",
+      "patterns": [
+        {
+          "id": "harami_cross",
+          "name": "Harami Cross",
+          "japanese": "Harami Yose",
+          "kanji": "\u5341\u5b57\u5b55\u7ebf",
+          "bias": "bullish",
+          "candles": 2,
+          "strength": 2,
+          "note": "Doji contained wholly inside the prior long body \u2014 sharp loss of momentum."
+        },
+        {
+          "id": "doji",
+          "name": "Doji",
+          "japanese": "Doji",
+          "kanji": "\u5341\u5b57\u661f",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 1,
+          "note": "Open and close virtually equal \u2014 pause or inflection watch."
+        }
+      ],
+      "technicals": {
+        "trend_10d": "sideways",
+        "rsi14": 49.4,
+        "ema20_gap_pct": 0.61,
+        "ema50_gap_pct": -0.23,
+        "ema20_above_50": false,
+        "atr14_pct": 1.98,
+        "vol_ratio20": 1.32,
+        "ret_5d_pct": 2.23,
+        "ret_20d_pct": 1.71
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 922.6,
+          "high": 925.0,
+          "low": 908.7,
+          "close": 914.25,
+          "volume": 4556613
+        },
+        {
+          "date": "2026-12-04",
+          "open": 912.0,
+          "high": 915.0,
+          "low": 900.15,
+          "close": 907.5,
+          "volume": 4675741
+        },
+        {
+          "date": "2026-12-07",
+          "open": 908.0,
+          "high": 925.9,
+          "low": 905.3,
+          "close": 925.9,
+          "volume": 4113902
+        },
+        {
+          "date": "2026-12-08",
+          "open": 921.55,
+          "high": 932.3,
+          "low": 920.4,
+          "close": 924.7,
+          "volume": 4216239
+        },
+        {
+          "date": "2026-12-09",
+          "open": 924.0,
+          "high": 938.7,
+          "low": 922.0,
+          "close": 928.25,
+          "volume": 6158701
+        },
+        {
+          "date": "2026-12-10",
+          "open": 926.0,
+          "high": 928.2,
+          "low": 910.4,
+          "close": 910.4,
+          "volume": 3581761
+        },
+        {
+          "date": "2026-12-11",
+          "open": 899.0,
+          "high": 910.95,
+          "low": 891.45,
+          "close": 905.45,
+          "volume": 3729709
+        },
+        {
+          "date": "2026-12-14",
+          "open": 910.0,
+          "high": 928.05,
+          "low": 909.0,
+          "close": 924.7,
+          "volume": 5976769
+        },
+        {
+          "date": "2026-12-15",
+          "open": 919.85,
+          "high": 930.6,
+          "low": 911.25,
+          "close": 923.95,
+          "volume": 5184864
+        },
+        {
+          "date": "2026-12-16",
+          "open": 924.0,
+          "high": 934.55,
+          "low": 922.75,
+          "close": 925.0,
+          "volume": 5318663
+        },
+        {
+          "date": "2026-12-17",
+          "open": 927.0,
+          "high": 930.7,
+          "low": 910.3,
+          "close": 914.15,
+          "volume": 6106890
+        },
+        {
+          "date": "2026-12-18",
+          "open": 926.95,
+          "high": 939.95,
+          "low": 920.0,
+          "close": 925.6,
+          "volume": 9269925
+        }
+      ]
+    },
+    "HINDUNILVR": {
+      "symbol": "HINDUNILVR",
+      "name": "HINDUSTAN UNILEVER LTD.",
+      "last_market_date": "2026-12-18",
+      "last_close": 2177.6,
+      "dominant_bias": "bullish",
+      "patterns": [
+        {
+          "id": "hammer",
+          "name": "Hammer",
+          "japanese": "Takuri",
+          "kanji": "\u9524\u5b50\u7ebf",
+          "bias": "bullish",
+          "candles": 1,
+          "strength": 2,
+          "note": "Long lower shadow after decline signals strong intraday buying absorption."
+        }
+      ],
+      "technicals": {
+        "trend_10d": "down",
+        "rsi14": 56.1,
+        "ema20_gap_pct": 1.19,
+        "ema50_gap_pct": 5.03,
+        "ema20_above_50": true,
+        "atr14_pct": 2.05,
+        "vol_ratio20": 0.55,
+        "ret_5d_pct": -0.96,
+        "ret_20d_pct": 4.99
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 2156.0,
+          "high": 2167.4,
+          "low": 2121.5,
+          "close": 2167.4,
+          "volume": 1849037
+        },
+        {
+          "date": "2026-12-04",
+          "open": 2164.0,
+          "high": 2224.8,
+          "low": 2157.7,
+          "close": 2207.0,
+          "volume": 3149237
+        },
+        {
+          "date": "2026-12-07",
+          "open": 2213.5,
+          "high": 2227.9,
+          "low": 2190.3,
+          "close": 2227.9,
+          "volume": 2691660
+        },
+        {
+          "date": "2026-12-08",
+          "open": 2228.0,
+          "high": 2272.0,
+          "low": 2224.8,
+          "close": 2253.3,
+          "volume": 3171158
+        },
+        {
+          "date": "2026-12-09",
+          "open": 2251.9,
+          "high": 2251.9,
+          "low": 2205.9,
+          "close": 2233.6,
+          "volume": 2690533
+        },
+        {
+          "date": "2026-12-10",
+          "open": 2222.0,
+          "high": 2244.1,
+          "low": 2207.0,
+          "close": 2220.0,
+          "volume": 2783598
+        },
+        {
+          "date": "2026-12-11",
+          "open": 2215.0,
+          "high": 2230.0,
+          "low": 2192.8,
+          "close": 2198.8,
+          "volume": 1052365
+        },
+        {
+          "date": "2026-12-14",
+          "open": 2200.0,
+          "high": 2227.6,
+          "low": 2165.3,
+          "close": 2184.8,
+          "volume": 895157
+        },
+        {
+          "date": "2026-12-15",
+          "open": 2200.0,
+          "high": 2201.9,
+          "low": 2170.2,
+          "close": 2180.0,
+          "volume": 1456741
+        },
+        {
+          "date": "2026-12-16",
+          "open": 2167.6,
+          "high": 2195.0,
+          "low": 2166.0,
+          "close": 2175.0,
+          "volume": 1000093
+        },
+        {
+          "date": "2026-12-17",
+          "open": 2191.0,
+          "high": 2191.0,
+          "low": 2151.8,
+          "close": 2167.0,
+          "volume": 793510
+        },
+        {
+          "date": "2026-12-18",
+          "open": 2167.0,
+          "high": 2177.6,
+          "low": 2133.0,
+          "close": 2177.6,
+          "volume": 1277897
+        }
+      ]
+    },
+    "ICICIBANK": {
+      "symbol": "ICICIBANK",
+      "name": "ICICI BANK LTD.",
+      "last_market_date": "2026-12-18",
+      "last_close": 1636.3,
+      "dominant_bias": "bearish",
+      "patterns": [
+        {
+          "id": "bearish_marubozu",
+          "name": "Bearish Marubozu",
+          "japanese": "Marubozu",
+          "kanji": "\u5149\u5934\u5149\u811a\u00b7\u8dcc",
+          "bias": "bearish",
+          "candles": 1,
+          "strength": 2,
+          "note": "Sellers controlled the session from open to close with negligible shadows."
+        }
+      ],
+      "technicals": {
+        "trend_10d": "sideways",
+        "rsi14": 38.6,
+        "ema20_gap_pct": 0.1,
+        "ema50_gap_pct": 4.83,
+        "ema20_above_50": true,
+        "atr14_pct": 1.77,
+        "vol_ratio20": 0.64,
+        "ret_5d_pct": -2.25,
+        "ret_20d_pct": 1.7
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 1667.0,
+          "high": 1668.8,
+          "low": 1634.9,
+          "close": 1643.0,
+          "volume": 14556729
+        },
+        {
+          "date": "2026-12-04",
+          "open": 1646.9,
+          "high": 1667.4,
+          "low": 1630.7,
+          "close": 1663.0,
+          "volume": 11493163
+        },
+        {
+          "date": "2026-12-07",
+          "open": 1663.0,
+          "high": 1668.0,
+          "low": 1645.1,
+          "close": 1652.2,
+          "volume": 7661366
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1660.1,
+          "high": 1681.6,
+          "low": 1660.1,
+          "close": 1666.5,
+          "volume": 16452848
+        },
+        {
+          "date": "2026-12-09",
+          "open": 1666.5,
+          "high": 1681.0,
+          "low": 1654.9,
+          "close": 1665.3,
+          "volume": 12957609
+        },
+        {
+          "date": "2026-12-10",
+          "open": 1663.9,
+          "high": 1678.0,
+          "low": 1655.2,
+          "close": 1660.0,
+          "volume": 11109659
+        },
+        {
+          "date": "2026-12-11",
+          "open": 1651.9,
+          "high": 1678.1,
+          "low": 1645.3,
+          "close": 1674.0,
+          "volume": 7872422
+        },
+        {
+          "date": "2026-12-14",
+          "open": 1679.0,
+          "high": 1682.9,
+          "low": 1663.6,
+          "close": 1678.4,
+          "volume": 6989563
+        },
+        {
+          "date": "2026-12-15",
+          "open": 1678.4,
+          "high": 1683.0,
+          "low": 1655.2,
+          "close": 1667.5,
+          "volume": 13580607
+        },
+        {
+          "date": "2026-12-16",
+          "open": 1654.6,
+          "high": 1658.8,
+          "low": 1633.3,
+          "close": 1633.3,
+          "volume": 7981583
+        },
+        {
+          "date": "2026-12-17",
+          "open": 1638.9,
+          "high": 1665.0,
+          "low": 1630.1,
+          "close": 1659.5,
+          "volume": 13097586
+        },
+        {
+          "date": "2026-12-18",
+          "open": 1659.5,
+          "high": 1659.5,
+          "low": 1636.3,
+          "close": 1636.3,
+          "volume": 8801057
+        }
+      ]
+    },
+    "INDIGO": {
+      "symbol": "INDIGO",
+      "name": "INTERGLOBE AVIATION LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 5582.0,
+      "dominant_bias": "bearish",
+      "patterns": [
+        {
+          "id": "hanging_man",
+          "name": "Hanging Man",
+          "japanese": "Kubitsuri",
+          "kanji": "\u4e0a\u540a\u7ebf",
+          "bias": "bearish",
+          "candles": 1,
+          "strength": 2,
+          "note": "Long lower shadow after advance warns sellers tested lower levels (confirm next close)."
+        }
+      ],
+      "technicals": {
+        "trend_10d": "up",
+        "rsi14": 46.6,
+        "ema20_gap_pct": -0.72,
+        "ema50_gap_pct": 3.08,
+        "ema20_above_50": true,
+        "atr14_pct": 2.34,
+        "vol_ratio20": 2.4,
+        "ret_5d_pct": -4.09,
+        "ret_20d_pct": 1.95
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 5481.0,
+          "high": 5499.0,
+          "low": 5429.0,
+          "close": 5499.0,
+          "volume": 437564
+        },
+        {
+          "date": "2026-12-04",
+          "open": 5628.0,
+          "high": 5655.5,
+          "low": 5516.0,
+          "close": 5563.5,
+          "volume": 837673
+        },
+        {
+          "date": "2026-12-07",
+          "open": 5591.5,
+          "high": 5591.5,
+          "low": 5490.0,
+          "close": 5580.0,
+          "volume": 423523
+        },
+        {
+          "date": "2026-12-08",
+          "open": 5600.0,
+          "high": 5695.0,
+          "low": 5598.0,
+          "close": 5675.0,
+          "volume": 749240
+        },
+        {
+          "date": "2026-12-09",
+          "open": 5675.0,
+          "high": 5675.0,
+          "low": 5608.0,
+          "close": 5655.0,
+          "volume": 554137
+        },
+        {
+          "date": "2026-12-10",
+          "open": 5657.5,
+          "high": 5714.5,
+          "low": 5632.0,
+          "close": 5664.0,
+          "volume": 401985
+        },
+        {
+          "date": "2026-12-11",
+          "open": 5631.0,
+          "high": 5820.0,
+          "low": 5617.5,
+          "close": 5820.0,
+          "volume": 1243133
+        },
+        {
+          "date": "2026-12-14",
+          "open": 5800.0,
+          "high": 5822.0,
+          "low": 5707.0,
+          "close": 5742.0,
+          "volume": 705180
+        },
+        {
+          "date": "2026-12-15",
+          "open": 5778.0,
+          "high": 5815.0,
+          "low": 5728.0,
+          "close": 5793.0,
+          "volume": 757107
+        },
+        {
+          "date": "2026-12-16",
+          "open": 5800.0,
+          "high": 5816.0,
+          "low": 5736.0,
+          "close": 5800.0,
+          "volume": 488520
+        },
+        {
+          "date": "2026-12-17",
+          "open": 5737.0,
+          "high": 5739.0,
+          "low": 5616.0,
+          "close": 5710.0,
+          "volume": 841853
+        },
+        {
+          "date": "2026-12-18",
+          "open": 5550.0,
+          "high": 5605.5,
+          "low": 5454.0,
+          "close": 5582.0,
+          "volume": 1900210
+        }
+      ]
+    },
+    "INFY": {
+      "symbol": "INFY",
+      "name": "INFOSYS LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 1098.9,
+      "dominant_bias": "neutral",
+      "patterns": [
+        {
+          "id": "long_legged_doji",
+          "name": "Long-Legged Doji",
+          "japanese": "Juji",
+          "kanji": "\u957f\u817f\u5341\u5b57",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 1,
+          "note": "Wide battle between bulls and bears ending in complete stalemate."
+        }
+      ],
+      "technicals": {
+        "trend_10d": "down",
+        "rsi14": 35.5,
+        "ema20_gap_pct": -5.22,
+        "ema50_gap_pct": -3.94,
+        "ema20_above_50": true,
+        "atr14_pct": 3.06,
+        "vol_ratio20": 0.82,
+        "ret_5d_pct": -8.73,
+        "ret_20d_pct": 0.64
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 1164.0,
+          "high": 1173.0,
+          "low": 1146.8,
+          "close": 1151.8,
+          "volume": 7194576
+        },
+        {
+          "date": "2026-12-04",
+          "open": 1160.0,
+          "high": 1180.9,
+          "low": 1158.1,
+          "close": 1171.3,
+          "volume": 9932814
+        },
+        {
+          "date": "2026-12-07",
+          "open": 1183.0,
+          "high": 1223.0,
+          "low": 1182.1,
+          "close": 1221.9,
+          "volume": 15200229
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1218.0,
+          "high": 1261.5,
+          "low": 1200.4,
+          "close": 1228.9,
+          "volume": 22316496
+        },
+        {
+          "date": "2026-12-09",
+          "open": 1238.0,
+          "high": 1258.6,
+          "low": 1226.3,
+          "close": 1252.8,
+          "volume": 10600421
+        },
+        {
+          "date": "2026-12-10",
+          "open": 1238.9,
+          "high": 1238.9,
+          "low": 1222.2,
+          "close": 1228.0,
+          "volume": 8234536
+        },
+        {
+          "date": "2026-12-11",
+          "open": 1215.0,
+          "high": 1220.0,
+          "low": 1201.8,
+          "close": 1204.0,
+          "volume": 17554732
+        },
+        {
+          "date": "2026-12-14",
+          "open": 1195.8,
+          "high": 1205.7,
+          "low": 1179.4,
+          "close": 1189.2,
+          "volume": 13591758
+        },
+        {
+          "date": "2026-12-15",
+          "open": 1184.5,
+          "high": 1187.0,
+          "low": 1164.1,
+          "close": 1164.1,
+          "volume": 8543085
+        },
+        {
+          "date": "2026-12-16",
+          "open": 1155.5,
+          "high": 1155.5,
+          "low": 1117.1,
+          "close": 1127.8,
+          "volume": 11682131
+        },
+        {
+          "date": "2026-12-17",
+          "open": 1105.0,
+          "high": 1117.5,
+          "low": 1093.4,
+          "close": 1095.2,
+          "volume": 9905685
+        },
+        {
+          "date": "2026-12-18",
+          "open": 1098.2,
+          "high": 1109.0,
+          "low": 1087.8,
+          "close": 1098.9,
+          "volume": 10260690
+        }
+      ]
+    },
+    "ITC": {
+      "symbol": "ITC",
+      "name": "ITC LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 305.0,
+      "dominant_bias": "neutral",
+      "patterns": [],
+      "technicals": {
+        "trend_10d": "sideways",
+        "rsi14": 42.9,
+        "ema20_gap_pct": 1.7,
+        "ema50_gap_pct": 5.12,
+        "ema20_above_50": true,
+        "atr14_pct": 1.91,
+        "vol_ratio20": 1.34,
+        "ret_5d_pct": -0.16,
+        "ret_20d_pct": 1.33
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 303.6,
+          "high": 304.75,
+          "low": 298.15,
+          "close": 299.0,
+          "volume": 18358231
+        },
+        {
+          "date": "2026-12-04",
+          "open": 299.9,
+          "high": 305.0,
+          "low": 297.9,
+          "close": 302.15,
+          "volume": 16022351
+        },
+        {
+          "date": "2026-12-07",
+          "open": 303.0,
+          "high": 304.5,
+          "low": 301.25,
+          "close": 304.5,
+          "volume": 6385534
+        },
+        {
+          "date": "2026-12-08",
+          "open": 303.0,
+          "high": 306.65,
+          "low": 301.8,
+          "close": 301.8,
+          "volume": 9198496
+        },
+        {
+          "date": "2026-12-09",
+          "open": 302.3,
+          "high": 303.2,
+          "low": 299.9,
+          "close": 300.5,
+          "volume": 10331124
+        },
+        {
+          "date": "2026-12-10",
+          "open": 300.0,
+          "high": 303.25,
+          "low": 299.25,
+          "close": 301.1,
+          "volume": 7775233
+        },
+        {
+          "date": "2026-12-11",
+          "open": 301.0,
+          "high": 306.45,
+          "low": 299.1,
+          "close": 305.5,
+          "volume": 15176116
+        },
+        {
+          "date": "2026-12-14",
+          "open": 305.5,
+          "high": 306.6,
+          "low": 299.1,
+          "close": 300.6,
+          "volume": 11094716
+        },
+        {
+          "date": "2026-12-15",
+          "open": 302.0,
+          "high": 302.5,
+          "low": 296.95,
+          "close": 299.1,
+          "volume": 12510544
+        },
+        {
+          "date": "2026-12-16",
+          "open": 297.0,
+          "high": 300.95,
+          "low": 297.0,
+          "close": 298.7,
+          "volume": 9748306
+        },
+        {
+          "date": "2026-12-17",
+          "open": 297.9,
+          "high": 304.4,
+          "low": 292.2,
+          "close": 304.4,
+          "volume": 21540025
+        },
+        {
+          "date": "2026-12-18",
+          "open": 303.4,
+          "high": 305.65,
+          "low": 299.2,
+          "close": 305.0,
+          "volume": 22828162
+        }
+      ]
+    },
+    "JIOFIN": {
+      "symbol": "JIOFIN",
+      "name": "JIO FIN SERVICES LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 210.12,
+      "dominant_bias": "neutral",
+      "patterns": [],
+      "technicals": {
+        "trend_10d": "down",
+        "rsi14": 16.0,
+        "ema20_gap_pct": -2.71,
+        "ema50_gap_pct": -4.38,
+        "ema20_above_50": false,
+        "atr14_pct": 1.77,
+        "vol_ratio20": 1.48,
+        "ret_5d_pct": -1.4,
+        "ret_20d_pct": -7.35
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 219.42,
+          "high": 221.18,
+          "low": 218.01,
+          "close": 218.1,
+          "volume": 6718976
+        },
+        {
+          "date": "2026-12-04",
+          "open": 218.1,
+          "high": 218.68,
+          "low": 214.75,
+          "close": 216.5,
+          "volume": 9926012
+        },
+        {
+          "date": "2026-12-07",
+          "open": 216.5,
+          "high": 217.55,
+          "low": 215.0,
+          "close": 217.4,
+          "volume": 8365236
+        },
+        {
+          "date": "2026-12-08",
+          "open": 217.11,
+          "high": 218.88,
+          "low": 214.0,
+          "close": 214.3,
+          "volume": 9700231
+        },
+        {
+          "date": "2026-12-09",
+          "open": 214.7,
+          "high": 218.0,
+          "low": 213.5,
+          "close": 215.7,
+          "volume": 10780348
+        },
+        {
+          "date": "2026-12-10",
+          "open": 214.89,
+          "high": 215.89,
+          "low": 212.65,
+          "close": 212.65,
+          "volume": 7152688
+        },
+        {
+          "date": "2026-12-11",
+          "open": 211.11,
+          "high": 214.25,
+          "low": 210.01,
+          "close": 213.1,
+          "volume": 7729310
+        },
+        {
+          "date": "2026-12-14",
+          "open": 213.75,
+          "high": 215.24,
+          "low": 211.61,
+          "close": 212.49,
+          "volume": 6931664
+        },
+        {
+          "date": "2026-12-15",
+          "open": 214.5,
+          "high": 214.5,
+          "low": 211.0,
+          "close": 212.45,
+          "volume": 5550317
+        },
+        {
+          "date": "2026-12-16",
+          "open": 212.4,
+          "high": 213.9,
+          "low": 210.55,
+          "close": 210.55,
+          "volume": 7929142
+        },
+        {
+          "date": "2026-12-17",
+          "open": 212.26,
+          "high": 212.65,
+          "low": 208.5,
+          "close": 211.2,
+          "volume": 11292518
+        },
+        {
+          "date": "2026-12-18",
+          "open": 212.0,
+          "high": 212.07,
+          "low": 209.55,
+          "close": 210.12,
+          "volume": 14487062
+        }
+      ]
+    },
+    "JSWSTEEL": {
+      "symbol": "JSWSTEEL",
+      "name": "JSW STEEL LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 1325.4,
+      "dominant_bias": "neutral",
+      "patterns": [],
+      "technicals": {
+        "trend_10d": "sideways",
+        "rsi14": 47.9,
+        "ema20_gap_pct": 0.46,
+        "ema50_gap_pct": 1.49,
+        "ema20_above_50": true,
+        "atr14_pct": 1.96,
+        "vol_ratio20": 0.77,
+        "ret_5d_pct": 1.39,
+        "ret_20d_pct": -0.85
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 1331.1,
+          "high": 1331.1,
+          "low": 1302.0,
+          "close": 1318.3,
+          "volume": 1353113
+        },
+        {
+          "date": "2026-12-04",
+          "open": 1317.1,
+          "high": 1317.7,
+          "low": 1293.2,
+          "close": 1303.6,
+          "volume": 782724
+        },
+        {
+          "date": "2026-12-07",
+          "open": 1301.1,
+          "high": 1346.9,
+          "low": 1301.1,
+          "close": 1346.9,
+          "volume": 1365600
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1346.6,
+          "high": 1355.0,
+          "low": 1340.7,
+          "close": 1353.3,
+          "volume": 1452239
+        },
+        {
+          "date": "2026-12-09",
+          "open": 1347.5,
+          "high": 1360.6,
+          "low": 1343.6,
+          "close": 1358.6,
+          "volume": 2208517
+        },
+        {
+          "date": "2026-12-10",
+          "open": 1355.8,
+          "high": 1356.0,
+          "low": 1311.2,
+          "close": 1315.0,
+          "volume": 1238337
+        },
+        {
+          "date": "2026-12-11",
+          "open": 1308.4,
+          "high": 1311.4,
+          "low": 1296.1,
+          "close": 1307.2,
+          "volume": 1249991
+        },
+        {
+          "date": "2026-12-14",
+          "open": 1313.0,
+          "high": 1318.7,
+          "low": 1299.9,
+          "close": 1309.2,
+          "volume": 1100284
+        },
+        {
+          "date": "2026-12-15",
+          "open": 1313.0,
+          "high": 1316.3,
+          "low": 1295.1,
+          "close": 1302.5,
+          "volume": 1065502
+        },
+        {
+          "date": "2026-12-16",
+          "open": 1299.0,
+          "high": 1328.0,
+          "low": 1298.0,
+          "close": 1312.5,
+          "volume": 2112607
+        },
+        {
+          "date": "2026-12-17",
+          "open": 1310.9,
+          "high": 1321.1,
+          "low": 1295.5,
+          "close": 1312.4,
+          "volume": 1455471
+        },
+        {
+          "date": "2026-12-18",
+          "open": 1317.7,
+          "high": 1325.4,
+          "low": 1307.1,
+          "close": 1325.4,
+          "volume": 1537193
+        }
+      ]
+    },
+    "KOTAKBANK": {
+      "symbol": "KOTAKBANK",
+      "name": "KOTAK MAHINDRA BANK LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 520.85,
+      "dominant_bias": "neutral",
+      "patterns": [
+        {
+          "id": "long_legged_doji",
+          "name": "Long-Legged Doji",
+          "japanese": "Juji",
+          "kanji": "\u957f\u817f\u5341\u5b57",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 1,
+          "note": "Wide battle between bulls and bears ending in complete stalemate."
+        }
+      ],
+      "technicals": {
+        "trend_10d": "down",
+        "rsi14": 57.0,
+        "ema20_gap_pct": 1.74,
+        "ema50_gap_pct": 6.95,
+        "ema20_above_50": true,
+        "atr14_pct": 2.17,
+        "vol_ratio20": 0.94,
+        "ret_5d_pct": 0.07,
+        "ret_20d_pct": 3.55
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 520.1,
+          "high": 521.0,
+          "low": 513.0,
+          "close": 517.35,
+          "volume": 10082024
+        },
+        {
+          "date": "2026-12-04",
+          "open": 519.35,
+          "high": 537.05,
+          "low": 514.0,
+          "close": 529.95,
+          "volume": 21994409
+        },
+        {
+          "date": "2026-12-07",
+          "open": 528.05,
+          "high": 529.0,
+          "low": 516.9,
+          "close": 522.4,
+          "volume": 14951434
+        },
+        {
+          "date": "2026-12-08",
+          "open": 521.0,
+          "high": 525.9,
+          "low": 518.0,
+          "close": 518.8,
+          "volume": 12289889
+        },
+        {
+          "date": "2026-12-09",
+          "open": 521.15,
+          "high": 522.0,
+          "low": 513.1,
+          "close": 518.7,
+          "volume": 14499896
+        },
+        {
+          "date": "2026-12-10",
+          "open": 516.15,
+          "high": 518.5,
+          "low": 509.25,
+          "close": 510.0,
+          "volume": 13546649
+        },
+        {
+          "date": "2026-12-11",
+          "open": 507.0,
+          "high": 520.95,
+          "low": 504.5,
+          "close": 520.5,
+          "volume": 13377402
+        },
+        {
+          "date": "2026-12-14",
+          "open": 523.9,
+          "high": 525.6,
+          "low": 515.0,
+          "close": 522.4,
+          "volume": 9389567
+        },
+        {
+          "date": "2026-12-15",
+          "open": 525.0,
+          "high": 525.0,
+          "low": 513.2,
+          "close": 516.2,
+          "volume": 11142750
+        },
+        {
+          "date": "2026-12-16",
+          "open": 516.3,
+          "high": 522.85,
+          "low": 512.9,
+          "close": 517.0,
+          "volume": 14747300
+        },
+        {
+          "date": "2026-12-17",
+          "open": 518.5,
+          "high": 522.5,
+          "low": 514.8,
+          "close": 518.9,
+          "volume": 10194677
+        },
+        {
+          "date": "2026-12-18",
+          "open": 521.0,
+          "high": 527.5,
+          "low": 517.0,
+          "close": 520.85,
+          "volume": 14090559
+        }
+      ]
+    },
+    "LT": {
+      "symbol": "LT",
+      "name": "LARSEN & TOUBRO LTD.",
+      "last_market_date": "2026-12-18",
+      "last_close": 4324.8,
+      "dominant_bias": "neutral",
+      "patterns": [
+        {
+          "id": "long_legged_doji",
+          "name": "Long-Legged Doji",
+          "japanese": "Juji",
+          "kanji": "\u957f\u817f\u5341\u5b57",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 1,
+          "note": "Wide battle between bulls and bears ending in complete stalemate."
+        }
+      ],
+      "technicals": {
+        "trend_10d": "up",
+        "rsi14": 64.3,
+        "ema20_gap_pct": 3.49,
+        "ema50_gap_pct": 6.17,
+        "ema20_above_50": true,
+        "atr14_pct": 1.52,
+        "vol_ratio20": 1.13,
+        "ret_5d_pct": 3.87,
+        "ret_20d_pct": 2.7
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 4121.0,
+          "high": 4145.6,
+          "low": 4111.1,
+          "close": 4130.0,
+          "volume": 1605473
+        },
+        {
+          "date": "2026-12-04",
+          "open": 4143.0,
+          "high": 4148.0,
+          "low": 4101.0,
+          "close": 4110.7,
+          "volume": 950610
+        },
+        {
+          "date": "2026-12-07",
+          "open": 4100.0,
+          "high": 4150.0,
+          "low": 4091.1,
+          "close": 4150.0,
+          "volume": 1004954
+        },
+        {
+          "date": "2026-12-08",
+          "open": 4144.0,
+          "high": 4195.0,
+          "low": 4135.0,
+          "close": 4160.0,
+          "volume": 2283433
+        },
+        {
+          "date": "2026-12-09",
+          "open": 4177.5,
+          "high": 4212.0,
+          "low": 4120.0,
+          "close": 4137.5,
+          "volume": 2054366
+        },
+        {
+          "date": "2026-12-10",
+          "open": 4121.0,
+          "high": 4154.9,
+          "low": 4113.0,
+          "close": 4113.0,
+          "volume": 996413
+        },
+        {
+          "date": "2026-12-11",
+          "open": 4100.0,
+          "high": 4170.0,
+          "low": 4080.0,
+          "close": 4163.5,
+          "volume": 1565270
+        },
+        {
+          "date": "2026-12-14",
+          "open": 4167.3,
+          "high": 4196.0,
+          "low": 4151.4,
+          "close": 4175.5,
+          "volume": 977267
+        },
+        {
+          "date": "2026-12-15",
+          "open": 4212.4,
+          "high": 4270.0,
+          "low": 4161.7,
+          "close": 4261.0,
+          "volume": 3204156
+        },
+        {
+          "date": "2026-12-16",
+          "open": 4265.9,
+          "high": 4357.9,
+          "low": 4265.0,
+          "close": 4290.0,
+          "volume": 3856181
+        },
+        {
+          "date": "2026-12-17",
+          "open": 4290.0,
+          "high": 4295.0,
+          "low": 4237.0,
+          "close": 4290.0,
+          "volume": 1489158
+        },
+        {
+          "date": "2026-12-18",
+          "open": 4330.0,
+          "high": 4358.5,
+          "low": 4285.5,
+          "close": 4324.8,
+          "volume": 1996623
+        }
+      ]
+    },
+    "M&M": {
+      "symbol": "M&M",
+      "name": "MAHINDRA & MAHINDRA LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 3462.0,
+      "dominant_bias": "neutral",
+      "patterns": [
+        {
+          "id": "long_legged_doji",
+          "name": "Long-Legged Doji",
+          "japanese": "Juji",
+          "kanji": "\u957f\u817f\u5341\u5b57",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 1,
+          "note": "Wide battle between bulls and bears ending in complete stalemate."
+        }
+      ],
+      "technicals": {
+        "trend_10d": "up",
+        "rsi14": 45.7,
+        "ema20_gap_pct": 1.08,
+        "ema50_gap_pct": 4.83,
+        "ema20_above_50": true,
+        "atr14_pct": 2.39,
+        "vol_ratio20": 0.96,
+        "ret_5d_pct": -0.52,
+        "ret_20d_pct": -1.34
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 3428.2,
+          "high": 3459.0,
+          "low": 3368.0,
+          "close": 3391.0,
+          "volume": 1598312
+        },
+        {
+          "date": "2026-12-04",
+          "open": 3404.9,
+          "high": 3444.0,
+          "low": 3365.2,
+          "close": 3385.0,
+          "volume": 1043588
+        },
+        {
+          "date": "2026-12-07",
+          "open": 3366.0,
+          "high": 3391.2,
+          "low": 3337.3,
+          "close": 3370.0,
+          "volume": 1071307
+        },
+        {
+          "date": "2026-12-08",
+          "open": 3355.0,
+          "high": 3440.0,
+          "low": 3355.0,
+          "close": 3403.2,
+          "volume": 2084856
+        },
+        {
+          "date": "2026-12-09",
+          "open": 3383.1,
+          "high": 3400.2,
+          "low": 3348.0,
+          "close": 3366.0,
+          "volume": 1721345
+        },
+        {
+          "date": "2026-12-10",
+          "open": 3360.0,
+          "high": 3436.0,
+          "low": 3358.2,
+          "close": 3406.0,
+          "volume": 1254199
+        },
+        {
+          "date": "2026-12-11",
+          "open": 3388.9,
+          "high": 3502.3,
+          "low": 3367.4,
+          "close": 3480.0,
+          "volume": 2156226
+        },
+        {
+          "date": "2026-12-14",
+          "open": 3513.0,
+          "high": 3528.0,
+          "low": 3464.4,
+          "close": 3525.0,
+          "volume": 2131445
+        },
+        {
+          "date": "2026-12-15",
+          "open": 3510.0,
+          "high": 3539.0,
+          "low": 3472.0,
+          "close": 3523.2,
+          "volume": 2482065
+        },
+        {
+          "date": "2026-12-16",
+          "open": 3512.0,
+          "high": 3542.0,
+          "low": 3473.0,
+          "close": 3489.2,
+          "volume": 1330229
+        },
+        {
+          "date": "2026-12-17",
+          "open": 3479.0,
+          "high": 3498.3,
+          "low": 3405.0,
+          "close": 3492.4,
+          "volume": 2039815
+        },
+        {
+          "date": "2026-12-18",
+          "open": 3462.0,
+          "high": 3489.6,
+          "low": 3445.4,
+          "close": 3462.0,
+          "volume": 2150622
+        }
+      ]
+    },
+    "MARUTI": {
+      "symbol": "MARUTI",
+      "name": "MARUTI SUZUKI INDIA LTD.",
+      "last_market_date": "2026-12-18",
+      "last_close": 13576.0,
+      "dominant_bias": "neutral",
+      "patterns": [],
+      "technicals": {
+        "trend_10d": "sideways",
+        "rsi14": 37.6,
+        "ema20_gap_pct": 0.63,
+        "ema50_gap_pct": 3.79,
+        "ema20_above_50": true,
+        "atr14_pct": 2.16,
+        "vol_ratio20": 0.52,
+        "ret_5d_pct": -1.27,
+        "ret_20d_pct": -0.1
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 13675.0,
+          "high": 13706.0,
+          "low": 13455.0,
+          "close": 13590.0,
+          "volume": 355045
+        },
+        {
+          "date": "2026-12-04",
+          "open": 13579.0,
+          "high": 13624.0,
+          "low": 13400.0,
+          "close": 13521.0,
+          "volume": 322530
+        },
+        {
+          "date": "2026-12-07",
+          "open": 13499.0,
+          "high": 13698.0,
+          "low": 13447.0,
+          "close": 13591.0,
+          "volume": 235617
+        },
+        {
+          "date": "2026-12-08",
+          "open": 13591.0,
+          "high": 13847.0,
+          "low": 13591.0,
+          "close": 13625.0,
+          "volume": 360578
+        },
+        {
+          "date": "2026-12-09",
+          "open": 13625.0,
+          "high": 13659.0,
+          "low": 13484.0,
+          "close": 13500.0,
+          "volume": 307627
+        },
+        {
+          "date": "2026-12-10",
+          "open": 13585.0,
+          "high": 13760.0,
+          "low": 13546.0,
+          "close": 13659.0,
+          "volume": 383175
+        },
+        {
+          "date": "2026-12-11",
+          "open": 13590.0,
+          "high": 13810.0,
+          "low": 13495.0,
+          "close": 13750.0,
+          "volume": 340329
+        },
+        {
+          "date": "2026-12-14",
+          "open": 13678.0,
+          "high": 13778.0,
+          "low": 13326.0,
+          "close": 13655.0,
+          "volume": 286475
+        },
+        {
+          "date": "2026-12-15",
+          "open": 13699.0,
+          "high": 13848.0,
+          "low": 13600.0,
+          "close": 13653.0,
+          "volume": 505528
+        },
+        {
+          "date": "2026-12-16",
+          "open": 13653.0,
+          "high": 13840.0,
+          "low": 13531.0,
+          "close": 13600.0,
+          "volume": 315842
+        },
+        {
+          "date": "2026-12-17",
+          "open": 13600.0,
+          "high": 13615.0,
+          "low": 13271.0,
+          "close": 13507.0,
+          "volume": 220968
+        },
+        {
+          "date": "2026-12-18",
+          "open": 13531.0,
+          "high": 13600.0,
+          "low": 13410.0,
+          "close": 13576.0,
+          "volume": 291999
+        }
+      ]
+    },
+    "MAXHEALTH": {
+      "symbol": "MAXHEALTH",
+      "name": "MAX HEALTHCARE INS LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 1142.9,
+      "dominant_bias": "neutral",
+      "patterns": [],
+      "technicals": {
+        "trend_10d": "up",
+        "rsi14": 67.0,
+        "ema20_gap_pct": 6.41,
+        "ema50_gap_pct": 11.62,
+        "ema20_above_50": true,
+        "atr14_pct": 2.71,
+        "vol_ratio20": 0.71,
+        "ret_5d_pct": 5.64,
+        "ret_20d_pct": 9.83
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 1048.0,
+          "high": 1110.0,
+          "low": 1047.0,
+          "close": 1110.0,
+          "volume": 3762107
+        },
+        {
+          "date": "2026-12-04",
+          "open": 1105.0,
+          "high": 1115.4,
+          "low": 1078.0,
+          "close": 1087.8,
+          "volume": 1845599
+        },
+        {
+          "date": "2026-12-07",
+          "open": 1082.0,
+          "high": 1088.7,
+          "low": 1064.9,
+          "close": 1088.7,
+          "volume": 1201549
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1081.1,
+          "high": 1087.3,
+          "low": 1059.0,
+          "close": 1072.2,
+          "volume": 1825083
+        },
+        {
+          "date": "2026-12-09",
+          "open": 1063.3,
+          "high": 1082.9,
+          "low": 1051.9,
+          "close": 1079.5,
+          "volume": 1322991
+        },
+        {
+          "date": "2026-12-10",
+          "open": 1074.5,
+          "high": 1075.9,
+          "low": 1058.0,
+          "close": 1064.0,
+          "volume": 529965
+        },
+        {
+          "date": "2026-12-11",
+          "open": 1058.7,
+          "high": 1091.1,
+          "low": 1057.9,
+          "close": 1081.9,
+          "volume": 2173939
+        },
+        {
+          "date": "2026-12-14",
+          "open": 1081.9,
+          "high": 1103.0,
+          "low": 1081.9,
+          "close": 1094.3,
+          "volume": 1505859
+        },
+        {
+          "date": "2026-12-15",
+          "open": 1104.0,
+          "high": 1109.8,
+          "low": 1081.6,
+          "close": 1096.4,
+          "volume": 1176311
+        },
+        {
+          "date": "2026-12-16",
+          "open": 1096.1,
+          "high": 1129.5,
+          "low": 1091.1,
+          "close": 1106.5,
+          "volume": 2462528
+        },
+        {
+          "date": "2026-12-17",
+          "open": 1119.1,
+          "high": 1133.0,
+          "low": 1109.0,
+          "close": 1127.0,
+          "volume": 2430106
+        },
+        {
+          "date": "2026-12-18",
+          "open": 1131.5,
+          "high": 1142.9,
+          "low": 1113.5,
+          "close": 1142.9,
+          "volume": 1950443
+        }
+      ]
+    },
+    "NESTLEIND": {
+      "symbol": "NESTLEIND",
+      "name": "NESTLE INDIA LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 1318.1,
+      "dominant_bias": "neutral",
+      "patterns": [],
+      "technicals": {
+        "trend_10d": "sideways",
+        "rsi14": 48.1,
+        "ema20_gap_pct": 1.52,
+        "ema50_gap_pct": 1.18,
+        "ema20_above_50": false,
+        "atr14_pct": 1.9,
+        "vol_ratio20": 1.22,
+        "ret_5d_pct": 2.36,
+        "ret_20d_pct": 1.13
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 1286.6,
+          "high": 1291.5,
+          "low": 1276.5,
+          "close": 1290.0,
+          "volume": 832393
+        },
+        {
+          "date": "2026-12-04",
+          "open": 1293.3,
+          "high": 1316.1,
+          "low": 1290.0,
+          "close": 1294.2,
+          "volume": 880350
+        },
+        {
+          "date": "2026-12-07",
+          "open": 1300.0,
+          "high": 1314.3,
+          "low": 1294.3,
+          "close": 1310.0,
+          "volume": 894909
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1310.0,
+          "high": 1337.5,
+          "low": 1305.6,
+          "close": 1306.0,
+          "volume": 972352
+        },
+        {
+          "date": "2026-12-09",
+          "open": 1302.8,
+          "high": 1309.0,
+          "low": 1291.2,
+          "close": 1297.0,
+          "volume": 1121488
+        },
+        {
+          "date": "2026-12-10",
+          "open": 1289.5,
+          "high": 1300.6,
+          "low": 1282.6,
+          "close": 1282.8,
+          "volume": 653279
+        },
+        {
+          "date": "2026-12-11",
+          "open": 1282.1,
+          "high": 1294.4,
+          "low": 1274.1,
+          "close": 1287.7,
+          "volume": 609910
+        },
+        {
+          "date": "2026-12-14",
+          "open": 1294.9,
+          "high": 1304.0,
+          "low": 1275.5,
+          "close": 1287.3,
+          "volume": 752362
+        },
+        {
+          "date": "2026-12-15",
+          "open": 1289.0,
+          "high": 1299.4,
+          "low": 1281.2,
+          "close": 1288.8,
+          "volume": 767495
+        },
+        {
+          "date": "2026-12-16",
+          "open": 1286.0,
+          "high": 1323.5,
+          "low": 1280.0,
+          "close": 1315.0,
+          "volume": 1744475
+        },
+        {
+          "date": "2026-12-17",
+          "open": 1315.0,
+          "high": 1316.2,
+          "low": 1292.0,
+          "close": 1302.0,
+          "volume": 967015
+        },
+        {
+          "date": "2026-12-18",
+          "open": 1305.0,
+          "high": 1331.0,
+          "low": 1292.8,
+          "close": 1318.1,
+          "volume": 1500249
+        }
+      ]
+    },
+    "NTPC": {
+      "symbol": "NTPC",
+      "name": "NTPC LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 322.55,
+      "dominant_bias": "bullish",
+      "patterns": [
+        {
+          "id": "bullish_marubozu",
+          "name": "Bullish Marubozu",
+          "japanese": "Marubozu",
+          "kanji": "\u5149\u5934\u5149\u811a\u00b7\u6da8",
+          "bias": "bullish",
+          "candles": 1,
+          "strength": 2,
+          "note": "Buyers controlled the session from open to close with negligible shadows."
+        }
+      ],
+      "technicals": {
+        "trend_10d": "sideways",
+        "rsi14": 36.9,
+        "ema20_gap_pct": 0.62,
+        "ema50_gap_pct": 0.36,
+        "ema20_above_50": false,
+        "atr14_pct": 1.91,
+        "vol_ratio20": 0.92,
+        "ret_5d_pct": 1.37,
+        "ret_20d_pct": -0.75
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 326.0,
+          "high": 327.9,
+          "low": 323.1,
+          "close": 326.3,
+          "volume": 10530534
+        },
+        {
+          "date": "2026-12-04",
+          "open": 326.3,
+          "high": 326.35,
+          "low": 321.4,
+          "close": 322.0,
+          "volume": 10113245
+        },
+        {
+          "date": "2026-12-07",
+          "open": 322.0,
+          "high": 328.75,
+          "low": 319.95,
+          "close": 328.75,
+          "volume": 8000316
+        },
+        {
+          "date": "2026-12-08",
+          "open": 327.75,
+          "high": 327.75,
+          "low": 321.45,
+          "close": 322.5,
+          "volume": 15107433
+        },
+        {
+          "date": "2026-12-09",
+          "open": 322.5,
+          "high": 325.15,
+          "low": 317.8,
+          "close": 317.8,
+          "volume": 11260877
+        },
+        {
+          "date": "2026-12-10",
+          "open": 317.8,
+          "high": 320.0,
+          "low": 313.55,
+          "close": 313.55,
+          "volume": 7751712
+        },
+        {
+          "date": "2026-12-11",
+          "open": 313.55,
+          "high": 321.95,
+          "low": 312.35,
+          "close": 318.2,
+          "volume": 12767640
+        },
+        {
+          "date": "2026-12-14",
+          "open": 319.9,
+          "high": 322.7,
+          "low": 318.2,
+          "close": 319.0,
+          "volume": 6677615
+        },
+        {
+          "date": "2026-12-15",
+          "open": 320.45,
+          "high": 320.5,
+          "low": 317.05,
+          "close": 319.0,
+          "volume": 7561954
+        },
+        {
+          "date": "2026-12-16",
+          "open": 318.5,
+          "high": 321.5,
+          "low": 316.55,
+          "close": 318.6,
+          "volume": 7110156
+        },
+        {
+          "date": "2026-12-17",
+          "open": 317.0,
+          "high": 319.25,
+          "low": 315.55,
+          "close": 318.0,
+          "volume": 4127198
+        },
+        {
+          "date": "2026-12-18",
+          "open": 318.0,
+          "high": 322.55,
+          "low": 317.75,
+          "close": 322.55,
+          "volume": 9380425
+        }
+      ]
+    },
+    "ONGC": {
+      "symbol": "ONGC",
+      "name": "OIL AND NATURAL GAS CORP.",
+      "last_market_date": "2026-12-18",
+      "last_close": 217.0,
+      "dominant_bias": "neutral",
+      "patterns": [],
+      "technicals": {
+        "trend_10d": "down",
+        "rsi14": 37.4,
+        "ema20_gap_pct": -1.82,
+        "ema50_gap_pct": -3.52,
+        "ema20_above_50": false,
+        "atr14_pct": 1.47,
+        "vol_ratio20": 0.84,
+        "ret_5d_pct": -1.04,
+        "ret_20d_pct": -3.35
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 222.44,
+          "high": 223.44,
+          "low": 220.62,
+          "close": 223.44,
+          "volume": 7890539
+        },
+        {
+          "date": "2026-12-04",
+          "open": 223.25,
+          "high": 223.25,
+          "low": 220.66,
+          "close": 222.13,
+          "volume": 6516360
+        },
+        {
+          "date": "2026-12-07",
+          "open": 222.13,
+          "high": 225.98,
+          "low": 221.51,
+          "close": 225.98,
+          "volume": 8378834
+        },
+        {
+          "date": "2026-12-08",
+          "open": 225.0,
+          "high": 226.2,
+          "low": 223.69,
+          "close": 225.0,
+          "volume": 10503094
+        },
+        {
+          "date": "2026-12-09",
+          "open": 225.1,
+          "high": 226.15,
+          "low": 221.59,
+          "close": 221.59,
+          "volume": 18154055
+        },
+        {
+          "date": "2026-12-10",
+          "open": 222.0,
+          "high": 222.93,
+          "low": 220.85,
+          "close": 221.4,
+          "volume": 11690760
+        },
+        {
+          "date": "2026-12-11",
+          "open": 220.69,
+          "high": 221.41,
+          "low": 217.95,
+          "close": 219.29,
+          "volume": 12257376
+        },
+        {
+          "date": "2026-12-14",
+          "open": 219.4,
+          "high": 220.42,
+          "low": 218.3,
+          "close": 220.0,
+          "volume": 7451752
+        },
+        {
+          "date": "2026-12-15",
+          "open": 219.75,
+          "high": 219.75,
+          "low": 218.0,
+          "close": 218.0,
+          "volume": 6284955
+        },
+        {
+          "date": "2026-12-16",
+          "open": 218.19,
+          "high": 218.43,
+          "low": 214.18,
+          "close": 214.51,
+          "volume": 8097659
+        },
+        {
+          "date": "2026-12-17",
+          "open": 215.2,
+          "high": 216.3,
+          "low": 214.2,
+          "close": 215.5,
+          "volume": 7436380
+        },
+        {
+          "date": "2026-12-18",
+          "open": 215.94,
+          "high": 218.65,
+          "low": 215.15,
+          "close": 217.0,
+          "volume": 9283921
+        }
+      ]
+    },
+    "POWERGRID": {
+      "symbol": "POWERGRID",
+      "name": "POWER GRID CORP. LTD.",
+      "last_market_date": "2026-12-18",
+      "last_close": 266.4,
+      "dominant_bias": "neutral",
+      "patterns": [],
+      "technicals": {
+        "trend_10d": "up",
+        "rsi14": 36.5,
+        "ema20_gap_pct": 0.43,
+        "ema50_gap_pct": 0.98,
+        "ema20_above_50": true,
+        "atr14_pct": 2.19,
+        "vol_ratio20": 0.59,
+        "ret_5d_pct": 0.36,
+        "ret_20d_pct": 0.72
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 268.5,
+          "high": 271.85,
+          "low": 264.6,
+          "close": 265.0,
+          "volume": 12035357
+        },
+        {
+          "date": "2026-12-04",
+          "open": 265.9,
+          "high": 266.0,
+          "low": 261.55,
+          "close": 261.55,
+          "volume": 8462869
+        },
+        {
+          "date": "2026-12-07",
+          "open": 261.7,
+          "high": 265.3,
+          "low": 261.1,
+          "close": 265.3,
+          "volume": 6175131
+        },
+        {
+          "date": "2026-12-08",
+          "open": 264.25,
+          "high": 265.45,
+          "low": 262.6,
+          "close": 262.6,
+          "volume": 9491342
+        },
+        {
+          "date": "2026-12-09",
+          "open": 263.8,
+          "high": 269.0,
+          "low": 263.4,
+          "close": 269.0,
+          "volume": 11823351
+        },
+        {
+          "date": "2026-12-10",
+          "open": 271.0,
+          "high": 271.0,
+          "low": 263.05,
+          "close": 263.9,
+          "volume": 19069975
+        },
+        {
+          "date": "2026-12-11",
+          "open": 263.4,
+          "high": 267.45,
+          "low": 262.0,
+          "close": 265.45,
+          "volume": 6777939
+        },
+        {
+          "date": "2026-12-14",
+          "open": 266.45,
+          "high": 268.25,
+          "low": 265.1,
+          "close": 268.25,
+          "volume": 7780383
+        },
+        {
+          "date": "2026-12-15",
+          "open": 268.6,
+          "high": 268.75,
+          "low": 261.4,
+          "close": 263.5,
+          "volume": 14447467
+        },
+        {
+          "date": "2026-12-16",
+          "open": 262.25,
+          "high": 265.8,
+          "low": 261.8,
+          "close": 264.15,
+          "volume": 7209340
+        },
+        {
+          "date": "2026-12-17",
+          "open": 264.15,
+          "high": 267.6,
+          "low": 262.45,
+          "close": 267.05,
+          "volume": 5588023
+        },
+        {
+          "date": "2026-12-18",
+          "open": 267.05,
+          "high": 269.05,
+          "low": 265.55,
+          "close": 266.4,
+          "volume": 6873253
+        }
+      ]
+    },
+    "RELIANCE": {
+      "symbol": "RELIANCE",
+      "name": "RELIANCE INDUSTRIES LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 1246.0,
+      "dominant_bias": "neutral",
+      "patterns": [
+        {
+          "id": "long_legged_doji",
+          "name": "Long-Legged Doji",
+          "japanese": "Juji",
+          "kanji": "\u957f\u817f\u5341\u5b57",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 1,
+          "note": "Wide battle between bulls and bears ending in complete stalemate."
+        }
+      ],
+      "technicals": {
+        "trend_10d": "down",
+        "rsi14": 10.3,
+        "ema20_gap_pct": -4.1,
+        "ema50_gap_pct": -3.81,
+        "ema20_above_50": true,
+        "atr14_pct": 2.11,
+        "vol_ratio20": 0.84,
+        "ret_5d_pct": -3.01,
+        "ret_20d_pct": -9.42
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 1358.1,
+          "high": 1360.4,
+          "low": 1330.5,
+          "close": 1335.7,
+          "volume": 25838580
+        },
+        {
+          "date": "2026-12-04",
+          "open": 1335.5,
+          "high": 1346.7,
+          "low": 1322.6,
+          "close": 1341.6,
+          "volume": 16641669
+        },
+        {
+          "date": "2026-12-07",
+          "open": 1337.2,
+          "high": 1348.8,
+          "low": 1319.3,
+          "close": 1339.0,
+          "volume": 18515939
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1329.9,
+          "high": 1341.5,
+          "low": 1321.0,
+          "close": 1327.1,
+          "volume": 23141171
+        },
+        {
+          "date": "2026-12-09",
+          "open": 1322.1,
+          "high": 1326.4,
+          "low": 1298.1,
+          "close": 1324.9,
+          "volume": 22520783
+        },
+        {
+          "date": "2026-12-10",
+          "open": 1320.6,
+          "high": 1323.5,
+          "low": 1275.0,
+          "close": 1278.8,
+          "volume": 20770090
+        },
+        {
+          "date": "2026-12-11",
+          "open": 1274.0,
+          "high": 1291.0,
+          "low": 1269.0,
+          "close": 1284.7,
+          "volume": 13572546
+        },
+        {
+          "date": "2026-12-14",
+          "open": 1285.5,
+          "high": 1294.1,
+          "low": 1276.8,
+          "close": 1283.7,
+          "volume": 8438357
+        },
+        {
+          "date": "2026-12-15",
+          "open": 1285.6,
+          "high": 1289.9,
+          "low": 1270.3,
+          "close": 1271.0,
+          "volume": 15662739
+        },
+        {
+          "date": "2026-12-16",
+          "open": 1268.5,
+          "high": 1273.5,
+          "low": 1238.0,
+          "close": 1240.0,
+          "volume": 11259477
+        },
+        {
+          "date": "2026-12-17",
+          "open": 1241.1,
+          "high": 1247.2,
+          "low": 1227.3,
+          "close": 1244.0,
+          "volume": 18112153
+        },
+        {
+          "date": "2026-12-18",
+          "open": 1247.9,
+          "high": 1261.0,
+          "low": 1239.2,
+          "close": 1246.0,
+          "volume": 14151721
+        }
+      ]
+    },
+    "SBILIFE": {
+      "symbol": "SBILIFE",
+      "name": "SBI LIFE INSURANCE CO LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 1809.7,
+      "dominant_bias": "neutral",
+      "patterns": [
+        {
+          "id": "spinning_top",
+          "name": "Spinning Top",
+          "japanese": "Koma",
+          "kanji": "\u7eba\u9524\u7ebf",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 1,
+          "note": "Small real body flanked by shadows \u2014 equilibrium and indecision."
+        }
+      ],
+      "technicals": {
+        "trend_10d": "sideways",
+        "rsi14": 29.2,
+        "ema20_gap_pct": 0.13,
+        "ema50_gap_pct": 1.52,
+        "ema20_above_50": true,
+        "atr14_pct": 2.22,
+        "vol_ratio20": 0.89,
+        "ret_5d_pct": 1.27,
+        "ret_20d_pct": 0.28
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 1853.0,
+          "high": 1857.9,
+          "low": 1823.1,
+          "close": 1841.2,
+          "volume": 622613
+        },
+        {
+          "date": "2026-12-04",
+          "open": 1840.0,
+          "high": 1850.7,
+          "low": 1821.9,
+          "close": 1825.3,
+          "volume": 580886
+        },
+        {
+          "date": "2026-12-07",
+          "open": 1839.9,
+          "high": 1841.9,
+          "low": 1792.3,
+          "close": 1832.0,
+          "volume": 1400164
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1818.0,
+          "high": 1835.2,
+          "low": 1809.9,
+          "close": 1821.0,
+          "volume": 1070940
+        },
+        {
+          "date": "2026-12-09",
+          "open": 1784.9,
+          "high": 1817.4,
+          "low": 1762.0,
+          "close": 1817.4,
+          "volume": 1358873
+        },
+        {
+          "date": "2026-12-10",
+          "open": 1810.0,
+          "high": 1833.9,
+          "low": 1782.0,
+          "close": 1789.5,
+          "volume": 656539
+        },
+        {
+          "date": "2026-12-11",
+          "open": 1786.4,
+          "high": 1796.9,
+          "low": 1768.3,
+          "close": 1787.0,
+          "volume": 418123
+        },
+        {
+          "date": "2026-12-14",
+          "open": 1799.0,
+          "high": 1808.5,
+          "low": 1768.2,
+          "close": 1774.0,
+          "volume": 752779
+        },
+        {
+          "date": "2026-12-15",
+          "open": 1797.5,
+          "high": 1820.9,
+          "low": 1775.2,
+          "close": 1813.0,
+          "volume": 692569
+        },
+        {
+          "date": "2026-12-16",
+          "open": 1806.0,
+          "high": 1822.1,
+          "low": 1798.1,
+          "close": 1804.1,
+          "volume": 464924
+        },
+        {
+          "date": "2026-12-17",
+          "open": 1800.0,
+          "high": 1839.5,
+          "low": 1786.0,
+          "close": 1812.5,
+          "volume": 1122992
+        },
+        {
+          "date": "2026-12-18",
+          "open": 1814.9,
+          "high": 1824.3,
+          "low": 1792.7,
+          "close": 1809.7,
+          "volume": 864130
+        }
+      ]
+    },
+    "SBIN": {
+      "symbol": "SBIN",
+      "name": "STATE BANK OF INDIA",
+      "last_market_date": "2026-12-18",
+      "last_close": 1112.0,
+      "dominant_bias": "neutral",
+      "patterns": [],
+      "technicals": {
+        "trend_10d": "down",
+        "rsi14": 36.6,
+        "ema20_gap_pct": 0.23,
+        "ema50_gap_pct": 3.38,
+        "ema20_above_50": true,
+        "atr14_pct": 2.12,
+        "vol_ratio20": 1.1,
+        "ret_5d_pct": -2.54,
+        "ret_20d_pct": -3.81
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 1134.0,
+          "high": 1137.2,
+          "low": 1113.0,
+          "close": 1116.0,
+          "volume": 9190334
+        },
+        {
+          "date": "2026-12-04",
+          "open": 1115.2,
+          "high": 1135.0,
+          "low": 1106.8,
+          "close": 1126.9,
+          "volume": 11242399
+        },
+        {
+          "date": "2026-12-07",
+          "open": 1124.1,
+          "high": 1131.6,
+          "low": 1118.4,
+          "close": 1129.8,
+          "volume": 6998150
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1131.1,
+          "high": 1144.6,
+          "low": 1123.0,
+          "close": 1123.0,
+          "volume": 12211537
+        },
+        {
+          "date": "2026-12-09",
+          "open": 1126.2,
+          "high": 1138.8,
+          "low": 1125.6,
+          "close": 1132.5,
+          "volume": 9494571
+        },
+        {
+          "date": "2026-12-10",
+          "open": 1130.0,
+          "high": 1142.9,
+          "low": 1127.0,
+          "close": 1130.5,
+          "volume": 11879088
+        },
+        {
+          "date": "2026-12-11",
+          "open": 1124.0,
+          "high": 1141.0,
+          "low": 1119.2,
+          "close": 1141.0,
+          "volume": 6618708
+        },
+        {
+          "date": "2026-12-14",
+          "open": 1135.0,
+          "high": 1137.7,
+          "low": 1115.4,
+          "close": 1127.1,
+          "volume": 12193815
+        },
+        {
+          "date": "2026-12-15",
+          "open": 1124.0,
+          "high": 1128.9,
+          "low": 1117.5,
+          "close": 1119.4,
+          "volume": 8577712
+        },
+        {
+          "date": "2026-12-16",
+          "open": 1112.0,
+          "high": 1121.6,
+          "low": 1073.0,
+          "close": 1074.0,
+          "volume": 21721125
+        },
+        {
+          "date": "2026-12-17",
+          "open": 1074.0,
+          "high": 1092.8,
+          "low": 1070.7,
+          "close": 1082.8,
+          "volume": 7805318
+        },
+        {
+          "date": "2026-12-18",
+          "open": 1086.1,
+          "high": 1112.0,
+          "low": 1075.5,
+          "close": 1112.0,
+          "volume": 13244651
+        }
+      ]
+    },
+    "SHRIRAMFIN": {
+      "symbol": "SHRIRAMFIN",
+      "name": "SHRIRAM FINANCE LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 889.0,
+      "dominant_bias": "bullish",
+      "patterns": [
+        {
+          "id": "hammer",
+          "name": "Hammer",
+          "japanese": "Takuri",
+          "kanji": "\u9524\u5b50\u7ebf",
+          "bias": "bullish",
+          "candles": 1,
+          "strength": 2,
+          "note": "Long lower shadow after decline signals strong intraday buying absorption."
+        }
+      ],
+      "technicals": {
+        "trend_10d": "down",
+        "rsi14": 30.1,
+        "ema20_gap_pct": -2.5,
+        "ema50_gap_pct": -4.86,
+        "ema20_above_50": false,
+        "atr14_pct": 2.7,
+        "vol_ratio20": 7.32,
+        "ret_5d_pct": -1.86,
+        "ret_20d_pct": -8.66
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 915.0,
+          "high": 927.0,
+          "low": 908.65,
+          "close": 916.35,
+          "volume": 4237859
+        },
+        {
+          "date": "2026-12-04",
+          "open": 915.0,
+          "high": 916.4,
+          "low": 888.1,
+          "close": 903.95,
+          "volume": 10473465
+        },
+        {
+          "date": "2026-12-07",
+          "open": 905.0,
+          "high": 912.0,
+          "low": 889.0,
+          "close": 899.95,
+          "volume": 6135141
+        },
+        {
+          "date": "2026-12-08",
+          "open": 905.5,
+          "high": 933.9,
+          "low": 905.5,
+          "close": 913.85,
+          "volume": 8669177
+        },
+        {
+          "date": "2026-12-09",
+          "open": 905.05,
+          "high": 925.8,
+          "low": 905.05,
+          "close": 914.5,
+          "volume": 5670575
+        },
+        {
+          "date": "2026-12-10",
+          "open": 912.0,
+          "high": 919.95,
+          "low": 896.0,
+          "close": 900.0,
+          "volume": 4237255
+        },
+        {
+          "date": "2026-12-11",
+          "open": 898.15,
+          "high": 907.95,
+          "low": 886.35,
+          "close": 905.85,
+          "volume": 6520648
+        },
+        {
+          "date": "2026-12-14",
+          "open": 908.6,
+          "high": 914.45,
+          "low": 893.3,
+          "close": 898.0,
+          "volume": 5729624
+        },
+        {
+          "date": "2026-12-15",
+          "open": 897.0,
+          "high": 910.0,
+          "low": 890.0,
+          "close": 897.0,
+          "volume": 6570082
+        },
+        {
+          "date": "2026-12-16",
+          "open": 897.05,
+          "high": 909.6,
+          "low": 882.0,
+          "close": 887.9,
+          "volume": 6638630
+        },
+        {
+          "date": "2026-12-17",
+          "open": 885.0,
+          "high": 886.0,
+          "low": 866.6,
+          "close": 871.6,
+          "volume": 7205519
+        },
+        {
+          "date": "2026-12-18",
+          "open": 885.0,
+          "high": 891.3,
+          "low": 858.0,
+          "close": 889.0,
+          "volume": 56655764
+        }
+      ]
+    },
+    "SUNPHARMA": {
+      "symbol": "SUNPHARMA",
+      "name": "SUN PHARMACEUTICAL IND L",
+      "last_market_date": "2026-12-18",
+      "last_close": 2170.8,
+      "dominant_bias": "neutral",
+      "patterns": [],
+      "technicals": {
+        "trend_10d": "up",
+        "rsi14": 71.7,
+        "ema20_gap_pct": 10.2,
+        "ema50_gap_pct": 13.84,
+        "ema20_above_50": true,
+        "atr14_pct": 2.24,
+        "vol_ratio20": 3.46,
+        "ret_5d_pct": 12.65,
+        "ret_20d_pct": 14.25
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 1901.0,
+          "high": 1905.4,
+          "low": 1885.6,
+          "close": 1900.5,
+          "volume": 1529150
+        },
+        {
+          "date": "2026-12-04",
+          "open": 1909.0,
+          "high": 1913.0,
+          "low": 1872.4,
+          "close": 1872.4,
+          "volume": 1647145
+        },
+        {
+          "date": "2026-12-07",
+          "open": 1885.7,
+          "high": 1915.0,
+          "low": 1883.7,
+          "close": 1915.0,
+          "volume": 1774682
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1915.1,
+          "high": 1947.8,
+          "low": 1905.0,
+          "close": 1920.0,
+          "volume": 1704819
+        },
+        {
+          "date": "2026-12-09",
+          "open": 1925.1,
+          "high": 1942.4,
+          "low": 1911.8,
+          "close": 1937.1,
+          "volume": 1465737
+        },
+        {
+          "date": "2026-12-10",
+          "open": 1927.4,
+          "high": 1946.3,
+          "low": 1909.3,
+          "close": 1918.0,
+          "volume": 1874928
+        },
+        {
+          "date": "2026-12-11",
+          "open": 1914.8,
+          "high": 1939.0,
+          "low": 1912.0,
+          "close": 1927.0,
+          "volume": 1809492
+        },
+        {
+          "date": "2026-12-14",
+          "open": 1949.0,
+          "high": 1995.8,
+          "low": 1949.0,
+          "close": 1991.0,
+          "volume": 5133683
+        },
+        {
+          "date": "2026-12-15",
+          "open": 2005.0,
+          "high": 2047.9,
+          "low": 1977.5,
+          "close": 2042.6,
+          "volume": 3788839
+        },
+        {
+          "date": "2026-12-16",
+          "open": 2025.0,
+          "high": 2084.3,
+          "low": 2021.3,
+          "close": 2084.3,
+          "volume": 4722485
+        },
+        {
+          "date": "2026-12-17",
+          "open": 2072.0,
+          "high": 2095.2,
+          "low": 2070.6,
+          "close": 2075.0,
+          "volume": 3105553
+        },
+        {
+          "date": "2026-12-18",
+          "open": 2085.4,
+          "high": 2176.0,
+          "low": 2069.0,
+          "close": 2170.8,
+          "volume": 8564430
+        }
+      ]
+    },
+    "TATACONSUM": {
+      "symbol": "TATACONSUM",
+      "name": "TATA CONSUMER PRODUCT LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 1166.2,
+      "dominant_bias": "neutral",
+      "patterns": [],
+      "technicals": {
+        "trend_10d": "up",
+        "rsi14": 65.8,
+        "ema20_gap_pct": 2.74,
+        "ema50_gap_pct": 6.23,
+        "ema20_above_50": true,
+        "atr14_pct": 2.09,
+        "vol_ratio20": 0.86,
+        "ret_5d_pct": 1.75,
+        "ret_20d_pct": 1.94
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 1119.0,
+          "high": 1130.9,
+          "low": 1110.3,
+          "close": 1125.8,
+          "volume": 939465
+        },
+        {
+          "date": "2026-12-04",
+          "open": 1130.0,
+          "high": 1136.0,
+          "low": 1115.1,
+          "close": 1117.8,
+          "volume": 702760
+        },
+        {
+          "date": "2026-12-07",
+          "open": 1115.7,
+          "high": 1140.0,
+          "low": 1114.2,
+          "close": 1137.4,
+          "volume": 632756
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1136.5,
+          "high": 1165.3,
+          "low": 1136.0,
+          "close": 1154.8,
+          "volume": 1267089
+        },
+        {
+          "date": "2026-12-09",
+          "open": 1156.9,
+          "high": 1159.0,
+          "low": 1133.3,
+          "close": 1145.5,
+          "volume": 1272266
+        },
+        {
+          "date": "2026-12-10",
+          "open": 1137.5,
+          "high": 1145.9,
+          "low": 1126.1,
+          "close": 1132.0,
+          "volume": 868457
+        },
+        {
+          "date": "2026-12-11",
+          "open": 1124.9,
+          "high": 1150.7,
+          "low": 1115.0,
+          "close": 1146.1,
+          "volume": 963097
+        },
+        {
+          "date": "2026-12-14",
+          "open": 1154.6,
+          "high": 1166.2,
+          "low": 1140.6,
+          "close": 1143.9,
+          "volume": 855775
+        },
+        {
+          "date": "2026-12-15",
+          "open": 1155.5,
+          "high": 1165.0,
+          "low": 1143.0,
+          "close": 1144.4,
+          "volume": 1292819
+        },
+        {
+          "date": "2026-12-16",
+          "open": 1146.7,
+          "high": 1157.0,
+          "low": 1142.5,
+          "close": 1152.9,
+          "volume": 638565
+        },
+        {
+          "date": "2026-12-17",
+          "open": 1152.9,
+          "high": 1156.8,
+          "low": 1139.4,
+          "close": 1149.0,
+          "volume": 691343
+        },
+        {
+          "date": "2026-12-18",
+          "open": 1149.0,
+          "high": 1169.7,
+          "low": 1139.2,
+          "close": 1166.2,
+          "volume": 1187305
+        }
+      ]
+    },
+    "TATASTEEL": {
+      "symbol": "TATASTEEL",
+      "name": "TATA STEEL LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 163.04,
+      "dominant_bias": "neutral",
+      "patterns": [],
+      "technicals": {
+        "trend_10d": "sideways",
+        "rsi14": 42.6,
+        "ema20_gap_pct": -1.21,
+        "ema50_gap_pct": -4.67,
+        "ema20_above_50": false,
+        "atr14_pct": 1.76,
+        "vol_ratio20": 0.65,
+        "ret_5d_pct": 1.08,
+        "ret_20d_pct": -9.87
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 161.6,
+          "high": 163.1,
+          "low": 160.12,
+          "close": 161.0,
+          "volume": 27027698
+        },
+        {
+          "date": "2026-12-04",
+          "open": 161.0,
+          "high": 161.9,
+          "low": 158.77,
+          "close": 161.9,
+          "volume": 28310644
+        },
+        {
+          "date": "2026-12-07",
+          "open": 161.3,
+          "high": 162.93,
+          "low": 160.7,
+          "close": 162.5,
+          "volume": 18848453
+        },
+        {
+          "date": "2026-12-08",
+          "open": 162.2,
+          "high": 166.3,
+          "low": 162.01,
+          "close": 165.6,
+          "volume": 35467944
+        },
+        {
+          "date": "2026-12-09",
+          "open": 165.5,
+          "high": 166.12,
+          "low": 163.75,
+          "close": 163.75,
+          "volume": 21278605
+        },
+        {
+          "date": "2026-12-10",
+          "open": 163.75,
+          "high": 164.0,
+          "low": 161.38,
+          "close": 162.16,
+          "volume": 22924564
+        },
+        {
+          "date": "2026-12-11",
+          "open": 160.54,
+          "high": 161.5,
+          "low": 159.5,
+          "close": 161.3,
+          "volume": 20829883
+        },
+        {
+          "date": "2026-12-14",
+          "open": 162.27,
+          "high": 162.98,
+          "low": 160.34,
+          "close": 161.0,
+          "volume": 19579657
+        },
+        {
+          "date": "2026-12-15",
+          "open": 162.0,
+          "high": 162.09,
+          "low": 159.95,
+          "close": 160.0,
+          "volume": 18988560
+        },
+        {
+          "date": "2026-12-16",
+          "open": 159.9,
+          "high": 163.3,
+          "low": 159.75,
+          "close": 162.26,
+          "volume": 24899654
+        },
+        {
+          "date": "2026-12-17",
+          "open": 162.0,
+          "high": 163.39,
+          "low": 160.71,
+          "close": 162.11,
+          "volume": 14783819
+        },
+        {
+          "date": "2026-12-18",
+          "open": 162.55,
+          "high": 163.2,
+          "low": 161.36,
+          "close": 163.04,
+          "volume": 27354668
+        }
+      ]
+    },
+    "TCS": {
+      "symbol": "TCS",
+      "name": "TATA CONSULTANCY SERV LT",
+      "last_market_date": "2026-12-18",
+      "last_close": 2540.0,
+      "dominant_bias": "neutral",
+      "patterns": [],
+      "technicals": {
+        "trend_10d": "down",
+        "rsi14": 45.1,
+        "ema20_gap_pct": -0.91,
+        "ema50_gap_pct": 2.31,
+        "ema20_above_50": true,
+        "atr14_pct": 3.01,
+        "vol_ratio20": 1.11,
+        "ret_5d_pct": -4.03,
+        "ret_20d_pct": 8.42
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 2549.0,
+          "high": 2553.7,
+          "low": 2486.0,
+          "close": 2500.0,
+          "volume": 2581082
+        },
+        {
+          "date": "2026-12-04",
+          "open": 2520.0,
+          "high": 2562.7,
+          "low": 2519.9,
+          "close": 2546.0,
+          "volume": 3788761
+        },
+        {
+          "date": "2026-12-07",
+          "open": 2563.0,
+          "high": 2665.0,
+          "low": 2555.5,
+          "close": 2664.6,
+          "volume": 6417949
+        },
+        {
+          "date": "2026-12-08",
+          "open": 2657.0,
+          "high": 2702.8,
+          "low": 2609.0,
+          "close": 2667.1,
+          "volume": 3949184
+        },
+        {
+          "date": "2026-12-09",
+          "open": 2680.0,
+          "high": 2743.0,
+          "low": 2674.0,
+          "close": 2693.0,
+          "volume": 5232077
+        },
+        {
+          "date": "2026-12-10",
+          "open": 2673.1,
+          "high": 2701.4,
+          "low": 2630.2,
+          "close": 2670.1,
+          "volume": 3140387
+        },
+        {
+          "date": "2026-12-11",
+          "open": 2661.6,
+          "high": 2692.9,
+          "low": 2634.9,
+          "close": 2646.6,
+          "volume": 2690706
+        },
+        {
+          "date": "2026-12-14",
+          "open": 2628.0,
+          "high": 2645.4,
+          "low": 2602.1,
+          "close": 2614.5,
+          "volume": 2379418
+        },
+        {
+          "date": "2026-12-15",
+          "open": 2637.0,
+          "high": 2671.8,
+          "low": 2597.7,
+          "close": 2630.0,
+          "volume": 3070319
+        },
+        {
+          "date": "2026-12-16",
+          "open": 2610.0,
+          "high": 2621.3,
+          "low": 2562.1,
+          "close": 2562.1,
+          "volume": 4094362
+        },
+        {
+          "date": "2026-12-17",
+          "open": 2525.0,
+          "high": 2560.0,
+          "low": 2482.0,
+          "close": 2495.0,
+          "volume": 3840133
+        },
+        {
+          "date": "2026-12-18",
+          "open": 2511.0,
+          "high": 2540.0,
+          "low": 2468.3,
+          "close": 2540.0,
+          "volume": 4418554
+        }
+      ]
+    },
+    "TECHM": {
+      "symbol": "TECHM",
+      "name": "TECH MAHINDRA LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 960.8,
+      "dominant_bias": "neutral",
+      "patterns": [],
+      "technicals": {
+        "trend_10d": "up",
+        "rsi14": 52.3,
+        "ema20_gap_pct": 3.04,
+        "ema50_gap_pct": 7.21,
+        "ema20_above_50": true,
+        "atr14_pct": 3.07,
+        "vol_ratio20": 0.99,
+        "ret_5d_pct": 0.55,
+        "ret_20d_pct": 11.53
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 911.0,
+          "high": 914.3,
+          "low": 886.5,
+          "close": 896.0,
+          "volume": 3686659
+        },
+        {
+          "date": "2026-12-04",
+          "open": 907.25,
+          "high": 925.0,
+          "low": 904.0,
+          "close": 913.9,
+          "volume": 5691016
+        },
+        {
+          "date": "2026-12-07",
+          "open": 919.0,
+          "high": 964.0,
+          "low": 917.0,
+          "close": 963.05,
+          "volume": 11016014
+        },
+        {
+          "date": "2026-12-08",
+          "open": 954.0,
+          "high": 959.95,
+          "low": 923.8,
+          "close": 958.45,
+          "volume": 11759345
+        },
+        {
+          "date": "2026-12-09",
+          "open": 958.45,
+          "high": 972.8,
+          "low": 944.1,
+          "close": 962.25,
+          "volume": 8391086
+        },
+        {
+          "date": "2026-12-10",
+          "open": 957.0,
+          "high": 961.7,
+          "low": 942.3,
+          "close": 947.8,
+          "volume": 6124305
+        },
+        {
+          "date": "2026-12-11",
+          "open": 946.95,
+          "high": 957.5,
+          "low": 941.05,
+          "close": 955.5,
+          "volume": 4997712
+        },
+        {
+          "date": "2026-12-14",
+          "open": 954.0,
+          "high": 963.85,
+          "low": 947.0,
+          "close": 949.0,
+          "volume": 2944266
+        },
+        {
+          "date": "2026-12-15",
+          "open": 953.5,
+          "high": 978.9,
+          "low": 950.05,
+          "close": 958.35,
+          "volume": 8358841
+        },
+        {
+          "date": "2026-12-16",
+          "open": 955.2,
+          "high": 958.25,
+          "low": 935.0,
+          "close": 945.0,
+          "volume": 3547891
+        },
+        {
+          "date": "2026-12-17",
+          "open": 922.2,
+          "high": 952.9,
+          "low": 917.0,
+          "close": 931.5,
+          "volume": 4400426
+        },
+        {
+          "date": "2026-12-18",
+          "open": 940.0,
+          "high": 960.8,
+          "low": 932.65,
+          "close": 960.8,
+          "volume": 5588343
+        }
+      ]
+    },
+    "TITAN": {
+      "symbol": "TITAN",
+      "name": "TITAN COMPANY LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 4662.6,
+      "dominant_bias": "neutral",
+      "patterns": [],
+      "technicals": {
+        "trend_10d": "up",
+        "rsi14": 46.3,
+        "ema20_gap_pct": -1.24,
+        "ema50_gap_pct": -0.95,
+        "ema20_above_50": true,
+        "atr14_pct": 2.5,
+        "vol_ratio20": 0.91,
+        "ret_5d_pct": -3.1,
+        "ret_20d_pct": -0.8
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 4605.5,
+          "high": 4650.8,
+          "low": 4538.0,
+          "close": 4612.4,
+          "volume": 1333961
+        },
+        {
+          "date": "2026-12-04",
+          "open": 4639.9,
+          "high": 4645.0,
+          "low": 4560.0,
+          "close": 4575.0,
+          "volume": 776541
+        },
+        {
+          "date": "2026-12-07",
+          "open": 4575.0,
+          "high": 4684.0,
+          "low": 4555.3,
+          "close": 4668.4,
+          "volume": 809287
+        },
+        {
+          "date": "2026-12-08",
+          "open": 4668.1,
+          "high": 4842.0,
+          "low": 4661.2,
+          "close": 4828.7,
+          "volume": 2072977
+        },
+        {
+          "date": "2026-12-09",
+          "open": 4820.0,
+          "high": 4929.9,
+          "low": 4765.8,
+          "close": 4765.8,
+          "volume": 1508631
+        },
+        {
+          "date": "2026-12-10",
+          "open": 4779.8,
+          "high": 4892.0,
+          "low": 4775.4,
+          "close": 4813.7,
+          "volume": 1042747
+        },
+        {
+          "date": "2026-12-11",
+          "open": 4780.0,
+          "high": 4819.0,
+          "low": 4683.0,
+          "close": 4811.8,
+          "volume": 1239462
+        },
+        {
+          "date": "2026-12-14",
+          "open": 4841.8,
+          "high": 4841.8,
+          "low": 4678.0,
+          "close": 4769.2,
+          "volume": 754339
+        },
+        {
+          "date": "2026-12-15",
+          "open": 4791.0,
+          "high": 4840.0,
+          "low": 4776.6,
+          "close": 4784.5,
+          "volume": 822140
+        },
+        {
+          "date": "2026-12-16",
+          "open": 4790.0,
+          "high": 4809.8,
+          "low": 4715.0,
+          "close": 4734.0,
+          "volume": 514229
+        },
+        {
+          "date": "2026-12-17",
+          "open": 4725.0,
+          "high": 4757.7,
+          "low": 4683.0,
+          "close": 4694.6,
+          "volume": 749452
+        },
+        {
+          "date": "2026-12-18",
+          "open": 4705.3,
+          "high": 4719.0,
+          "low": 4662.6,
+          "close": 4662.6,
+          "volume": 1025539
+        }
+      ]
+    },
+    "TMPV": {
+      "symbol": "TMPV",
+      "name": "TATA MOTORS PASS VEH LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 257.1,
+      "dominant_bias": "neutral",
+      "patterns": [],
+      "technicals": {
+        "trend_10d": "down",
+        "rsi14": 46.4,
+        "ema20_gap_pct": -2.02,
+        "ema50_gap_pct": -5.7,
+        "ema20_above_50": false,
+        "atr14_pct": 2.78,
+        "vol_ratio20": 1.16,
+        "ret_5d_pct": -3.58,
+        "ret_20d_pct": -2.43
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 264.0,
+          "high": 265.85,
+          "low": 257.1,
+          "close": 260.1,
+          "volume": 8055563
+        },
+        {
+          "date": "2026-12-04",
+          "open": 260.0,
+          "high": 260.1,
+          "low": 255.8,
+          "close": 259.0,
+          "volume": 8066349
+        },
+        {
+          "date": "2026-12-07",
+          "open": 259.0,
+          "high": 260.75,
+          "low": 256.75,
+          "close": 260.65,
+          "volume": 5448262
+        },
+        {
+          "date": "2026-12-08",
+          "open": 261.0,
+          "high": 264.75,
+          "low": 259.9,
+          "close": 262.15,
+          "volume": 6290328
+        },
+        {
+          "date": "2026-12-09",
+          "open": 260.0,
+          "high": 262.7,
+          "low": 258.25,
+          "close": 260.75,
+          "volume": 10512459
+        },
+        {
+          "date": "2026-12-10",
+          "open": 259.5,
+          "high": 263.65,
+          "low": 257.1,
+          "close": 258.0,
+          "volume": 12402291
+        },
+        {
+          "date": "2026-12-11",
+          "open": 257.0,
+          "high": 269.9,
+          "low": 253.85,
+          "close": 266.65,
+          "volume": 25494975
+        },
+        {
+          "date": "2026-12-14",
+          "open": 267.25,
+          "high": 268.5,
+          "low": 260.85,
+          "close": 262.8,
+          "volume": 6808814
+        },
+        {
+          "date": "2026-12-15",
+          "open": 264.0,
+          "high": 265.35,
+          "low": 259.8,
+          "close": 261.6,
+          "volume": 7113518
+        },
+        {
+          "date": "2026-12-16",
+          "open": 260.2,
+          "high": 262.4,
+          "low": 257.05,
+          "close": 257.45,
+          "volume": 7137175
+        },
+        {
+          "date": "2026-12-17",
+          "open": 259.8,
+          "high": 259.8,
+          "low": 252.7,
+          "close": 254.0,
+          "volume": 8207064
+        },
+        {
+          "date": "2026-12-18",
+          "open": 254.0,
+          "high": 257.1,
+          "low": 252.1,
+          "close": 257.1,
+          "volume": 13094310
+        }
+      ]
+    },
+    "TRENT": {
+      "symbol": "TRENT",
+      "name": "TRENT LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 3195.9,
+      "dominant_bias": "bearish",
+      "patterns": [
+        {
+          "id": "harami_cross",
+          "name": "Harami Cross",
+          "japanese": "Harami Yose",
+          "kanji": "\u5341\u5b57\u5b55\u7ebf",
+          "bias": "bearish",
+          "candles": 2,
+          "strength": 2,
+          "note": "Doji contained wholly inside the prior long body \u2014 sharp loss of momentum."
+        },
+        {
+          "id": "long_legged_doji",
+          "name": "Long-Legged Doji",
+          "japanese": "Juji",
+          "kanji": "\u957f\u817f\u5341\u5b57",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 1,
+          "note": "Wide battle between bulls and bears ending in complete stalemate."
+        }
+      ],
+      "technicals": {
+        "trend_10d": "down",
+        "rsi14": 40.7,
+        "ema20_gap_pct": -1.02,
+        "ema50_gap_pct": 1.89,
+        "ema20_above_50": true,
+        "atr14_pct": 2.97,
+        "vol_ratio20": 11.96,
+        "ret_5d_pct": -0.9,
+        "ret_20d_pct": -0.9
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 3451.0,
+          "high": 3463.2,
+          "low": 3372.0,
+          "close": 3445.0,
+          "volume": 1054703
+        },
+        {
+          "date": "2026-12-04",
+          "open": 3439.9,
+          "high": 3439.9,
+          "low": 3308.0,
+          "close": 3354.3,
+          "volume": 867233
+        },
+        {
+          "date": "2026-12-07",
+          "open": 3354.4,
+          "high": 3373.3,
+          "low": 3298.0,
+          "close": 3321.1,
+          "volume": 574174
+        },
+        {
+          "date": "2026-12-08",
+          "open": 3323.7,
+          "high": 3340.6,
+          "low": 3268.0,
+          "close": 3302.0,
+          "volume": 705184
+        },
+        {
+          "date": "2026-12-09",
+          "open": 3288.9,
+          "high": 3307.9,
+          "low": 3265.4,
+          "close": 3295.0,
+          "volume": 535284
+        },
+        {
+          "date": "2026-12-10",
+          "open": 3290.0,
+          "high": 3293.7,
+          "low": 3211.7,
+          "close": 3245.7,
+          "volume": 778980
+        },
+        {
+          "date": "2026-12-11",
+          "open": 3231.3,
+          "high": 3245.7,
+          "low": 3206.1,
+          "close": 3225.0,
+          "volume": 343588
+        },
+        {
+          "date": "2026-12-14",
+          "open": 3267.8,
+          "high": 3267.8,
+          "low": 3151.5,
+          "close": 3164.0,
+          "volume": 620796
+        },
+        {
+          "date": "2026-12-15",
+          "open": 3190.0,
+          "high": 3205.5,
+          "low": 3121.3,
+          "close": 3204.2,
+          "volume": 793691
+        },
+        {
+          "date": "2026-12-16",
+          "open": 3176.1,
+          "high": 3188.3,
+          "low": 3104.5,
+          "close": 3155.3,
+          "volume": 1303959
+        },
+        {
+          "date": "2026-12-17",
+          "open": 3149.1,
+          "high": 3249.6,
+          "low": 3140.1,
+          "close": 3221.0,
+          "volume": 1047840
+        },
+        {
+          "date": "2026-12-18",
+          "open": 3209.0,
+          "high": 3286.3,
+          "low": 3147.0,
+          "close": 3195.9,
+          "volume": 11116751
+        }
+      ]
+    },
+    "ULTRACEMCO": {
+      "symbol": "ULTRACEMCO",
+      "name": "ULTRATECH CEMENT LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 12119.0,
+      "dominant_bias": "neutral",
+      "patterns": [],
+      "technicals": {
+        "trend_10d": "up",
+        "rsi14": 31.4,
+        "ema20_gap_pct": -0.61,
+        "ema50_gap_pct": 1.24,
+        "ema20_above_50": true,
+        "atr14_pct": 2.1,
+        "vol_ratio20": 1.1,
+        "ret_5d_pct": -0.66,
+        "ret_20d_pct": -3.51
+      },
+      "recent_candles": [
+        {
+          "date": "2026-12-03",
+          "open": 12361.0,
+          "high": 12398.0,
+          "low": 12075.0,
+          "close": 12223.0,
+          "volume": 326472
+        },
+        {
+          "date": "2026-12-04",
+          "open": 12248.0,
+          "high": 12248.0,
+          "low": 11869.0,
+          "close": 11869.0,
+          "volume": 366088
+        },
+        {
+          "date": "2026-12-07",
+          "open": 11924.0,
+          "high": 12070.0,
+          "low": 11856.0,
+          "close": 12070.0,
+          "volume": 109101
+        },
+        {
+          "date": "2026-12-08",
+          "open": 12099.0,
+          "high": 12307.0,
+          "low": 12090.0,
+          "close": 12307.0,
+          "volume": 227078
+        },
+        {
+          "date": "2026-12-09",
+          "open": 12275.0,
+          "high": 12277.0,
+          "low": 12062.0,
+          "close": 12235.0,
+          "volume": 220291
+        },
+        {
+          "date": "2026-12-10",
+          "open": 12174.0,
+          "high": 12265.0,
+          "low": 12117.0,
+          "close": 12215.0,
+          "volume": 242634
+        },
+        {
+          "date": "2026-12-11",
+          "open": 12150.0,
+          "high": 12278.0,
+          "low": 12053.0,
+          "close": 12200.0,
+          "volume": 338949
+        },
+        {
+          "date": "2026-12-14",
+          "open": 12268.0,
+          "high": 12397.0,
+          "low": 12091.0,
+          "close": 12220.0,
+          "volume": 188651
+        },
+        {
+          "date": "2026-12-15",
+          "open": 12388.0,
+          "high": 12409.0,
+          "low": 12113.0,
+          "close": 12113.0,
+          "volume": 314660
+        },
+        {
+          "date": "2026-12-16",
+          "open": 12150.0,
+          "high": 12199.0,
+          "low": 11981.0,
+          "close": 11990.0,
+          "volume": 160578
+        },
+        {
+          "date": "2026-12-17",
+          "open": 11930.0,
+          "high": 12100.0,
+          "low": 11900.0,
+          "close": 12050.0,
+          "volume": 158658
+        },
+        {
+          "date": "2026-12-18",
+          "open": 12050.0,
+          "high": 12119.0,
+          "low": 11919.0,
+          "close": 12119.0,
+          "volume": 282517
+        }
+      ]
+    }
+  },
+  "errors": []
+}
