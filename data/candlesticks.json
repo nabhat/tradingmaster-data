@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-21T12:29:17.070197+00:00",
+  "generated_at_utc": "2026-12-21T12:29:53.980769+00:00",
   "last_market_date": "2026-12-18",
   "engine": "TA-Lib 0.8+ (61 CDL* patterns) + Steve Nison (1991) trend context",
   "reference": "Steve Nison (1991), Japanese Candlestick Charting Techniques",
-  "elapsed_seconds": 3.26,
+  "elapsed_seconds": 3.14,
   "summary": {
     "total_stocks": 50,
     "with_patterns": 38,
-    "bullish_patterns": 19,
-    "bearish_patterns": 12,
+    "bullish_patterns": 11,
+    "bearish_patterns": 13,
     "pattern_counts": {
       "Spinning Top": 17,
-      "Closing Marubozu": 11,
       "Doji": 11,
       "Long-Legged Doji": 11,
-      "Rickshawman": 10,
+      "Closing Marubozu": 11,
+      "Rickshaw Man": 10,
       "Bearish Belt Hold": 4,
       "Bullish Harami": 4,
       "Hikkake": 4,
@@ -26,8 +26,8 @@
       "Dragonfly Doji": 1,
       "Bearish Engulfing": 1,
       "Hanging Man": 1,
-      "Bullish Engulfing": 1,
-      "Tasukigap": 1
+      "Tasukigap": 1,
+      "Bullish Engulfing": 1
     }
   },
   "stocks": {
@@ -306,21 +306,8 @@
       "name": "APOLLO HOSPITALS ENTER. L",
       "last_market_date": "2026-12-18",
       "last_close": 9628.0,
-      "dominant_bias": "bullish",
+      "dominant_bias": "neutral",
       "patterns": [
-        {
-          "id": "cdlrickshawman",
-          "name": "Rickshawman",
-          "japanese": "CDLRICKSHAWMAN",
-          "kanji": "\u578b",
-          "bias": "bullish",
-          "candles": 2,
-          "strength": 1,
-          "trend_aligned": true,
-          "source": "talib",
-          "signal": 100,
-          "note": "Detected by TA-Lib CDLRICKSHAWMAN (signal=+100)."
-        },
         {
           "id": "cdldoji",
           "name": "Doji",
@@ -346,6 +333,19 @@
           "source": "talib",
           "signal": 100,
           "note": "Wide tug-of-war between bulls and bears ending in stalemate."
+        },
+        {
+          "id": "cdlrickshawman",
+          "name": "Rickshaw Man",
+          "japanese": "Kuruma-hiki",
+          "kanji": "\u4eba\u529b\u8f66\u592b",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 1,
+          "trend_aligned": true,
+          "source": "talib",
+          "signal": 100,
+          "note": "Long-legged Doji with open/close near the midpoint \u2014 pure indecision."
         },
         {
           "id": "cdlspinningtop",
@@ -897,21 +897,8 @@
       "name": "BAJAJ FINSERV LTD.",
       "last_market_date": "2026-12-18",
       "last_close": 1860.1,
-      "dominant_bias": "bullish",
+      "dominant_bias": "neutral",
       "patterns": [
-        {
-          "id": "cdlrickshawman",
-          "name": "Rickshawman",
-          "japanese": "CDLRICKSHAWMAN",
-          "kanji": "\u578b",
-          "bias": "bullish",
-          "candles": 2,
-          "strength": 1,
-          "trend_aligned": true,
-          "source": "talib",
-          "signal": 100,
-          "note": "Detected by TA-Lib CDLRICKSHAWMAN (signal=+100)."
-        },
         {
           "id": "cdldoji",
           "name": "Doji",
@@ -937,6 +924,19 @@
           "source": "talib",
           "signal": 100,
           "note": "Wide tug-of-war between bulls and bears ending in stalemate."
+        },
+        {
+          "id": "cdlrickshawman",
+          "name": "Rickshaw Man",
+          "japanese": "Kuruma-hiki",
+          "kanji": "\u4eba\u529b\u8f66\u592b",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 1,
+          "trend_aligned": true,
+          "source": "talib",
+          "signal": 100,
+          "note": "Long-legged Doji with open/close near the midpoint \u2014 pure indecision."
         },
         {
           "id": "cdlspinningtop",
@@ -2014,21 +2014,8 @@
       "name": "EICHER MOTORS LTD",
       "last_market_date": "2026-12-18",
       "last_close": 8411.0,
-      "dominant_bias": "bullish",
+      "dominant_bias": "neutral",
       "patterns": [
-        {
-          "id": "cdlrickshawman",
-          "name": "Rickshawman",
-          "japanese": "CDLRICKSHAWMAN",
-          "kanji": "\u578b",
-          "bias": "bullish",
-          "candles": 2,
-          "strength": 1,
-          "trend_aligned": true,
-          "source": "talib",
-          "signal": 100,
-          "note": "Detected by TA-Lib CDLRICKSHAWMAN (signal=+100)."
-        },
         {
           "id": "cdldoji",
           "name": "Doji",
@@ -2054,6 +2041,19 @@
           "source": "talib",
           "signal": 100,
           "note": "Wide tug-of-war between bulls and bears ending in stalemate."
+        },
+        {
+          "id": "cdlrickshawman",
+          "name": "Rickshaw Man",
+          "japanese": "Kuruma-hiki",
+          "kanji": "\u4eba\u529b\u8f66\u592b",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 1,
+          "trend_aligned": true,
+          "source": "talib",
+          "signal": 100,
+          "note": "Long-legged Doji with open/close near the midpoint \u2014 pure indecision."
         },
         {
           "id": "cdlspinningtop",
@@ -2632,21 +2632,8 @@
       "name": "HDFC BANK LTD",
       "last_market_date": "2026-12-18",
       "last_close": 876.45,
-      "dominant_bias": "bullish",
+      "dominant_bias": "neutral",
       "patterns": [
-        {
-          "id": "cdlrickshawman",
-          "name": "Rickshawman",
-          "japanese": "CDLRICKSHAWMAN",
-          "kanji": "\u578b",
-          "bias": "bullish",
-          "candles": 2,
-          "strength": 1,
-          "trend_aligned": true,
-          "source": "talib",
-          "signal": 100,
-          "note": "Detected by TA-Lib CDLRICKSHAWMAN (signal=+100)."
-        },
         {
           "id": "cdldoji",
           "name": "Doji",
@@ -2672,6 +2659,19 @@
           "source": "talib",
           "signal": 100,
           "note": "Wide tug-of-war between bulls and bears ending in stalemate."
+        },
+        {
+          "id": "cdlrickshawman",
+          "name": "Rickshaw Man",
+          "japanese": "Kuruma-hiki",
+          "kanji": "\u4eba\u529b\u8f66\u592b",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 1,
+          "trend_aligned": true,
+          "source": "talib",
+          "signal": 100,
+          "note": "Long-legged Doji with open/close near the midpoint \u2014 pure indecision."
         },
         {
           "id": "cdlspinningtop",
@@ -2930,19 +2930,6 @@
       "dominant_bias": "bullish",
       "patterns": [
         {
-          "id": "cdlrickshawman",
-          "name": "Rickshawman",
-          "japanese": "CDLRICKSHAWMAN",
-          "kanji": "\u578b",
-          "bias": "bullish",
-          "candles": 2,
-          "strength": 1,
-          "trend_aligned": true,
-          "source": "talib",
-          "signal": 100,
-          "note": "Detected by TA-Lib CDLRICKSHAWMAN (signal=+100)."
-        },
-        {
           "id": "cdldoji",
           "name": "Doji",
           "japanese": "Doji",
@@ -2967,6 +2954,19 @@
           "source": "talib",
           "signal": 100,
           "note": "Wide tug-of-war between bulls and bears ending in stalemate."
+        },
+        {
+          "id": "cdlrickshawman",
+          "name": "Rickshaw Man",
+          "japanese": "Kuruma-hiki",
+          "kanji": "\u4eba\u529b\u8f66\u592b",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 1,
+          "trend_aligned": true,
+          "source": "talib",
+          "signal": 100,
+          "note": "Long-legged Doji with open/close near the midpoint \u2014 pure indecision."
         },
         {
           "id": "cdlspinningtop",
@@ -3544,21 +3544,8 @@
       "name": "INFOSYS LIMITED",
       "last_market_date": "2026-12-18",
       "last_close": 1098.9,
-      "dominant_bias": "bullish",
+      "dominant_bias": "neutral",
       "patterns": [
-        {
-          "id": "cdlrickshawman",
-          "name": "Rickshawman",
-          "japanese": "CDLRICKSHAWMAN",
-          "kanji": "\u578b",
-          "bias": "bullish",
-          "candles": 2,
-          "strength": 1,
-          "trend_aligned": true,
-          "source": "talib",
-          "signal": 100,
-          "note": "Detected by TA-Lib CDLRICKSHAWMAN (signal=+100)."
-        },
         {
           "id": "cdldoji",
           "name": "Doji",
@@ -3584,6 +3571,19 @@
           "source": "talib",
           "signal": 100,
           "note": "Wide tug-of-war between bulls and bears ending in stalemate."
+        },
+        {
+          "id": "cdlrickshawman",
+          "name": "Rickshaw Man",
+          "japanese": "Kuruma-hiki",
+          "kanji": "\u4eba\u529b\u8f66\u592b",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 1,
+          "trend_aligned": true,
+          "source": "talib",
+          "signal": 100,
+          "note": "Long-legged Doji with open/close near the midpoint \u2014 pure indecision."
         },
         {
           "id": "cdlspinningtop",
@@ -4095,7 +4095,7 @@
       "name": "KOTAK MAHINDRA BANK LTD",
       "last_market_date": "2026-12-18",
       "last_close": 520.85,
-      "dominant_bias": "neutral",
+      "dominant_bias": "bearish",
       "patterns": [
         {
           "id": "cdlhikkake",
@@ -4109,19 +4109,6 @@
           "source": "talib",
           "signal": -100,
           "note": "Inside-bar fake-out followed by a sharp reversal trap."
-        },
-        {
-          "id": "cdlrickshawman",
-          "name": "Rickshawman",
-          "japanese": "CDLRICKSHAWMAN",
-          "kanji": "\u578b",
-          "bias": "bullish",
-          "candles": 2,
-          "strength": 1,
-          "trend_aligned": true,
-          "source": "talib",
-          "signal": 100,
-          "note": "Detected by TA-Lib CDLRICKSHAWMAN (signal=+100)."
         },
         {
           "id": "cdldoji",
@@ -4148,6 +4135,19 @@
           "source": "talib",
           "signal": 100,
           "note": "Wide tug-of-war between bulls and bears ending in stalemate."
+        },
+        {
+          "id": "cdlrickshawman",
+          "name": "Rickshaw Man",
+          "japanese": "Kuruma-hiki",
+          "kanji": "\u4eba\u529b\u8f66\u592b",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 1,
+          "trend_aligned": true,
+          "source": "talib",
+          "signal": 100,
+          "note": "Long-legged Doji with open/close near the midpoint \u2014 pure indecision."
         },
         {
           "id": "cdlspinningtop",
@@ -4282,21 +4282,8 @@
       "name": "LARSEN & TOUBRO LTD.",
       "last_market_date": "2026-12-18",
       "last_close": 4324.8,
-      "dominant_bias": "bullish",
+      "dominant_bias": "neutral",
       "patterns": [
-        {
-          "id": "cdlrickshawman",
-          "name": "Rickshawman",
-          "japanese": "CDLRICKSHAWMAN",
-          "kanji": "\u578b",
-          "bias": "bullish",
-          "candles": 2,
-          "strength": 1,
-          "trend_aligned": true,
-          "source": "talib",
-          "signal": 100,
-          "note": "Detected by TA-Lib CDLRICKSHAWMAN (signal=+100)."
-        },
         {
           "id": "cdldoji",
           "name": "Doji",
@@ -4322,6 +4309,19 @@
           "source": "talib",
           "signal": 100,
           "note": "Wide tug-of-war between bulls and bears ending in stalemate."
+        },
+        {
+          "id": "cdlrickshawman",
+          "name": "Rickshaw Man",
+          "japanese": "Kuruma-hiki",
+          "kanji": "\u4eba\u529b\u8f66\u592b",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 1,
+          "trend_aligned": true,
+          "source": "talib",
+          "signal": 100,
+          "note": "Long-legged Doji with open/close near the midpoint \u2014 pure indecision."
         },
         {
           "id": "cdlspinningtop",
@@ -4456,21 +4456,8 @@
       "name": "MAHINDRA & MAHINDRA LTD",
       "last_market_date": "2026-12-18",
       "last_close": 3462.0,
-      "dominant_bias": "bullish",
+      "dominant_bias": "neutral",
       "patterns": [
-        {
-          "id": "cdlrickshawman",
-          "name": "Rickshawman",
-          "japanese": "CDLRICKSHAWMAN",
-          "kanji": "\u578b",
-          "bias": "bullish",
-          "candles": 2,
-          "strength": 1,
-          "trend_aligned": true,
-          "source": "talib",
-          "signal": 100,
-          "note": "Detected by TA-Lib CDLRICKSHAWMAN (signal=+100)."
-        },
         {
           "id": "cdldoji",
           "name": "Doji",
@@ -4496,6 +4483,19 @@
           "source": "talib",
           "signal": 100,
           "note": "Wide tug-of-war between bulls and bears ending in stalemate."
+        },
+        {
+          "id": "cdlrickshawman",
+          "name": "Rickshaw Man",
+          "japanese": "Kuruma-hiki",
+          "kanji": "\u4eba\u529b\u8f66\u592b",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 1,
+          "trend_aligned": true,
+          "source": "talib",
+          "signal": 100,
+          "note": "Long-legged Doji with open/close near the midpoint \u2014 pure indecision."
         },
         {
           "id": "cdlspinningtop",
@@ -5466,21 +5466,8 @@
       "name": "RELIANCE INDUSTRIES LTD",
       "last_market_date": "2026-12-18",
       "last_close": 1246.0,
-      "dominant_bias": "bullish",
+      "dominant_bias": "neutral",
       "patterns": [
-        {
-          "id": "cdlrickshawman",
-          "name": "Rickshawman",
-          "japanese": "CDLRICKSHAWMAN",
-          "kanji": "\u578b",
-          "bias": "bullish",
-          "candles": 2,
-          "strength": 1,
-          "trend_aligned": true,
-          "source": "talib",
-          "signal": 100,
-          "note": "Detected by TA-Lib CDLRICKSHAWMAN (signal=+100)."
-        },
         {
           "id": "cdldoji",
           "name": "Doji",
@@ -5506,6 +5493,19 @@
           "source": "talib",
           "signal": 100,
           "note": "Wide tug-of-war between bulls and bears ending in stalemate."
+        },
+        {
+          "id": "cdlrickshawman",
+          "name": "Rickshaw Man",
+          "japanese": "Kuruma-hiki",
+          "kanji": "\u4eba\u529b\u8f66\u592b",
+          "bias": "neutral",
+          "candles": 1,
+          "strength": 1,
+          "trend_aligned": true,
+          "source": "talib",
+          "signal": 100,
+          "note": "Long-legged Doji with open/close near the midpoint \u2014 pure indecision."
         },
         {
           "id": "cdlspinningtop",
