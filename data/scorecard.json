@@ -1,0 +1,78 @@
+{
+  "schema_version": 2,
+  "generated_at_utc": "2026-12-21T17:58:55.001880+00:00",
+  "last_market_date": "2026-12-18",
+  "universe": "nifty500",
+  "settled_dates_count": 0,
+  "pending_dates": [
+    "2026-12-18"
+  ],
+  "models": {
+    "lgbm-5d": {
+      "id": "lgbm-5d",
+      "label": "LGBM Rank 5D",
+      "horizon": 5,
+      "windows": {
+        "30d": null,
+        "90d": null,
+        "all": null
+      },
+      "history": []
+    },
+    "lgbm-3d": {
+      "id": "lgbm-3d",
+      "label": "LGBM Rank 3D",
+      "horizon": 3,
+      "windows": {
+        "30d": null,
+        "90d": null,
+        "all": null
+      },
+      "history": []
+    },
+    "consensus": {
+      "id": "consensus",
+      "label": "Consensus",
+      "horizon": 5,
+      "windows": {
+        "30d": null,
+        "90d": null,
+        "all": null
+      },
+      "history": []
+    },
+    "kronos-base": {
+      "id": "kronos-base",
+      "label": "Kronos Base",
+      "horizon": 5,
+      "windows": {
+        "30d": null,
+        "90d": null,
+        "all": null
+      },
+      "history": []
+    },
+    "chronos-2": {
+      "id": "chronos-2",
+      "label": "Chronos-2",
+      "horizon": 5,
+      "windows": {
+        "30d": null,
+        "90d": null,
+        "all": null
+      },
+      "history": []
+    },
+    "chronos-bolt": {
+      "id": "chronos-bolt",
+      "label": "Chronos Bolt",
+      "horizon": 5,
+      "windows": {
+        "30d": null,
+        "90d": null,
+        "all": null
+      },
+      "history": []
+    }
+  }
+}

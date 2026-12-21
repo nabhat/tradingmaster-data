@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-21T17:00:17.434620+00:00",
+  "generated_at_utc": "2026-12-21T17:58:25.180736+00:00",
   "last_market_date": "2026-12-18",
   "universe": "nifty500",
   "model": "amazon/chronos-bolt-base",
@@ -8,7 +8,7 @@
   "model_label": "Chronos Bolt",
   "model_type": "quantile",
   "pred_len": 5,
-  "elapsed_seconds": 8.53,
+  "elapsed_seconds": 8.1,
   "devices": [
     "cuda:0",
     "cuda:1"
@@ -25188,12 +25188,12 @@
       "error": "only 405 candles"
     },
     {
-      "symbol": "BELRISE",
-      "error": "only 389 candles"
-    },
-    {
       "symbol": "BHARATCOAL",
       "error": "only 228 candles"
+    },
+    {
+      "symbol": "BELRISE",
+      "error": "only 389 candles"
     },
     {
       "symbol": "GROWW",

@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-21T16:44:29.123499+00:00",
+  "generated_at_utc": "2026-12-21T17:53:49.780398+00:00",
   "last_market_date": "2026-12-18",
   "universe": "nifty500",
   "engine": "TA-Lib (61 CDL* patterns) + classical trend context",
   "reference": "Classical Japanese Candlestick Charting",
-  "elapsed_seconds": 82.99,
+  "elapsed_seconds": 82.98,
   "summary": {
     "total_stocks": 496,
     "with_patterns": 359,
@@ -41,8 +41,8 @@
       "Inverted Hammer": 3,
       "Xsidegapthree Methods": 3,
       "Doji Star": 3,
-      "Homing Pigeon": 3,
       "Gravestone Doji": 3,
+      "Homing Pigeon": 3,
       "Takuri Line": 2,
       "Bearish Three Inside Up/Down": 2,
       "Advance Block": 2,
@@ -114,7 +114,9 @@
         "ema50_gap_pct": 7.2,
         "ema20_above_50": true,
         "atr14_pct": 2.74,
+        "atr20_pct": 2.71,
         "vol_ratio20": 2.65,
+        "ret_1d_pct": 0.16,
         "ret_5d_pct": 0.4,
         "ret_20d_pct": 5.6,
         "turnover_20d_cr": 109.67
@@ -250,7 +252,9 @@
         "ema50_gap_pct": -7.3,
         "ema20_above_50": false,
         "atr14_pct": 2.67,
+        "atr20_pct": 2.8,
         "vol_ratio20": 0.58,
+        "ret_1d_pct": -0.83,
         "ret_5d_pct": -5.13,
         "ret_20d_pct": -4.12,
         "turnover_20d_cr": 12.77
@@ -386,7 +390,9 @@
         "ema50_gap_pct": -0.52,
         "ema20_above_50": false,
         "atr14_pct": 2.92,
+        "atr20_pct": 3.09,
         "vol_ratio20": 1.12,
+        "ret_1d_pct": 1.36,
         "ret_5d_pct": 2.45,
         "ret_20d_pct": -0.55,
         "turnover_20d_cr": 22.81
@@ -522,7 +528,9 @@
         "ema50_gap_pct": -3.79,
         "ema20_above_50": false,
         "atr14_pct": 2.86,
+        "atr20_pct": 2.98,
         "vol_ratio20": 0.77,
+        "ret_1d_pct": 0.7,
         "ret_5d_pct": -1.49,
         "ret_20d_pct": -2.69,
         "turnover_20d_cr": 21.96
@@ -658,7 +666,9 @@
         "ema50_gap_pct": 5.11,
         "ema20_above_50": true,
         "atr14_pct": 2.54,
+        "atr20_pct": 2.58,
         "vol_ratio20": 1.2,
+        "ret_1d_pct": -0.43,
         "ret_5d_pct": 2.24,
         "ret_20d_pct": 8.01,
         "turnover_20d_cr": 188.46
@@ -780,7 +790,9 @@
         "ema50_gap_pct": 1.16,
         "ema20_above_50": true,
         "atr14_pct": 2.35,
+        "atr20_pct": 2.35,
         "vol_ratio20": 2.16,
+        "ret_1d_pct": 1.23,
         "ret_5d_pct": -0.82,
         "ret_20d_pct": 5.55,
         "turnover_20d_cr": 18.61
@@ -968,7 +980,9 @@
         "ema50_gap_pct": 1.59,
         "ema20_above_50": true,
         "atr14_pct": 2.49,
+        "atr20_pct": 2.56,
         "vol_ratio20": 0.74,
+        "ret_1d_pct": 0.65,
         "ret_5d_pct": -1.12,
         "ret_20d_pct": -1.85,
         "turnover_20d_cr": 115.12
@@ -1104,7 +1118,9 @@
         "ema50_gap_pct": 2.58,
         "ema20_above_50": true,
         "atr14_pct": 4.07,
+        "atr20_pct": 3.99,
         "vol_ratio20": 0.31,
+        "ret_1d_pct": -1.61,
         "ret_5d_pct": -2.74,
         "ret_20d_pct": -1.36,
         "turnover_20d_cr": 49.26
@@ -1226,7 +1242,9 @@
         "ema50_gap_pct": 4.0,
         "ema20_above_50": true,
         "atr14_pct": 3.58,
+        "atr20_pct": 3.66,
         "vol_ratio20": 0.55,
+        "ret_1d_pct": 0.06,
         "ret_5d_pct": 3.4,
         "ret_20d_pct": 3.08,
         "turnover_20d_cr": 20.16
@@ -1375,7 +1393,9 @@
         "ema50_gap_pct": -3.24,
         "ema20_above_50": false,
         "atr14_pct": 3.29,
+        "atr20_pct": 3.43,
         "vol_ratio20": 1.22,
+        "ret_1d_pct": 2.62,
         "ret_5d_pct": -0.14,
         "ret_20d_pct": -4.27,
         "turnover_20d_cr": 16.13
@@ -1511,7 +1531,9 @@
         "ema50_gap_pct": -10.27,
         "ema20_above_50": false,
         "atr14_pct": 2.68,
+        "atr20_pct": 2.68,
         "vol_ratio20": 2.47,
+        "ret_1d_pct": -2.94,
         "ret_5d_pct": -9.15,
         "ret_20d_pct": -15.07,
         "turnover_20d_cr": 18.84
@@ -1647,7 +1669,9 @@
         "ema50_gap_pct": 11.75,
         "ema20_above_50": true,
         "atr14_pct": 2.95,
+        "atr20_pct": 2.98,
         "vol_ratio20": 2.85,
+        "ret_1d_pct": 2.85,
         "ret_5d_pct": 3.89,
         "ret_20d_pct": 16.44,
         "turnover_20d_cr": 63.81
@@ -1769,7 +1793,9 @@
         "ema50_gap_pct": -1.06,
         "ema20_above_50": false,
         "atr14_pct": 3.31,
+        "atr20_pct": 3.44,
         "vol_ratio20": 2.57,
+        "ret_1d_pct": -0.66,
         "ret_5d_pct": 0.75,
         "ret_20d_pct": -0.99,
         "turnover_20d_cr": 41.18
@@ -1905,7 +1931,9 @@
         "ema50_gap_pct": 8.67,
         "ema20_above_50": true,
         "atr14_pct": 2.95,
+        "atr20_pct": 3.1,
         "vol_ratio20": 1.15,
+        "ret_1d_pct": 1.08,
         "ret_5d_pct": 0.08,
         "ret_20d_pct": 6.95,
         "turnover_20d_cr": 169.82
@@ -2093,7 +2121,9 @@
         "ema50_gap_pct": -4.29,
         "ema20_above_50": false,
         "atr14_pct": 3.31,
+        "atr20_pct": 3.41,
         "vol_ratio20": 0.76,
+        "ret_1d_pct": 0.15,
         "ret_5d_pct": -0.68,
         "ret_20d_pct": -10.75,
         "turnover_20d_cr": 317.32
@@ -2229,7 +2259,9 @@
         "ema50_gap_pct": -9.45,
         "ema20_above_50": false,
         "atr14_pct": 2.7,
+        "atr20_pct": 2.81,
         "vol_ratio20": 1.11,
+        "ret_1d_pct": -0.66,
         "ret_5d_pct": -3.62,
         "ret_20d_pct": -11.74,
         "turnover_20d_cr": 445.39
@@ -2365,7 +2397,9 @@
         "ema50_gap_pct": -11.78,
         "ema20_above_50": false,
         "atr14_pct": 3.41,
+        "atr20_pct": 3.52,
         "vol_ratio20": 0.67,
+        "ret_1d_pct": 0.91,
         "ret_5d_pct": -3.03,
         "ret_20d_pct": -21.2,
         "turnover_20d_cr": 528.76
@@ -2501,7 +2535,9 @@
         "ema50_gap_pct": -1.59,
         "ema20_above_50": true,
         "atr14_pct": 2.16,
+        "atr20_pct": 2.24,
         "vol_ratio20": 0.9,
+        "ret_1d_pct": -0.37,
         "ret_5d_pct": -2.52,
         "ret_20d_pct": -4.78,
         "turnover_20d_cr": 551.69
@@ -2637,7 +2673,9 @@
         "ema50_gap_pct": -4.06,
         "ema20_above_50": false,
         "atr14_pct": 2.8,
+        "atr20_pct": 2.88,
         "vol_ratio20": 0.33,
+        "ret_1d_pct": -0.73,
         "ret_5d_pct": 0.86,
         "ret_20d_pct": -9.68,
         "turnover_20d_cr": 1633.71
@@ -2773,7 +2811,9 @@
         "ema50_gap_pct": 12.22,
         "ema20_above_50": true,
         "atr14_pct": 4.11,
+        "atr20_pct": 4.23,
         "vol_ratio20": 1.58,
+        "ret_1d_pct": 5.18,
         "ret_5d_pct": 5.04,
         "ret_20d_pct": 25.61,
         "turnover_20d_cr": 109.11
@@ -2895,7 +2935,9 @@
         "ema50_gap_pct": 8.77,
         "ema20_above_50": true,
         "atr14_pct": 3.25,
+        "atr20_pct": 3.43,
         "vol_ratio20": 0.64,
+        "ret_1d_pct": 0.14,
         "ret_5d_pct": 0.05,
         "ret_20d_pct": 9.73,
         "turnover_20d_cr": 20.23
@@ -3017,7 +3059,9 @@
         "ema50_gap_pct": 14.87,
         "ema20_above_50": true,
         "atr14_pct": 3.5,
+        "atr20_pct": 3.5,
         "vol_ratio20": 1.62,
+        "ret_1d_pct": 1.09,
         "ret_5d_pct": 4.66,
         "ret_20d_pct": 18.81,
         "turnover_20d_cr": 70.72
@@ -3153,7 +3197,9 @@
         "ema50_gap_pct": -13.61,
         "ema20_above_50": false,
         "atr14_pct": 4.67,
+        "atr20_pct": 4.77,
         "vol_ratio20": 0.11,
+        "ret_1d_pct": -0.26,
         "ret_5d_pct": -10.33,
         "ret_20d_pct": -10.36,
         "turnover_20d_cr": 149.44
@@ -3289,7 +3335,9 @@
         "ema50_gap_pct": -6.7,
         "ema20_above_50": false,
         "atr14_pct": 3.59,
+        "atr20_pct": 3.56,
         "vol_ratio20": 1.28,
+        "ret_1d_pct": -0.65,
         "ret_5d_pct": -7.26,
         "ret_20d_pct": -9.17,
         "turnover_20d_cr": 33.17
@@ -3464,7 +3512,9 @@
         "ema50_gap_pct": -8.12,
         "ema20_above_50": false,
         "atr14_pct": 2.69,
+        "atr20_pct": 2.87,
         "vol_ratio20": 1.01,
+        "ret_1d_pct": -0.51,
         "ret_5d_pct": 0.85,
         "ret_20d_pct": -5.84,
         "turnover_20d_cr": 34.39
@@ -3652,7 +3702,9 @@
         "ema50_gap_pct": -4.86,
         "ema20_above_50": false,
         "atr14_pct": 3.34,
+        "atr20_pct": 3.4,
         "vol_ratio20": 3.63,
+        "ret_1d_pct": 1.23,
         "ret_5d_pct": -3.44,
         "ret_20d_pct": -5.96,
         "turnover_20d_cr": 4.67
@@ -3774,7 +3826,9 @@
         "ema50_gap_pct": 0.16,
         "ema20_above_50": false,
         "atr14_pct": 2.44,
+        "atr20_pct": 2.53,
         "vol_ratio20": 0.88,
+        "ret_1d_pct": 0.83,
         "ret_5d_pct": 1.55,
         "ret_20d_pct": 2.66,
         "turnover_20d_cr": 29.12
@@ -3896,7 +3950,9 @@
         "ema50_gap_pct": 3.81,
         "ema20_above_50": false,
         "atr14_pct": 2.12,
+        "atr20_pct": 2.15,
         "vol_ratio20": 2.76,
+        "ret_1d_pct": 3.31,
         "ret_5d_pct": 5.32,
         "ret_20d_pct": 4.81,
         "turnover_20d_cr": 68.7
@@ -4018,7 +4074,9 @@
         "ema50_gap_pct": -2.69,
         "ema20_above_50": true,
         "atr14_pct": 3.43,
+        "atr20_pct": 3.48,
         "vol_ratio20": 0.83,
+        "ret_1d_pct": -0.2,
         "ret_5d_pct": -4.25,
         "ret_20d_pct": -2.72,
         "turnover_20d_cr": 148.76
@@ -4154,7 +4212,9 @@
         "ema50_gap_pct": -8.89,
         "ema20_above_50": false,
         "atr14_pct": 2.77,
+        "atr20_pct": 2.85,
         "vol_ratio20": 1.68,
+        "ret_1d_pct": -1.12,
         "ret_5d_pct": -6.87,
         "ret_20d_pct": -14.06,
         "turnover_20d_cr": 93.47
@@ -4276,7 +4336,9 @@
         "ema50_gap_pct": 8.03,
         "ema20_above_50": true,
         "atr14_pct": 1.67,
+        "atr20_pct": 1.62,
         "vol_ratio20": 2.86,
+        "ret_1d_pct": 1.4,
         "ret_5d_pct": 4.1,
         "ret_20d_pct": 7.19,
         "turnover_20d_cr": 76.07
@@ -4464,7 +4526,9 @@
         "ema50_gap_pct": -12.87,
         "ema20_above_50": false,
         "atr14_pct": 3.45,
+        "atr20_pct": 3.66,
         "vol_ratio20": 1.7,
+        "ret_1d_pct": 0.32,
         "ret_5d_pct": -8.31,
         "ret_20d_pct": -10.34,
         "turnover_20d_cr": 44.05
@@ -4613,7 +4677,9 @@
         "ema50_gap_pct": 14.15,
         "ema20_above_50": true,
         "atr14_pct": 3.54,
+        "atr20_pct": 3.47,
         "vol_ratio20": 0.51,
+        "ret_1d_pct": 1.03,
         "ret_5d_pct": 3.87,
         "ret_20d_pct": 19.69,
         "turnover_20d_cr": 412.29
@@ -4749,7 +4815,9 @@
         "ema50_gap_pct": 9.79,
         "ema20_above_50": true,
         "atr14_pct": 3.13,
+        "atr20_pct": 3.06,
         "vol_ratio20": 0.44,
+        "ret_1d_pct": 1.57,
         "ret_5d_pct": 3.12,
         "ret_20d_pct": 12.5,
         "turnover_20d_cr": 111.95
@@ -4937,7 +5005,9 @@
         "ema50_gap_pct": 9.65,
         "ema20_above_50": true,
         "atr14_pct": 1.88,
+        "atr20_pct": 1.99,
         "vol_ratio20": 0.98,
+        "ret_1d_pct": 0.57,
         "ret_5d_pct": 0.46,
         "ret_20d_pct": 7.91,
         "turnover_20d_cr": 62.35
@@ -5073,7 +5143,9 @@
         "ema50_gap_pct": 4.91,
         "ema20_above_50": false,
         "atr14_pct": 3.97,
+        "atr20_pct": 4.03,
         "vol_ratio20": 1.24,
+        "ret_1d_pct": 4.01,
         "ret_5d_pct": 9.39,
         "ret_20d_pct": 11.6,
         "turnover_20d_cr": 267.64
@@ -5209,7 +5281,9 @@
         "ema50_gap_pct": -10.88,
         "ema20_above_50": false,
         "atr14_pct": 4.04,
+        "atr20_pct": 4.16,
         "vol_ratio20": 0.42,
+        "ret_1d_pct": -1.16,
         "ret_5d_pct": 3.36,
         "ret_20d_pct": -23.15,
         "turnover_20d_cr": 1538.74
@@ -5384,7 +5458,9 @@
         "ema50_gap_pct": 7.72,
         "ema20_above_50": true,
         "atr14_pct": 1.86,
+        "atr20_pct": 1.91,
         "vol_ratio20": 0.79,
+        "ret_1d_pct": 0.55,
         "ret_5d_pct": 2.86,
         "ret_20d_pct": 10.19,
         "turnover_20d_cr": 395.59
@@ -5520,7 +5596,9 @@
         "ema50_gap_pct": 3.76,
         "ema20_above_50": true,
         "atr14_pct": 2.7,
+        "atr20_pct": 2.68,
         "vol_ratio20": 0.7,
+        "ret_1d_pct": -0.71,
         "ret_5d_pct": -3.87,
         "ret_20d_pct": 4.7,
         "turnover_20d_cr": 56.48
@@ -5656,7 +5734,9 @@
         "ema50_gap_pct": -14.11,
         "ema20_above_50": false,
         "atr14_pct": 3.29,
+        "atr20_pct": 3.64,
         "vol_ratio20": 0.69,
+        "ret_1d_pct": -0.44,
         "ret_5d_pct": -3.33,
         "ret_20d_pct": -14.43,
         "turnover_20d_cr": 42.01
@@ -5792,7 +5872,9 @@
         "ema50_gap_pct": -4.3,
         "ema20_above_50": false,
         "atr14_pct": 2.1,
+        "atr20_pct": 2.22,
         "vol_ratio20": 1.49,
+        "ret_1d_pct": -0.97,
         "ret_5d_pct": -1.16,
         "ret_20d_pct": -6.18,
         "turnover_20d_cr": 17.79
@@ -5928,7 +6010,9 @@
         "ema50_gap_pct": 5.58,
         "ema20_above_50": true,
         "atr14_pct": 3.11,
+        "atr20_pct": 3.02,
         "vol_ratio20": 1.46,
+        "ret_1d_pct": -0.26,
         "ret_5d_pct": -4.49,
         "ret_20d_pct": -2.08,
         "turnover_20d_cr": 13.82
@@ -6090,7 +6174,9 @@
         "ema50_gap_pct": -5.33,
         "ema20_above_50": false,
         "atr14_pct": 2.79,
+        "atr20_pct": 2.95,
         "vol_ratio20": 0.74,
+        "ret_1d_pct": -0.75,
         "ret_5d_pct": -3.76,
         "ret_20d_pct": -11.78,
         "turnover_20d_cr": 305.04
@@ -6226,7 +6312,9 @@
         "ema50_gap_pct": 0.18,
         "ema20_above_50": true,
         "atr14_pct": 2.16,
+        "atr20_pct": 2.19,
         "vol_ratio20": 1.13,
+        "ret_1d_pct": -0.89,
         "ret_5d_pct": -3.05,
         "ret_20d_pct": -2.25,
         "turnover_20d_cr": 209.79
@@ -6362,7 +6450,9 @@
         "ema50_gap_pct": 15.07,
         "ema20_above_50": true,
         "atr14_pct": 3.22,
+        "atr20_pct": 3.12,
         "vol_ratio20": 4.03,
+        "ret_1d_pct": 2.28,
         "ret_5d_pct": 10.89,
         "ret_20d_pct": 19.03,
         "turnover_20d_cr": 127.37
@@ -6511,7 +6601,9 @@
         "ema50_gap_pct": -5.59,
         "ema20_above_50": false,
         "atr14_pct": 2.07,
+        "atr20_pct": 2.25,
         "vol_ratio20": 0.65,
+        "ret_1d_pct": -0.95,
         "ret_5d_pct": 0.01,
         "ret_20d_pct": -2.64,
         "turnover_20d_cr": 47.77
@@ -6633,7 +6725,9 @@
         "ema50_gap_pct": -8.09,
         "ema20_above_50": false,
         "atr14_pct": 2.23,
+        "atr20_pct": 2.37,
         "vol_ratio20": 1.42,
+        "ret_1d_pct": -0.51,
         "ret_5d_pct": -4.45,
         "ret_20d_pct": -8.92,
         "turnover_20d_cr": 17.94
@@ -6769,7 +6863,9 @@
         "ema50_gap_pct": 18.82,
         "ema20_above_50": true,
         "atr14_pct": 3.38,
+        "atr20_pct": 3.3,
         "vol_ratio20": 1.75,
+        "ret_1d_pct": 1.15,
         "ret_5d_pct": 8.81,
         "ret_20d_pct": 14.3,
         "turnover_20d_cr": 344.93
@@ -6918,7 +7014,9 @@
         "ema50_gap_pct": -4.64,
         "ema20_above_50": false,
         "atr14_pct": 2.12,
+        "atr20_pct": 2.28,
         "vol_ratio20": 0.79,
+        "ret_1d_pct": 1.09,
         "ret_5d_pct": 0.14,
         "ret_20d_pct": -0.06,
         "turnover_20d_cr": 16.71
@@ -7067,7 +7165,9 @@
         "ema50_gap_pct": -1.32,
         "ema20_above_50": false,
         "atr14_pct": 2.73,
+        "atr20_pct": 2.81,
         "vol_ratio20": 1.78,
+        "ret_1d_pct": 0.14,
         "ret_5d_pct": 0.34,
         "ret_20d_pct": -2.6,
         "turnover_20d_cr": 227.52
@@ -7203,7 +7303,9 @@
         "ema50_gap_pct": 7.16,
         "ema20_above_50": true,
         "atr14_pct": 2.29,
+        "atr20_pct": 2.26,
         "vol_ratio20": 1.1,
+        "ret_1d_pct": 0.69,
         "ret_5d_pct": 1.48,
         "ret_20d_pct": 6.85,
         "turnover_20d_cr": 218.64
@@ -7325,7 +7427,9 @@
         "ema50_gap_pct": 7.08,
         "ema20_above_50": true,
         "atr14_pct": 4.38,
+        "atr20_pct": 4.07,
         "vol_ratio20": 0.49,
+        "ret_1d_pct": 3.04,
         "ret_5d_pct": 10.47,
         "ret_20d_pct": 11.26,
         "turnover_20d_cr": 208.83
@@ -7447,7 +7551,9 @@
         "ema50_gap_pct": -7.02,
         "ema20_above_50": false,
         "atr14_pct": 2.35,
+        "atr20_pct": 2.48,
         "vol_ratio20": 0.94,
+        "ret_1d_pct": -1.38,
         "ret_5d_pct": -3.08,
         "ret_20d_pct": -8.22,
         "turnover_20d_cr": 23.25
@@ -7609,7 +7715,9 @@
         "ema50_gap_pct": 3.37,
         "ema20_above_50": true,
         "atr14_pct": 2.23,
+        "atr20_pct": 2.22,
         "vol_ratio20": 1.02,
+        "ret_1d_pct": -1.7,
         "ret_5d_pct": -4.23,
         "ret_20d_pct": 1.78,
         "turnover_20d_cr": 1088.3
@@ -7745,7 +7853,9 @@
         "ema50_gap_pct": 5.02,
         "ema20_above_50": true,
         "atr14_pct": 3.31,
+        "atr20_pct": 3.51,
         "vol_ratio20": 0.66,
+        "ret_1d_pct": -0.05,
         "ret_5d_pct": 0.48,
         "ret_20d_pct": 12.85,
         "turnover_20d_cr": 128.44
@@ -7867,7 +7977,9 @@
         "ema50_gap_pct": -1.95,
         "ema20_above_50": false,
         "atr14_pct": 2.53,
+        "atr20_pct": 2.51,
         "vol_ratio20": 0.69,
+        "ret_1d_pct": 0.39,
         "ret_5d_pct": -0.95,
         "ret_20d_pct": -4.31,
         "turnover_20d_cr": 462.75
@@ -8042,7 +8154,9 @@
         "ema50_gap_pct": 1.52,
         "ema20_above_50": true,
         "atr14_pct": 2.37,
+        "atr20_pct": 2.38,
         "vol_ratio20": 0.52,
+        "ret_1d_pct": 0.27,
         "ret_5d_pct": -0.26,
         "ret_20d_pct": -1.32,
         "turnover_20d_cr": 243.04
@@ -8230,7 +8344,9 @@
         "ema50_gap_pct": -1.24,
         "ema20_above_50": false,
         "atr14_pct": 1.8,
+        "atr20_pct": 1.87,
         "vol_ratio20": 1.14,
+        "ret_1d_pct": 0.32,
         "ret_5d_pct": 2.95,
         "ret_20d_pct": -3.23,
         "turnover_20d_cr": 20.81
@@ -8352,7 +8468,9 @@
         "ema50_gap_pct": 3.21,
         "ema20_above_50": true,
         "atr14_pct": 3.65,
+        "atr20_pct": 3.48,
         "vol_ratio20": 0.78,
+        "ret_1d_pct": 1.39,
         "ret_5d_pct": -2.77,
         "ret_20d_pct": 4.65,
         "turnover_20d_cr": 88.22
@@ -8514,7 +8632,9 @@
         "ema50_gap_pct": 2.73,
         "ema20_above_50": true,
         "atr14_pct": 2.61,
+        "atr20_pct": 2.62,
         "vol_ratio20": 1.27,
+        "ret_1d_pct": 1.44,
         "ret_5d_pct": -0.73,
         "ret_20d_pct": -0.44,
         "turnover_20d_cr": 808.58
@@ -8663,7 +8783,9 @@
         "ema50_gap_pct": 6.08,
         "ema20_above_50": true,
         "atr14_pct": 2.65,
+        "atr20_pct": 2.65,
         "vol_ratio20": 1.26,
+        "ret_1d_pct": 2.77,
         "ret_5d_pct": 3.31,
         "ret_20d_pct": 4.63,
         "turnover_20d_cr": 32.53
@@ -8785,7 +8907,9 @@
         "ema50_gap_pct": -2.07,
         "ema20_above_50": true,
         "atr14_pct": 3.85,
+        "atr20_pct": 3.9,
         "vol_ratio20": 0.74,
+        "ret_1d_pct": -0.63,
         "ret_5d_pct": -5.96,
         "ret_20d_pct": 1.7,
         "turnover_20d_cr": 91.02
@@ -8907,7 +9031,9 @@
         "ema50_gap_pct": -5.99,
         "ema20_above_50": false,
         "atr14_pct": 3.3,
+        "atr20_pct": 3.44,
         "vol_ratio20": 0.73,
+        "ret_1d_pct": 1.13,
         "ret_5d_pct": -1.99,
         "ret_20d_pct": -11.78,
         "turnover_20d_cr": 134.14
@@ -9056,7 +9182,9 @@
         "ema50_gap_pct": 11.83,
         "ema20_above_50": true,
         "atr14_pct": 2.69,
+        "atr20_pct": 2.54,
         "vol_ratio20": 1.27,
+        "ret_1d_pct": 4.07,
         "ret_5d_pct": 0.75,
         "ret_20d_pct": 5.98,
         "turnover_20d_cr": 372.23
@@ -9231,7 +9359,9 @@
         "ema50_gap_pct": 9.75,
         "ema20_above_50": true,
         "atr14_pct": 3.53,
+        "atr20_pct": 3.32,
         "vol_ratio20": 1.31,
+        "ret_1d_pct": 4.35,
         "ret_5d_pct": -3.97,
         "ret_20d_pct": 6.23,
         "turnover_20d_cr": 252.66
@@ -9367,7 +9497,9 @@
         "ema50_gap_pct": -3.91,
         "ema20_above_50": false,
         "atr14_pct": 1.99,
+        "atr20_pct": 2.15,
         "vol_ratio20": 1.12,
+        "ret_1d_pct": -0.39,
         "ret_5d_pct": -1.02,
         "ret_20d_pct": -4.27,
         "turnover_20d_cr": 8.03
@@ -9516,7 +9648,9 @@
         "ema50_gap_pct": 18.56,
         "ema20_above_50": true,
         "atr14_pct": 5.76,
+        "atr20_pct": 5.36,
         "vol_ratio20": 5.21,
+        "ret_1d_pct": 7.42,
         "ret_5d_pct": 2.37,
         "ret_20d_pct": 21.4,
         "turnover_20d_cr": 286.27
@@ -9678,7 +9812,9 @@
         "ema50_gap_pct": 0.58,
         "ema20_above_50": true,
         "atr14_pct": 2.89,
+        "atr20_pct": 2.97,
         "vol_ratio20": 0.96,
+        "ret_1d_pct": -1.99,
         "ret_5d_pct": -2.49,
         "ret_20d_pct": 7.94,
         "turnover_20d_cr": 151.46
@@ -9814,7 +9950,9 @@
         "ema50_gap_pct": 3.5,
         "ema20_above_50": true,
         "atr14_pct": 2.0,
+        "atr20_pct": 2.0,
         "vol_ratio20": 0.66,
+        "ret_1d_pct": -0.9,
         "ret_5d_pct": -0.43,
         "ret_20d_pct": 3.71,
         "turnover_20d_cr": 497.42
@@ -9950,7 +10088,9 @@
         "ema50_gap_pct": 3.6,
         "ema20_above_50": true,
         "atr14_pct": 2.83,
+        "atr20_pct": 2.94,
         "vol_ratio20": 0.54,
+        "ret_1d_pct": 0.74,
         "ret_5d_pct": 3.27,
         "ret_20d_pct": 2.23,
         "turnover_20d_cr": 67.14
@@ -10086,7 +10226,9 @@
         "ema50_gap_pct": 11.02,
         "ema20_above_50": true,
         "atr14_pct": 4.07,
+        "atr20_pct": 3.93,
         "vol_ratio20": 0.67,
+        "ret_1d_pct": 4.53,
         "ret_5d_pct": 2.7,
         "ret_20d_pct": 18.81,
         "turnover_20d_cr": 306.11
@@ -10235,7 +10377,9 @@
         "ema50_gap_pct": -4.58,
         "ema20_above_50": false,
         "atr14_pct": 2.88,
+        "atr20_pct": 2.83,
         "vol_ratio20": 0.49,
+        "ret_1d_pct": 0.96,
         "ret_5d_pct": 0.88,
         "ret_20d_pct": -4.91,
         "turnover_20d_cr": 37.41
@@ -10357,7 +10501,9 @@
         "ema50_gap_pct": -7.18,
         "ema20_above_50": false,
         "atr14_pct": 2.0,
+        "atr20_pct": 2.19,
         "vol_ratio20": 0.7,
+        "ret_1d_pct": -1.07,
         "ret_5d_pct": -4.05,
         "ret_20d_pct": -6.52,
         "turnover_20d_cr": 11.97
@@ -10479,7 +10625,9 @@
         "ema50_gap_pct": 3.62,
         "ema20_above_50": true,
         "atr14_pct": 2.9,
+        "atr20_pct": 2.89,
         "vol_ratio20": 0.61,
+        "ret_1d_pct": -0.95,
         "ret_5d_pct": 0.65,
         "ret_20d_pct": 10.71,
         "turnover_20d_cr": 333.5
@@ -10615,7 +10763,9 @@
         "ema50_gap_pct": -0.58,
         "ema20_above_50": true,
         "atr14_pct": 2.15,
+        "atr20_pct": 2.15,
         "vol_ratio20": 2.81,
+        "ret_1d_pct": -1.75,
         "ret_5d_pct": -1.07,
         "ret_20d_pct": -6.6,
         "turnover_20d_cr": 1288.82
@@ -10751,7 +10901,9 @@
         "ema50_gap_pct": -5.18,
         "ema20_above_50": false,
         "atr14_pct": 2.92,
+        "atr20_pct": 3.08,
         "vol_ratio20": 1.2,
+        "ret_1d_pct": -1.23,
         "ret_5d_pct": -1.62,
         "ret_20d_pct": -9.69,
         "turnover_20d_cr": 19.86
@@ -10873,7 +11025,9 @@
         "ema50_gap_pct": 5.94,
         "ema20_above_50": true,
         "atr14_pct": 2.7,
+        "atr20_pct": 2.78,
         "vol_ratio20": 0.75,
+        "ret_1d_pct": -0.21,
         "ret_5d_pct": 4.84,
         "ret_20d_pct": 4.54,
         "turnover_20d_cr": 367.33
@@ -10995,7 +11149,9 @@
         "ema50_gap_pct": 13.97,
         "ema20_above_50": true,
         "atr14_pct": 2.42,
+        "atr20_pct": 2.35,
         "vol_ratio20": 2.93,
+        "ret_1d_pct": 1.16,
         "ret_5d_pct": 6.93,
         "ret_20d_pct": 19.62,
         "turnover_20d_cr": 173.32
@@ -11117,7 +11273,9 @@
         "ema50_gap_pct": 24.59,
         "ema20_above_50": true,
         "atr14_pct": 3.93,
+        "atr20_pct": 3.54,
         "vol_ratio20": 5.59,
+        "ret_1d_pct": 3.46,
         "ret_5d_pct": 22.46,
         "ret_20d_pct": 27.95,
         "turnover_20d_cr": 163.51
@@ -11266,7 +11424,9 @@
         "ema50_gap_pct": 6.1,
         "ema20_above_50": true,
         "atr14_pct": 2.99,
+        "atr20_pct": 3.02,
         "vol_ratio20": 0.47,
+        "ret_1d_pct": 1.47,
         "ret_5d_pct": 1.44,
         "ret_20d_pct": 0.92,
         "turnover_20d_cr": 66.23
@@ -11402,7 +11562,9 @@
         "ema50_gap_pct": 14.37,
         "ema20_above_50": true,
         "atr14_pct": 2.17,
+        "atr20_pct": 2.14,
         "vol_ratio20": 1.43,
+        "ret_1d_pct": 1.98,
         "ret_5d_pct": 3.87,
         "ret_20d_pct": 19.64,
         "turnover_20d_cr": 309.77
@@ -11538,7 +11700,9 @@
         "ema50_gap_pct": -1.39,
         "ema20_above_50": false,
         "atr14_pct": 2.45,
+        "atr20_pct": 2.48,
         "vol_ratio20": 1.99,
+        "ret_1d_pct": 0.64,
         "ret_5d_pct": -2.56,
         "ret_20d_pct": -3.54,
         "turnover_20d_cr": 157.07
@@ -11674,7 +11838,9 @@
         "ema50_gap_pct": -1.31,
         "ema20_above_50": true,
         "atr14_pct": 3.84,
+        "atr20_pct": 3.87,
         "vol_ratio20": 0.7,
+        "ret_1d_pct": -3.67,
         "ret_5d_pct": -2.34,
         "ret_20d_pct": 2.32,
         "turnover_20d_cr": 42.3
@@ -11796,7 +11962,9 @@
         "ema50_gap_pct": 0.02,
         "ema20_above_50": true,
         "atr14_pct": 2.32,
+        "atr20_pct": 2.33,
         "vol_ratio20": 0.95,
+        "ret_1d_pct": 0.37,
         "ret_5d_pct": -1.23,
         "ret_20d_pct": 0.62,
         "turnover_20d_cr": 199.61
@@ -11932,7 +12100,9 @@
         "ema50_gap_pct": 12.96,
         "ema20_above_50": true,
         "atr14_pct": 3.12,
+        "atr20_pct": 2.98,
         "vol_ratio20": 4.71,
+        "ret_1d_pct": 9.21,
         "ret_5d_pct": 5.68,
         "ret_20d_pct": 14.66,
         "turnover_20d_cr": 1584.57
@@ -12054,7 +12224,9 @@
         "ema50_gap_pct": -9.96,
         "ema20_above_50": false,
         "atr14_pct": 4.11,
+        "atr20_pct": 4.25,
         "vol_ratio20": 0.98,
+        "ret_1d_pct": -0.78,
         "ret_5d_pct": -7.34,
         "ret_20d_pct": -10.22,
         "turnover_20d_cr": 72.0
@@ -12229,7 +12401,9 @@
         "ema50_gap_pct": 2.96,
         "ema20_above_50": true,
         "atr14_pct": 2.95,
+        "atr20_pct": 2.95,
         "vol_ratio20": 0.65,
+        "ret_1d_pct": -0.09,
         "ret_5d_pct": 2.43,
         "ret_20d_pct": 4.5,
         "turnover_20d_cr": 114.35
@@ -12378,7 +12552,9 @@
         "ema50_gap_pct": 0.73,
         "ema20_above_50": true,
         "atr14_pct": 2.89,
+        "atr20_pct": 2.82,
         "vol_ratio20": 0.9,
+        "ret_1d_pct": 3.31,
         "ret_5d_pct": -4.74,
         "ret_20d_pct": -4.76,
         "turnover_20d_cr": 362.43
@@ -12553,7 +12729,9 @@
         "ema50_gap_pct": -3.41,
         "ema20_above_50": false,
         "atr14_pct": 2.48,
+        "atr20_pct": 2.56,
         "vol_ratio20": 1.4,
+        "ret_1d_pct": -2.17,
         "ret_5d_pct": -3.11,
         "ret_20d_pct": -3.98,
         "turnover_20d_cr": 12.88
@@ -12689,7 +12867,9 @@
         "ema50_gap_pct": -4.38,
         "ema20_above_50": false,
         "atr14_pct": 3.85,
+        "atr20_pct": 3.97,
         "vol_ratio20": 0.21,
+        "ret_1d_pct": -0.56,
         "ret_5d_pct": -0.56,
         "ret_20d_pct": -1.92,
         "turnover_20d_cr": 13.92
@@ -12864,7 +13044,9 @@
         "ema50_gap_pct": -8.0,
         "ema20_above_50": false,
         "atr14_pct": 3.39,
+        "atr20_pct": 3.62,
         "vol_ratio20": 0.64,
+        "ret_1d_pct": -3.37,
         "ret_5d_pct": -1.63,
         "ret_20d_pct": -2.03,
         "turnover_20d_cr": 21.11
@@ -13000,7 +13182,9 @@
         "ema50_gap_pct": 1.75,
         "ema20_above_50": false,
         "atr14_pct": 4.01,
+        "atr20_pct": 4.09,
         "vol_ratio20": 0.15,
+        "ret_1d_pct": -0.84,
         "ret_5d_pct": -0.01,
         "ret_20d_pct": 8.67,
         "turnover_20d_cr": 122.69
@@ -13136,7 +13320,9 @@
         "ema50_gap_pct": -1.83,
         "ema20_above_50": false,
         "atr14_pct": 4.26,
+        "atr20_pct": 4.45,
         "vol_ratio20": 1.19,
+        "ret_1d_pct": 2.97,
         "ret_5d_pct": 1.32,
         "ret_20d_pct": -1.57,
         "turnover_20d_cr": 79.53
@@ -13258,7 +13444,9 @@
         "ema50_gap_pct": -0.22,
         "ema20_above_50": false,
         "atr14_pct": 1.18,
+        "atr20_pct": 1.28,
         "vol_ratio20": 1.11,
+        "ret_1d_pct": 0.08,
         "ret_5d_pct": -1.27,
         "ret_20d_pct": 0.39,
         "turnover_20d_cr": 25.07
@@ -13394,7 +13582,9 @@
         "ema50_gap_pct": -3.16,
         "ema20_above_50": false,
         "atr14_pct": 2.67,
+        "atr20_pct": 2.81,
         "vol_ratio20": 0.9,
+        "ret_1d_pct": -2.62,
         "ret_5d_pct": -2.63,
         "ret_20d_pct": 0.91,
         "turnover_20d_cr": 19.62
@@ -13543,7 +13733,9 @@
         "ema50_gap_pct": 2.39,
         "ema20_above_50": true,
         "atr14_pct": 2.92,
+        "atr20_pct": 2.87,
         "vol_ratio20": 0.72,
+        "ret_1d_pct": 0.02,
         "ret_5d_pct": 1.8,
         "ret_20d_pct": -0.5,
         "turnover_20d_cr": 271.31
@@ -13731,7 +13923,9 @@
         "ema50_gap_pct": 1.81,
         "ema20_above_50": true,
         "atr14_pct": 2.74,
+        "atr20_pct": 2.74,
         "vol_ratio20": 0.33,
+        "ret_1d_pct": -0.31,
         "ret_5d_pct": -4.33,
         "ret_20d_pct": 0.37,
         "turnover_20d_cr": 33.46
@@ -13880,7 +14074,9 @@
         "ema50_gap_pct": 7.59,
         "ema20_above_50": true,
         "atr14_pct": 3.9,
+        "atr20_pct": 3.94,
         "vol_ratio20": 5.27,
+        "ret_1d_pct": 6.3,
         "ret_5d_pct": 11.38,
         "ret_20d_pct": 1.04,
         "turnover_20d_cr": 34.17
@@ -14029,7 +14225,9 @@
         "ema50_gap_pct": 2.96,
         "ema20_above_50": true,
         "atr14_pct": 3.47,
+        "atr20_pct": 3.24,
         "vol_ratio20": 0.84,
+        "ret_1d_pct": 2.93,
         "ret_5d_pct": -6.24,
         "ret_20d_pct": -0.68,
         "turnover_20d_cr": 56.58
@@ -14165,7 +14363,9 @@
         "ema50_gap_pct": 2.09,
         "ema20_above_50": false,
         "atr14_pct": 2.65,
+        "atr20_pct": 2.67,
         "vol_ratio20": 1.43,
+        "ret_1d_pct": 0.87,
         "ret_5d_pct": 6.63,
         "ret_20d_pct": 4.86,
         "turnover_20d_cr": 32.99
@@ -14314,7 +14514,9 @@
         "ema50_gap_pct": 7.93,
         "ema20_above_50": true,
         "atr14_pct": 3.35,
+        "atr20_pct": 3.28,
         "vol_ratio20": 1.58,
+        "ret_1d_pct": 5.16,
         "ret_5d_pct": 4.24,
         "ret_20d_pct": 7.53,
         "turnover_20d_cr": 155.8
@@ -14476,7 +14678,9 @@
         "ema50_gap_pct": -2.13,
         "ema20_above_50": false,
         "atr14_pct": 2.78,
+        "atr20_pct": 2.89,
         "vol_ratio20": 0.96,
+        "ret_1d_pct": -1.47,
         "ret_5d_pct": 2.15,
         "ret_20d_pct": -1.34,
         "turnover_20d_cr": 244.95
@@ -14612,7 +14816,9 @@
         "ema50_gap_pct": -8.65,
         "ema20_above_50": false,
         "atr14_pct": 2.5,
+        "atr20_pct": 2.6,
         "vol_ratio20": 1.79,
+        "ret_1d_pct": 0.41,
         "ret_5d_pct": -2.73,
         "ret_20d_pct": -9.05,
         "turnover_20d_cr": 17.81
@@ -14787,7 +14993,9 @@
         "ema50_gap_pct": -13.05,
         "ema20_above_50": false,
         "atr14_pct": 4.27,
+        "atr20_pct": 4.6,
         "vol_ratio20": 0.56,
+        "ret_1d_pct": 0.95,
         "ret_5d_pct": -1.67,
         "ret_20d_pct": -18.92,
         "turnover_20d_cr": 98.28
@@ -14909,7 +15117,9 @@
         "ema50_gap_pct": 3.45,
         "ema20_above_50": true,
         "atr14_pct": 2.58,
+        "atr20_pct": 2.5,
         "vol_ratio20": 1.3,
+        "ret_1d_pct": 1.07,
         "ret_5d_pct": 1.57,
         "ret_20d_pct": 8.5,
         "turnover_20d_cr": 69.41
@@ -15045,7 +15255,9 @@
         "ema50_gap_pct": 0.62,
         "ema20_above_50": true,
         "atr14_pct": 2.48,
+        "atr20_pct": 2.56,
         "vol_ratio20": 1.19,
+        "ret_1d_pct": 1.07,
         "ret_5d_pct": -1.24,
         "ret_20d_pct": -6.1,
         "turnover_20d_cr": 275.26
@@ -15181,7 +15393,9 @@
         "ema50_gap_pct": 1.03,
         "ema20_above_50": false,
         "atr14_pct": 3.09,
+        "atr20_pct": 3.17,
         "vol_ratio20": 0.94,
+        "ret_1d_pct": 0.52,
         "ret_5d_pct": 0.39,
         "ret_20d_pct": 1.08,
         "turnover_20d_cr": 15.94
@@ -15317,7 +15531,9 @@
         "ema50_gap_pct": 2.6,
         "ema20_above_50": true,
         "atr14_pct": 2.48,
+        "atr20_pct": 2.51,
         "vol_ratio20": 0.53,
+        "ret_1d_pct": -0.17,
         "ret_5d_pct": 0.08,
         "ret_20d_pct": 6.51,
         "turnover_20d_cr": 11.36
@@ -15439,7 +15655,9 @@
         "ema50_gap_pct": 10.45,
         "ema20_above_50": true,
         "atr14_pct": 2.07,
+        "atr20_pct": 1.97,
         "vol_ratio20": 2.44,
+        "ret_1d_pct": 4.54,
         "ret_5d_pct": 6.25,
         "ret_20d_pct": 12.05,
         "turnover_20d_cr": 301.43
@@ -15575,7 +15793,9 @@
         "ema50_gap_pct": -9.82,
         "ema20_above_50": false,
         "atr14_pct": 3.38,
+        "atr20_pct": 3.45,
         "vol_ratio20": 0.95,
+        "ret_1d_pct": -2.21,
         "ret_5d_pct": -4.49,
         "ret_20d_pct": -9.41,
         "turnover_20d_cr": 10.95
@@ -15724,7 +15944,9 @@
         "ema50_gap_pct": 0.61,
         "ema20_above_50": false,
         "atr14_pct": 2.95,
+        "atr20_pct": 3.29,
         "vol_ratio20": 0.72,
+        "ret_1d_pct": -0.31,
         "ret_5d_pct": 1.17,
         "ret_20d_pct": 1.72,
         "turnover_20d_cr": 19.3
@@ -15846,7 +16068,9 @@
         "ema50_gap_pct": 11.48,
         "ema20_above_50": true,
         "atr14_pct": 3.97,
+        "atr20_pct": 3.86,
         "vol_ratio20": 1.32,
+        "ret_1d_pct": 2.08,
         "ret_5d_pct": 14.41,
         "ret_20d_pct": 24.74,
         "turnover_20d_cr": 86.81
@@ -15968,7 +16192,9 @@
         "ema50_gap_pct": -2.14,
         "ema20_above_50": false,
         "atr14_pct": 1.63,
+        "atr20_pct": 1.74,
         "vol_ratio20": 0.69,
+        "ret_1d_pct": 0.22,
         "ret_5d_pct": -0.36,
         "ret_20d_pct": -0.86,
         "turnover_20d_cr": 308.29
@@ -16090,7 +16316,9 @@
         "ema50_gap_pct": -7.26,
         "ema20_above_50": false,
         "atr14_pct": 2.71,
+        "atr20_pct": 2.91,
         "vol_ratio20": 0.62,
+        "ret_1d_pct": -0.05,
         "ret_5d_pct": -2.67,
         "ret_20d_pct": -3.84,
         "turnover_20d_cr": 110.82
@@ -16226,7 +16454,9 @@
         "ema50_gap_pct": 12.07,
         "ema20_above_50": true,
         "atr14_pct": 2.98,
+        "atr20_pct": 3.0,
         "vol_ratio20": 0.32,
+        "ret_1d_pct": 3.19,
         "ret_5d_pct": 2.69,
         "ret_20d_pct": 14.16,
         "turnover_20d_cr": 1007.16
@@ -16362,7 +16592,9 @@
         "ema50_gap_pct": 13.71,
         "ema20_above_50": true,
         "atr14_pct": 4.37,
+        "atr20_pct": 4.16,
         "vol_ratio20": 0.25,
+        "ret_1d_pct": -0.06,
         "ret_5d_pct": -1.41,
         "ret_20d_pct": 22.98,
         "turnover_20d_cr": 159.45
@@ -16498,7 +16730,9 @@
         "ema50_gap_pct": -1.76,
         "ema20_above_50": false,
         "atr14_pct": 2.34,
+        "atr20_pct": 2.41,
         "vol_ratio20": 0.86,
+        "ret_1d_pct": 1.0,
         "ret_5d_pct": -0.66,
         "ret_20d_pct": -3.47,
         "turnover_20d_cr": 61.51
@@ -16634,7 +16868,9 @@
         "ema50_gap_pct": -6.05,
         "ema20_above_50": false,
         "atr14_pct": 2.31,
+        "atr20_pct": 2.43,
         "vol_ratio20": 1.08,
+        "ret_1d_pct": -1.14,
         "ret_5d_pct": -0.54,
         "ret_20d_pct": -9.38,
         "turnover_20d_cr": 67.21
@@ -16770,7 +17006,9 @@
         "ema50_gap_pct": -2.56,
         "ema20_above_50": false,
         "atr14_pct": 3.65,
+        "atr20_pct": 3.88,
         "vol_ratio20": 0.54,
+        "ret_1d_pct": 0.8,
         "ret_5d_pct": -0.81,
         "ret_20d_pct": 6.06,
         "turnover_20d_cr": 21.81
@@ -16906,7 +17144,9 @@
         "ema50_gap_pct": 8.86,
         "ema20_above_50": true,
         "atr14_pct": 3.21,
+        "atr20_pct": 3.07,
         "vol_ratio20": 3.04,
+        "ret_1d_pct": 1.17,
         "ret_5d_pct": 6.35,
         "ret_20d_pct": 7.51,
         "turnover_20d_cr": 51.71
@@ -17042,7 +17282,9 @@
         "ema50_gap_pct": 6.76,
         "ema20_above_50": true,
         "atr14_pct": 3.57,
+        "atr20_pct": 3.67,
         "vol_ratio20": 1.39,
+        "ret_1d_pct": 0.48,
         "ret_5d_pct": 2.94,
         "ret_20d_pct": 10.26,
         "turnover_20d_cr": 78.46
@@ -17164,7 +17406,9 @@
         "ema50_gap_pct": 13.19,
         "ema20_above_50": true,
         "atr14_pct": 3.64,
+        "atr20_pct": 3.53,
         "vol_ratio20": 0.41,
+        "ret_1d_pct": -0.63,
         "ret_5d_pct": -1.9,
         "ret_20d_pct": 11.89,
         "turnover_20d_cr": 61.64
@@ -17300,7 +17544,9 @@
         "ema50_gap_pct": -12.65,
         "ema20_above_50": false,
         "atr14_pct": 3.91,
+        "atr20_pct": 4.08,
         "vol_ratio20": 0.52,
+        "ret_1d_pct": -2.38,
         "ret_5d_pct": -3.38,
         "ret_20d_pct": -4.3,
         "turnover_20d_cr": 59.2
@@ -17422,7 +17668,9 @@
         "ema50_gap_pct": -3.87,
         "ema20_above_50": false,
         "atr14_pct": 2.38,
+        "atr20_pct": 2.5,
         "vol_ratio20": 0.49,
+        "ret_1d_pct": -0.42,
         "ret_5d_pct": 3.46,
         "ret_20d_pct": -3.53,
         "turnover_20d_cr": 35.59
@@ -17558,7 +17806,9 @@
         "ema50_gap_pct": 3.25,
         "ema20_above_50": false,
         "atr14_pct": 3.83,
+        "atr20_pct": 3.69,
         "vol_ratio20": 1.34,
+        "ret_1d_pct": 3.49,
         "ret_5d_pct": 7.2,
         "ret_20d_pct": -1.22,
         "turnover_20d_cr": 182.63
@@ -17694,7 +17944,9 @@
         "ema50_gap_pct": -5.21,
         "ema20_above_50": false,
         "atr14_pct": 4.59,
+        "atr20_pct": 4.53,
         "vol_ratio20": 1.44,
+        "ret_1d_pct": 7.57,
         "ret_5d_pct": 1.85,
         "ret_20d_pct": -10.74,
         "turnover_20d_cr": 160.8
@@ -17843,7 +18095,9 @@
         "ema50_gap_pct": -3.53,
         "ema20_above_50": false,
         "atr14_pct": 2.63,
+        "atr20_pct": 2.78,
         "vol_ratio20": 1.06,
+        "ret_1d_pct": -0.55,
         "ret_5d_pct": 0.01,
         "ret_20d_pct": 2.65,
         "turnover_20d_cr": 228.8
@@ -17979,7 +18233,9 @@
         "ema50_gap_pct": 15.71,
         "ema20_above_50": true,
         "atr14_pct": 4.44,
+        "atr20_pct": 4.22,
         "vol_ratio20": 0.55,
+        "ret_1d_pct": 2.76,
         "ret_5d_pct": -4.8,
         "ret_20d_pct": 21.01,
         "turnover_20d_cr": 657.71
@@ -18115,7 +18371,9 @@
         "ema50_gap_pct": 18.91,
         "ema20_above_50": true,
         "atr14_pct": 3.54,
+        "atr20_pct": 3.45,
         "vol_ratio20": 0.3,
+        "ret_1d_pct": 1.81,
         "ret_5d_pct": 2.29,
         "ret_20d_pct": 32.43,
         "turnover_20d_cr": 118.19
@@ -18251,7 +18509,9 @@
         "ema50_gap_pct": -0.17,
         "ema20_above_50": true,
         "atr14_pct": 2.44,
+        "atr20_pct": 2.43,
         "vol_ratio20": 0.71,
+        "ret_1d_pct": -0.08,
         "ret_5d_pct": -1.79,
         "ret_20d_pct": 0.87,
         "turnover_20d_cr": 125.18
@@ -18387,7 +18647,9 @@
         "ema50_gap_pct": -12.96,
         "ema20_above_50": false,
         "atr14_pct": 3.07,
+        "atr20_pct": 3.28,
         "vol_ratio20": 1.01,
+        "ret_1d_pct": -2.06,
         "ret_5d_pct": -6.87,
         "ret_20d_pct": -16.49,
         "turnover_20d_cr": 34.29
@@ -18523,7 +18785,9 @@
         "ema50_gap_pct": 15.85,
         "ema20_above_50": true,
         "atr14_pct": 3.97,
+        "atr20_pct": 3.85,
         "vol_ratio20": 0.7,
+        "ret_1d_pct": 0.53,
         "ret_5d_pct": 8.57,
         "ret_20d_pct": 23.87,
         "turnover_20d_cr": 590.56
@@ -18659,7 +18923,9 @@
         "ema50_gap_pct": 2.27,
         "ema20_above_50": true,
         "atr14_pct": 3.34,
+        "atr20_pct": 3.44,
         "vol_ratio20": 0.65,
+        "ret_1d_pct": 0.94,
         "ret_5d_pct": -2.68,
         "ret_20d_pct": -2.01,
         "turnover_20d_cr": 40.87
@@ -18781,7 +19047,9 @@
         "ema50_gap_pct": 3.95,
         "ema20_above_50": true,
         "atr14_pct": 2.48,
+        "atr20_pct": 2.56,
         "vol_ratio20": 1.29,
+        "ret_1d_pct": 1.61,
         "ret_5d_pct": 2.5,
         "ret_20d_pct": 6.07,
         "turnover_20d_cr": 26.15
@@ -18917,7 +19185,9 @@
         "ema50_gap_pct": 5.49,
         "ema20_above_50": true,
         "atr14_pct": 2.46,
+        "atr20_pct": 2.52,
         "vol_ratio20": 1.54,
+        "ret_1d_pct": -0.57,
         "ret_5d_pct": 1.22,
         "ret_20d_pct": 3.5,
         "turnover_20d_cr": 140.04
@@ -19039,7 +19309,9 @@
         "ema50_gap_pct": 1.44,
         "ema20_above_50": false,
         "atr14_pct": 3.59,
+        "atr20_pct": 3.59,
         "vol_ratio20": 0.71,
+        "ret_1d_pct": 2.84,
         "ret_5d_pct": -0.29,
         "ret_20d_pct": 3.37,
         "turnover_20d_cr": 24.97
@@ -19214,7 +19486,9 @@
         "ema50_gap_pct": 12.15,
         "ema20_above_50": true,
         "atr14_pct": 2.39,
+        "atr20_pct": 2.36,
         "vol_ratio20": 0.8,
+        "ret_1d_pct": -0.62,
         "ret_5d_pct": -0.52,
         "ret_20d_pct": 13.21,
         "turnover_20d_cr": 736.12
@@ -19336,7 +19610,9 @@
         "ema50_gap_pct": 0.89,
         "ema20_above_50": false,
         "atr14_pct": 3.27,
+        "atr20_pct": 3.28,
         "vol_ratio20": 0.88,
+        "ret_1d_pct": 2.07,
         "ret_5d_pct": 4.19,
         "ret_20d_pct": -0.86,
         "turnover_20d_cr": 488.65
@@ -19498,7 +19774,9 @@
         "ema50_gap_pct": 5.13,
         "ema20_above_50": true,
         "atr14_pct": 2.37,
+        "atr20_pct": 2.34,
         "vol_ratio20": 2.32,
+        "ret_1d_pct": -1.74,
         "ret_5d_pct": -0.73,
         "ret_20d_pct": 3.26,
         "turnover_20d_cr": 226.8
@@ -19634,7 +19912,9 @@
         "ema50_gap_pct": 0.76,
         "ema20_above_50": false,
         "atr14_pct": 2.28,
+        "atr20_pct": 2.25,
         "vol_ratio20": 0.58,
+        "ret_1d_pct": 0.94,
         "ret_5d_pct": 0.51,
         "ret_20d_pct": 1.51,
         "turnover_20d_cr": 138.65
@@ -19756,7 +20036,9 @@
         "ema50_gap_pct": 14.91,
         "ema20_above_50": true,
         "atr14_pct": 3.44,
+        "atr20_pct": 3.21,
         "vol_ratio20": 5.19,
+        "ret_1d_pct": 5.82,
         "ret_5d_pct": 8.58,
         "ret_20d_pct": 19.68,
         "turnover_20d_cr": 14.82
@@ -19892,7 +20174,9 @@
         "ema50_gap_pct": 2.69,
         "ema20_above_50": true,
         "atr14_pct": 2.2,
+        "atr20_pct": 2.14,
         "vol_ratio20": 0.95,
+        "ret_1d_pct": -0.67,
         "ret_5d_pct": 1.31,
         "ret_20d_pct": -1.09,
         "turnover_20d_cr": 303.44
@@ -20028,7 +20312,9 @@
         "ema50_gap_pct": -4.13,
         "ema20_above_50": false,
         "atr14_pct": 3.28,
+        "atr20_pct": 3.56,
         "vol_ratio20": 0.61,
+        "ret_1d_pct": 2.5,
         "ret_5d_pct": -0.32,
         "ret_20d_pct": 5.98,
         "turnover_20d_cr": 24.76
@@ -20203,7 +20489,9 @@
         "ema50_gap_pct": 6.5,
         "ema20_above_50": true,
         "atr14_pct": 2.11,
+        "atr20_pct": 2.12,
         "vol_ratio20": 0.79,
+        "ret_1d_pct": 0.66,
         "ret_5d_pct": 1.33,
         "ret_20d_pct": 4.37,
         "turnover_20d_cr": 424.75
@@ -20339,7 +20627,9 @@
         "ema50_gap_pct": -3.87,
         "ema20_above_50": false,
         "atr14_pct": 2.22,
+        "atr20_pct": 2.36,
         "vol_ratio20": 0.98,
+        "ret_1d_pct": -0.88,
         "ret_5d_pct": -2.3,
         "ret_20d_pct": -0.67,
         "turnover_20d_cr": 14.68
@@ -20461,7 +20751,9 @@
         "ema50_gap_pct": 9.29,
         "ema20_above_50": true,
         "atr14_pct": 3.64,
+        "atr20_pct": 3.44,
         "vol_ratio20": 0.26,
+        "ret_1d_pct": -0.62,
         "ret_5d_pct": -0.08,
         "ret_20d_pct": 17.05,
         "turnover_20d_cr": 39.49
@@ -20610,7 +20902,9 @@
         "ema50_gap_pct": -3.26,
         "ema20_above_50": false,
         "atr14_pct": 3.58,
+        "atr20_pct": 3.71,
         "vol_ratio20": 0.44,
+        "ret_1d_pct": -1.72,
         "ret_5d_pct": -2.69,
         "ret_20d_pct": -5.43,
         "turnover_20d_cr": 24.65
@@ -20732,7 +21026,9 @@
         "ema50_gap_pct": 0.21,
         "ema20_above_50": false,
         "atr14_pct": 2.83,
+        "atr20_pct": 2.93,
         "vol_ratio20": 0.71,
+        "ret_1d_pct": 1.12,
         "ret_5d_pct": 0.9,
         "ret_20d_pct": 0.66,
         "turnover_20d_cr": 14.03
@@ -20907,7 +21203,9 @@
         "ema50_gap_pct": 0.33,
         "ema20_above_50": true,
         "atr14_pct": 2.55,
+        "atr20_pct": 2.62,
         "vol_ratio20": 0.54,
+        "ret_1d_pct": -0.15,
         "ret_5d_pct": -0.88,
         "ret_20d_pct": -4.92,
         "turnover_20d_cr": 17.87
@@ -21043,7 +21341,9 @@
         "ema50_gap_pct": 8.02,
         "ema20_above_50": true,
         "atr14_pct": 3.06,
+        "atr20_pct": 3.04,
         "vol_ratio20": 1.31,
+        "ret_1d_pct": 5.31,
         "ret_5d_pct": 6.96,
         "ret_20d_pct": -0.85,
         "turnover_20d_cr": 145.35
@@ -21179,7 +21479,9 @@
         "ema50_gap_pct": -14.86,
         "ema20_above_50": false,
         "atr14_pct": 4.53,
+        "atr20_pct": 4.64,
         "vol_ratio20": 1.84,
+        "ret_1d_pct": -4.73,
         "ret_5d_pct": -12.69,
         "ret_20d_pct": -14.36,
         "turnover_20d_cr": 44.8
@@ -21328,7 +21630,9 @@
         "ema50_gap_pct": 11.13,
         "ema20_above_50": true,
         "atr14_pct": 3.55,
+        "atr20_pct": 3.33,
         "vol_ratio20": 0.27,
+        "ret_1d_pct": 0.38,
         "ret_5d_pct": 6.07,
         "ret_20d_pct": 12.78,
         "turnover_20d_cr": 90.98
@@ -21450,7 +21754,9 @@
         "ema50_gap_pct": 2.95,
         "ema20_above_50": true,
         "atr14_pct": 3.81,
+        "atr20_pct": 3.89,
         "vol_ratio20": 1.2,
+        "ret_1d_pct": 1.52,
         "ret_5d_pct": -1.2,
         "ret_20d_pct": -1.33,
         "turnover_20d_cr": 89.23
@@ -21572,7 +21878,9 @@
         "ema50_gap_pct": 7.37,
         "ema20_above_50": true,
         "atr14_pct": 3.25,
+        "atr20_pct": 3.31,
         "vol_ratio20": 0.49,
+        "ret_1d_pct": -0.44,
         "ret_5d_pct": 0.59,
         "ret_20d_pct": 13.92,
         "turnover_20d_cr": 267.39
@@ -21694,7 +22002,9 @@
         "ema50_gap_pct": -7.37,
         "ema20_above_50": false,
         "atr14_pct": 3.08,
+        "atr20_pct": 3.09,
         "vol_ratio20": 0.88,
+        "ret_1d_pct": -2.31,
         "ret_5d_pct": -7.2,
         "ret_20d_pct": -2.51,
         "turnover_20d_cr": 30.3
@@ -21830,7 +22140,9 @@
         "ema50_gap_pct": 11.88,
         "ema20_above_50": true,
         "atr14_pct": 2.4,
+        "atr20_pct": 2.4,
         "vol_ratio20": 1.26,
+        "ret_1d_pct": -0.51,
         "ret_5d_pct": 0.55,
         "ret_20d_pct": 11.83,
         "turnover_20d_cr": 884.77
@@ -21966,7 +22278,9 @@
         "ema50_gap_pct": 3.63,
         "ema20_above_50": true,
         "atr14_pct": 3.09,
+        "atr20_pct": 3.14,
         "vol_ratio20": 0.57,
+        "ret_1d_pct": 2.01,
         "ret_5d_pct": 3.46,
         "ret_20d_pct": 0.39,
         "turnover_20d_cr": 63.14
@@ -22154,7 +22468,9 @@
         "ema50_gap_pct": 5.39,
         "ema20_above_50": true,
         "atr14_pct": 3.22,
+        "atr20_pct": 3.21,
         "vol_ratio20": 3.67,
+        "ret_1d_pct": 3.96,
         "ret_5d_pct": 4.72,
         "ret_20d_pct": 5.19,
         "turnover_20d_cr": 30.17
@@ -22303,7 +22619,9 @@
         "ema50_gap_pct": -1.83,
         "ema20_above_50": true,
         "atr14_pct": 2.71,
+        "atr20_pct": 2.71,
         "vol_ratio20": 1.76,
+        "ret_1d_pct": -0.87,
         "ret_5d_pct": -0.84,
         "ret_20d_pct": -5.9,
         "turnover_20d_cr": 312.33
@@ -22439,7 +22757,9 @@
         "ema50_gap_pct": -10.47,
         "ema20_above_50": false,
         "atr14_pct": 4.53,
+        "atr20_pct": 4.77,
         "vol_ratio20": 0.51,
+        "ret_1d_pct": -2.13,
         "ret_5d_pct": -9.65,
         "ret_20d_pct": -10.89,
         "turnover_20d_cr": 69.53
@@ -22575,7 +22895,9 @@
         "ema50_gap_pct": -4.62,
         "ema20_above_50": false,
         "atr14_pct": 3.81,
+        "atr20_pct": 3.99,
         "vol_ratio20": 0.75,
+        "ret_1d_pct": 1.05,
         "ret_5d_pct": -0.29,
         "ret_20d_pct": -8.13,
         "turnover_20d_cr": 40.28
@@ -22711,7 +23033,9 @@
         "ema50_gap_pct": -17.12,
         "ema20_above_50": false,
         "atr14_pct": 4.07,
+        "atr20_pct": 4.27,
         "vol_ratio20": 4.65,
+        "ret_1d_pct": -2.87,
         "ret_5d_pct": -3.13,
         "ret_20d_pct": -20.91,
         "turnover_20d_cr": 35.47
@@ -22847,7 +23171,9 @@
         "ema50_gap_pct": 13.23,
         "ema20_above_50": true,
         "atr14_pct": 3.07,
+        "atr20_pct": 3.05,
         "vol_ratio20": 0.94,
+        "ret_1d_pct": 1.07,
         "ret_5d_pct": -1.06,
         "ret_20d_pct": 12.63,
         "turnover_20d_cr": 88.15
@@ -23035,7 +23361,9 @@
         "ema50_gap_pct": 20.12,
         "ema20_above_50": true,
         "atr14_pct": 3.48,
+        "atr20_pct": 3.27,
         "vol_ratio20": 0.83,
+        "ret_1d_pct": 0.46,
         "ret_5d_pct": 2.78,
         "ret_20d_pct": 23.78,
         "turnover_20d_cr": 321.33
@@ -23171,7 +23499,9 @@
         "ema50_gap_pct": 8.56,
         "ema20_above_50": true,
         "atr14_pct": 2.64,
+        "atr20_pct": 2.63,
         "vol_ratio20": 0.53,
+        "ret_1d_pct": 1.66,
         "ret_5d_pct": 4.71,
         "ret_20d_pct": 12.31,
         "turnover_20d_cr": 165.03
@@ -23320,7 +23650,9 @@
         "ema50_gap_pct": 6.08,
         "ema20_above_50": true,
         "atr14_pct": 3.07,
+        "atr20_pct": 3.18,
         "vol_ratio20": 1.37,
+        "ret_1d_pct": 2.21,
         "ret_5d_pct": 0.95,
         "ret_20d_pct": 4.77,
         "turnover_20d_cr": 28.63
@@ -23469,7 +23801,9 @@
         "ema50_gap_pct": 3.44,
         "ema20_above_50": true,
         "atr14_pct": 3.13,
+        "atr20_pct": 3.26,
         "vol_ratio20": 0.51,
+        "ret_1d_pct": 0.71,
         "ret_5d_pct": 0.2,
         "ret_20d_pct": 8.05,
         "turnover_20d_cr": 38.15
@@ -23605,7 +23939,9 @@
         "ema50_gap_pct": 4.37,
         "ema20_above_50": true,
         "atr14_pct": 3.72,
+        "atr20_pct": 3.83,
         "vol_ratio20": 1.82,
+        "ret_1d_pct": 0.93,
         "ret_5d_pct": 4.09,
         "ret_20d_pct": -4.06,
         "turnover_20d_cr": 38.2
@@ -23727,7 +24063,9 @@
         "ema50_gap_pct": 2.13,
         "ema20_above_50": true,
         "atr14_pct": 2.6,
+        "atr20_pct": 2.48,
         "vol_ratio20": 0.81,
+        "ret_1d_pct": 1.35,
         "ret_5d_pct": -6.04,
         "ret_20d_pct": -1.34,
         "turnover_20d_cr": 254.92
@@ -23876,7 +24214,9 @@
         "ema50_gap_pct": -2.32,
         "ema20_above_50": false,
         "atr14_pct": 3.29,
+        "atr20_pct": 3.6,
         "vol_ratio20": 0.67,
+        "ret_1d_pct": -0.42,
         "ret_5d_pct": -4.13,
         "ret_20d_pct": -0.41,
         "turnover_20d_cr": 9.46
@@ -24064,7 +24404,9 @@
         "ema50_gap_pct": -0.48,
         "ema20_above_50": true,
         "atr14_pct": 3.92,
+        "atr20_pct": 3.8,
         "vol_ratio20": 0.4,
+        "ret_1d_pct": 0.54,
         "ret_5d_pct": -2.39,
         "ret_20d_pct": -0.65,
         "turnover_20d_cr": 86.58
@@ -24213,7 +24555,9 @@
         "ema50_gap_pct": -1.32,
         "ema20_above_50": false,
         "atr14_pct": 2.19,
+        "atr20_pct": 2.29,
         "vol_ratio20": 2.79,
+        "ret_1d_pct": 0.66,
         "ret_5d_pct": -1.86,
         "ret_20d_pct": -2.34,
         "turnover_20d_cr": 17.95
@@ -24388,7 +24732,9 @@
         "ema50_gap_pct": 2.1,
         "ema20_above_50": true,
         "atr14_pct": 1.84,
+        "atr20_pct": 1.89,
         "vol_ratio20": 0.65,
+        "ret_1d_pct": -0.14,
         "ret_5d_pct": 1.63,
         "ret_20d_pct": 4.89,
         "turnover_20d_cr": 12.27
@@ -24510,7 +24856,9 @@
         "ema50_gap_pct": 3.53,
         "ema20_above_50": true,
         "atr14_pct": 2.8,
+        "atr20_pct": 2.83,
         "vol_ratio20": 0.86,
+        "ret_1d_pct": -0.11,
         "ret_5d_pct": 0.87,
         "ret_20d_pct": 1.72,
         "turnover_20d_cr": 87.02
@@ -24646,7 +24994,9 @@
         "ema50_gap_pct": 1.71,
         "ema20_above_50": true,
         "atr14_pct": 2.76,
+        "atr20_pct": 2.8,
         "vol_ratio20": 2.05,
+        "ret_1d_pct": -0.64,
         "ret_5d_pct": -2.96,
         "ret_20d_pct": 3.17,
         "turnover_20d_cr": 27.5
@@ -24782,7 +25132,9 @@
         "ema50_gap_pct": 18.82,
         "ema20_above_50": true,
         "atr14_pct": 3.04,
+        "atr20_pct": 2.86,
         "vol_ratio20": 1.79,
+        "ret_1d_pct": -1.35,
         "ret_5d_pct": 7.51,
         "ret_20d_pct": 24.46,
         "turnover_20d_cr": 287.02
@@ -24918,7 +25270,9 @@
         "ema50_gap_pct": -7.0,
         "ema20_above_50": false,
         "atr14_pct": 3.14,
+        "atr20_pct": 3.27,
         "vol_ratio20": 0.74,
+        "ret_1d_pct": -0.35,
         "ret_5d_pct": -1.11,
         "ret_20d_pct": -6.11,
         "turnover_20d_cr": 27.06
@@ -25054,7 +25408,9 @@
         "ema50_gap_pct": -3.31,
         "ema20_above_50": false,
         "atr14_pct": 2.87,
+        "atr20_pct": 2.91,
         "vol_ratio20": 1.49,
+        "ret_1d_pct": 1.08,
         "ret_5d_pct": -2.51,
         "ret_20d_pct": -9.71,
         "turnover_20d_cr": 293.66
@@ -25203,7 +25559,9 @@
         "ema50_gap_pct": -7.71,
         "ema20_above_50": false,
         "atr14_pct": 3.14,
+        "atr20_pct": 3.22,
         "vol_ratio20": 0.41,
+        "ret_1d_pct": -1.19,
         "ret_5d_pct": -4.86,
         "ret_20d_pct": -7.54,
         "turnover_20d_cr": 88.6
@@ -25339,7 +25697,9 @@
         "ema50_gap_pct": -0.83,
         "ema20_above_50": true,
         "atr14_pct": 2.71,
+        "atr20_pct": 2.69,
         "vol_ratio20": 1.41,
+        "ret_1d_pct": -0.7,
         "ret_5d_pct": -0.78,
         "ret_20d_pct": -4.29,
         "turnover_20d_cr": 134.4
@@ -25475,7 +25835,9 @@
         "ema50_gap_pct": 0.78,
         "ema20_above_50": true,
         "atr14_pct": 3.61,
+        "atr20_pct": 3.67,
         "vol_ratio20": 0.52,
+        "ret_1d_pct": -0.89,
         "ret_5d_pct": 0.99,
         "ret_20d_pct": -3.22,
         "turnover_20d_cr": 19.88
@@ -25597,7 +25959,9 @@
         "ema50_gap_pct": 1.19,
         "ema20_above_50": true,
         "atr14_pct": 3.45,
+        "atr20_pct": 3.42,
         "vol_ratio20": 0.99,
+        "ret_1d_pct": -0.82,
         "ret_5d_pct": -0.3,
         "ret_20d_pct": -1.93,
         "turnover_20d_cr": 154.42
@@ -25719,7 +26083,9 @@
         "ema50_gap_pct": -2.63,
         "ema20_above_50": false,
         "atr14_pct": 3.23,
+        "atr20_pct": 3.32,
         "vol_ratio20": 0.42,
+        "ret_1d_pct": -0.99,
         "ret_5d_pct": -1.86,
         "ret_20d_pct": -8.42,
         "turnover_20d_cr": 16.32
@@ -25855,7 +26221,9 @@
         "ema50_gap_pct": 4.8,
         "ema20_above_50": true,
         "atr14_pct": 3.03,
+        "atr20_pct": 3.08,
         "vol_ratio20": 3.64,
+        "ret_1d_pct": 2.62,
         "ret_5d_pct": 5.49,
         "ret_20d_pct": 8.84,
         "turnover_20d_cr": 110.36
@@ -25977,7 +26345,9 @@
         "ema50_gap_pct": 10.25,
         "ema20_above_50": true,
         "atr14_pct": 3.31,
+        "atr20_pct": 3.24,
         "vol_ratio20": 10.24,
+        "ret_1d_pct": 8.26,
         "ret_5d_pct": 6.34,
         "ret_20d_pct": 10.58,
         "turnover_20d_cr": 80.15
@@ -26113,7 +26483,9 @@
         "ema50_gap_pct": 1.06,
         "ema20_above_50": true,
         "atr14_pct": 2.31,
+        "atr20_pct": 2.29,
         "vol_ratio20": 0.78,
+        "ret_1d_pct": 0.93,
         "ret_5d_pct": -0.62,
         "ret_20d_pct": 0.83,
         "turnover_20d_cr": 208.46
@@ -26235,7 +26607,9 @@
         "ema50_gap_pct": -6.59,
         "ema20_above_50": false,
         "atr14_pct": 3.18,
+        "atr20_pct": 3.25,
         "vol_ratio20": 1.01,
+        "ret_1d_pct": -1.74,
         "ret_5d_pct": -7.19,
         "ret_20d_pct": -4.88,
         "turnover_20d_cr": 19.42
@@ -26384,7 +26758,9 @@
         "ema50_gap_pct": 12.19,
         "ema20_above_50": true,
         "atr14_pct": 3.02,
+        "atr20_pct": 2.99,
         "vol_ratio20": 2.03,
+        "ret_1d_pct": 4.28,
         "ret_5d_pct": 4.24,
         "ret_20d_pct": 11.42,
         "turnover_20d_cr": 756.92
@@ -26520,7 +26896,9 @@
         "ema50_gap_pct": -0.97,
         "ema20_above_50": false,
         "atr14_pct": 3.16,
+        "atr20_pct": 3.23,
         "vol_ratio20": 0.5,
+        "ret_1d_pct": -1.42,
         "ret_5d_pct": -2.82,
         "ret_20d_pct": 3.57,
         "turnover_20d_cr": 99.97
@@ -26656,7 +27034,9 @@
         "ema50_gap_pct": 0.18,
         "ema20_above_50": true,
         "atr14_pct": 3.51,
+        "atr20_pct": 3.58,
         "vol_ratio20": 0.63,
+        "ret_1d_pct": -0.7,
         "ret_5d_pct": 1.95,
         "ret_20d_pct": -2.58,
         "turnover_20d_cr": 304.24
@@ -26805,7 +27185,9 @@
         "ema50_gap_pct": 8.6,
         "ema20_above_50": true,
         "atr14_pct": 2.4,
+        "atr20_pct": 2.36,
         "vol_ratio20": 0.69,
+        "ret_1d_pct": 2.5,
         "ret_5d_pct": 1.4,
         "ret_20d_pct": 16.84,
         "turnover_20d_cr": 558.77
@@ -26927,7 +27309,9 @@
         "ema50_gap_pct": -3.84,
         "ema20_above_50": false,
         "atr14_pct": 2.54,
+        "atr20_pct": 2.63,
         "vol_ratio20": 0.65,
+        "ret_1d_pct": -0.65,
         "ret_5d_pct": -2.45,
         "ret_20d_pct": -10.64,
         "turnover_20d_cr": 90.18
@@ -27063,7 +27447,9 @@
         "ema50_gap_pct": -4.4,
         "ema20_above_50": false,
         "atr14_pct": 3.12,
+        "atr20_pct": 3.31,
         "vol_ratio20": 0.62,
+        "ret_1d_pct": -1.35,
         "ret_5d_pct": -2.82,
         "ret_20d_pct": -6.25,
         "turnover_20d_cr": 53.02
@@ -27238,7 +27624,9 @@
         "ema50_gap_pct": 2.37,
         "ema20_above_50": true,
         "atr14_pct": 3.2,
+        "atr20_pct": 3.1,
         "vol_ratio20": 0.68,
+        "ret_1d_pct": 0.88,
         "ret_5d_pct": -5.86,
         "ret_20d_pct": 8.49,
         "turnover_20d_cr": 571.42
@@ -27374,7 +27762,9 @@
         "ema50_gap_pct": -5.8,
         "ema20_above_50": false,
         "atr14_pct": 2.58,
+        "atr20_pct": 2.65,
         "vol_ratio20": 1.02,
+        "ret_1d_pct": 1.02,
         "ret_5d_pct": 0.27,
         "ret_20d_pct": -7.96,
         "turnover_20d_cr": 26.94
@@ -27496,7 +27886,9 @@
         "ema50_gap_pct": 4.19,
         "ema20_above_50": true,
         "atr14_pct": 2.56,
+        "atr20_pct": 2.58,
         "vol_ratio20": 0.62,
+        "ret_1d_pct": -0.04,
         "ret_5d_pct": 0.65,
         "ret_20d_pct": 0.4,
         "turnover_20d_cr": 184.06
@@ -27671,7 +28063,9 @@
         "ema50_gap_pct": 7.89,
         "ema20_above_50": true,
         "atr14_pct": 2.0,
+        "atr20_pct": 2.0,
         "vol_ratio20": 0.7,
+        "ret_1d_pct": -0.12,
         "ret_5d_pct": 1.01,
         "ret_20d_pct": 6.65,
         "turnover_20d_cr": 2893.2
@@ -27793,7 +28187,9 @@
         "ema50_gap_pct": 3.9,
         "ema20_above_50": true,
         "atr14_pct": 2.51,
+        "atr20_pct": 2.52,
         "vol_ratio20": 0.73,
+        "ret_1d_pct": -1.21,
         "ret_5d_pct": 0.82,
         "ret_20d_pct": 3.41,
         "turnover_20d_cr": 182.89
@@ -27915,7 +28311,9 @@
         "ema50_gap_pct": 12.28,
         "ema20_above_50": true,
         "atr14_pct": 5.92,
+        "atr20_pct": 5.83,
         "vol_ratio20": 0.51,
+        "ret_1d_pct": 4.35,
         "ret_5d_pct": -0.04,
         "ret_20d_pct": 36.92,
         "turnover_20d_cr": 396.7
@@ -28037,7 +28435,9 @@
         "ema50_gap_pct": -0.62,
         "ema20_above_50": true,
         "atr14_pct": 2.95,
+        "atr20_pct": 2.9,
         "vol_ratio20": 0.57,
+        "ret_1d_pct": 1.62,
         "ret_5d_pct": -2.99,
         "ret_20d_pct": -3.92,
         "turnover_20d_cr": 459.45
@@ -28173,7 +28573,9 @@
         "ema50_gap_pct": -1.69,
         "ema20_above_50": false,
         "atr14_pct": 3.3,
+        "atr20_pct": 3.4,
         "vol_ratio20": 0.56,
+        "ret_1d_pct": 1.16,
         "ret_5d_pct": 1.81,
         "ret_20d_pct": 2.55,
         "turnover_20d_cr": 24.92
@@ -28309,7 +28711,9 @@
         "ema50_gap_pct": -9.58,
         "ema20_above_50": false,
         "atr14_pct": 5.31,
+        "atr20_pct": 5.6,
         "vol_ratio20": 1.09,
+        "ret_1d_pct": 1.94,
         "ret_5d_pct": -1.35,
         "ret_20d_pct": -7.39,
         "turnover_20d_cr": 211.01
@@ -28497,7 +28901,9 @@
         "ema50_gap_pct": -0.17,
         "ema20_above_50": false,
         "atr14_pct": 2.29,
+        "atr20_pct": 2.36,
         "vol_ratio20": 1.32,
+        "ret_1d_pct": 1.25,
         "ret_5d_pct": 2.23,
         "ret_20d_pct": 1.71,
         "turnover_20d_cr": 639.21
@@ -28633,7 +29039,9 @@
         "ema50_gap_pct": -9.23,
         "ema20_above_50": false,
         "atr14_pct": 2.81,
+        "atr20_pct": 3.04,
         "vol_ratio20": 0.88,
+        "ret_1d_pct": 0.17,
         "ret_5d_pct": -3.42,
         "ret_20d_pct": -9.75,
         "turnover_20d_cr": 146.53
@@ -28755,7 +29163,9 @@
         "ema50_gap_pct": 4.13,
         "ema20_above_50": true,
         "atr14_pct": 2.49,
+        "atr20_pct": 2.5,
         "vol_ratio20": 1.59,
+        "ret_1d_pct": 0.58,
         "ret_5d_pct": -0.13,
         "ret_20d_pct": 0.77,
         "turnover_20d_cr": 168.74
@@ -28891,7 +29301,9 @@
         "ema50_gap_pct": 5.0,
         "ema20_above_50": true,
         "atr14_pct": 2.09,
+        "atr20_pct": 2.08,
         "vol_ratio20": 0.55,
+        "ret_1d_pct": 0.49,
         "ret_5d_pct": -0.96,
         "ret_20d_pct": 4.99,
         "turnover_20d_cr": 486.01
@@ -29027,7 +29439,9 @@
         "ema50_gap_pct": 0.45,
         "ema20_above_50": false,
         "atr14_pct": 2.54,
+        "atr20_pct": 2.65,
         "vol_ratio20": 1.0,
+        "ret_1d_pct": 1.67,
         "ret_5d_pct": 1.08,
         "ret_20d_pct": 3.36,
         "turnover_20d_cr": 205.59
@@ -29163,7 +29577,9 @@
         "ema50_gap_pct": -10.13,
         "ema20_above_50": false,
         "atr14_pct": 2.97,
+        "atr20_pct": 3.2,
         "vol_ratio20": 1.44,
+        "ret_1d_pct": 1.49,
         "ret_5d_pct": -1.68,
         "ret_20d_pct": -14.91,
         "turnover_20d_cr": 26.79
@@ -29299,7 +29715,9 @@
         "ema50_gap_pct": 12.41,
         "ema20_above_50": true,
         "atr14_pct": 3.55,
+        "atr20_pct": 3.43,
         "vol_ratio20": 2.44,
+        "ret_1d_pct": 2.41,
         "ret_5d_pct": 8.73,
         "ret_20d_pct": 8.05,
         "turnover_20d_cr": 133.05
@@ -29435,7 +29853,9 @@
         "ema50_gap_pct": -4.99,
         "ema20_above_50": false,
         "atr14_pct": 2.04,
+        "atr20_pct": 2.21,
         "vol_ratio20": 2.56,
+        "ret_1d_pct": 2.19,
         "ret_5d_pct": -0.05,
         "ret_20d_pct": -3.75,
         "turnover_20d_cr": 8.2
@@ -29584,7 +30004,9 @@
         "ema50_gap_pct": -2.35,
         "ema20_above_50": false,
         "atr14_pct": 3.65,
+        "atr20_pct": 3.62,
         "vol_ratio20": 0.35,
+        "ret_1d_pct": -2.37,
         "ret_5d_pct": -4.76,
         "ret_20d_pct": 3.09,
         "turnover_20d_cr": 183.44
@@ -29746,7 +30168,9 @@
         "ema50_gap_pct": -3.8,
         "ema20_above_50": false,
         "atr14_pct": 3.01,
+        "atr20_pct": 3.13,
         "vol_ratio20": 0.55,
+        "ret_1d_pct": 1.79,
         "ret_5d_pct": 1.46,
         "ret_20d_pct": -8.15,
         "turnover_20d_cr": 43.66
@@ -29908,7 +30332,9 @@
         "ema50_gap_pct": -6.62,
         "ema20_above_50": false,
         "atr14_pct": 2.73,
+        "atr20_pct": 2.85,
         "vol_ratio20": 0.75,
+        "ret_1d_pct": -1.26,
         "ret_5d_pct": -3.4,
         "ret_20d_pct": -15.47,
         "turnover_20d_cr": 176.42
@@ -30044,7 +30470,9 @@
         "ema50_gap_pct": -1.28,
         "ema20_above_50": false,
         "atr14_pct": 2.04,
+        "atr20_pct": 2.17,
         "vol_ratio20": 0.5,
+        "ret_1d_pct": 1.22,
         "ret_5d_pct": 0.27,
         "ret_20d_pct": -1.82,
         "turnover_20d_cr": 79.51
@@ -30219,7 +30647,9 @@
         "ema50_gap_pct": 4.84,
         "ema20_above_50": true,
         "atr14_pct": 1.99,
+        "atr20_pct": 1.98,
         "vol_ratio20": 0.64,
+        "ret_1d_pct": -1.4,
         "ret_5d_pct": -2.25,
         "ret_20d_pct": 1.7,
         "turnover_20d_cr": 2227.37
@@ -30368,7 +30798,9 @@
         "ema50_gap_pct": -0.74,
         "ema20_above_50": true,
         "atr14_pct": 2.28,
+        "atr20_pct": 2.33,
         "vol_ratio20": 1.3,
+        "ret_1d_pct": 0.35,
         "ret_5d_pct": -1.79,
         "ret_20d_pct": -2.25,
         "turnover_20d_cr": 113.31
@@ -30504,7 +30936,9 @@
         "ema50_gap_pct": -1.8,
         "ema20_above_50": true,
         "atr14_pct": 2.83,
+        "atr20_pct": 2.85,
         "vol_ratio20": 0.91,
+        "ret_1d_pct": -0.72,
         "ret_5d_pct": -1.33,
         "ret_20d_pct": -0.9,
         "turnover_20d_cr": 53.07
@@ -30653,7 +31087,9 @@
         "ema50_gap_pct": -4.61,
         "ema20_above_50": false,
         "atr14_pct": 1.98,
+        "atr20_pct": 2.24,
         "vol_ratio20": 0.97,
+        "ret_1d_pct": 1.15,
         "ret_5d_pct": -1.06,
         "ret_20d_pct": -5.98,
         "turnover_20d_cr": 27.43
@@ -30789,7 +31225,9 @@
         "ema50_gap_pct": -9.34,
         "ema20_above_50": false,
         "atr14_pct": 3.27,
+        "atr20_pct": 3.38,
         "vol_ratio20": 1.04,
+        "ret_1d_pct": -0.99,
         "ret_5d_pct": -5.8,
         "ret_20d_pct": -8.75,
         "turnover_20d_cr": 344.58
@@ -30951,7 +31389,9 @@
         "ema50_gap_pct": -0.92,
         "ema20_above_50": true,
         "atr14_pct": 2.77,
+        "atr20_pct": 2.75,
         "vol_ratio20": 0.6,
+        "ret_1d_pct": -1.49,
         "ret_5d_pct": -2.82,
         "ret_20d_pct": -5.32,
         "turnover_20d_cr": 209.94
@@ -31113,7 +31553,9 @@
         "ema50_gap_pct": -0.71,
         "ema20_above_50": false,
         "atr14_pct": 2.71,
+        "atr20_pct": 2.73,
         "vol_ratio20": 0.39,
+        "ret_1d_pct": 0.85,
         "ret_5d_pct": -0.47,
         "ret_20d_pct": -4.42,
         "turnover_20d_cr": 48.81
@@ -31235,7 +31677,9 @@
         "ema50_gap_pct": -11.73,
         "ema20_above_50": false,
         "atr14_pct": 3.81,
+        "atr20_pct": 4.17,
         "vol_ratio20": 2.96,
+        "ret_1d_pct": 4.19,
         "ret_5d_pct": -2.81,
         "ret_20d_pct": -13.34,
         "turnover_20d_cr": 70.74
@@ -31397,7 +31841,9 @@
         "ema50_gap_pct": 8.07,
         "ema20_above_50": true,
         "atr14_pct": 4.58,
+        "atr20_pct": 4.39,
         "vol_ratio20": 0.54,
+        "ret_1d_pct": -0.82,
         "ret_5d_pct": -2.95,
         "ret_20d_pct": 5.33,
         "turnover_20d_cr": 83.96
@@ -31572,7 +32018,9 @@
         "ema50_gap_pct": -1.02,
         "ema20_above_50": true,
         "atr14_pct": 2.64,
+        "atr20_pct": 2.65,
         "vol_ratio20": 0.68,
+        "ret_1d_pct": -0.55,
         "ret_5d_pct": -3.65,
         "ret_20d_pct": -4.2,
         "turnover_20d_cr": 18.88
@@ -31708,7 +32156,9 @@
         "ema50_gap_pct": -9.0,
         "ema20_above_50": false,
         "atr14_pct": 4.02,
+        "atr20_pct": 4.29,
         "vol_ratio20": 0.21,
+        "ret_1d_pct": -0.91,
         "ret_5d_pct": -3.02,
         "ret_20d_pct": -18.82,
         "turnover_20d_cr": 217.24
@@ -31844,7 +32294,9 @@
         "ema50_gap_pct": -9.47,
         "ema20_above_50": false,
         "atr14_pct": 3.39,
+        "atr20_pct": 3.47,
         "vol_ratio20": 2.59,
+        "ret_1d_pct": -2.56,
         "ret_5d_pct": -5.51,
         "ret_20d_pct": -7.64,
         "turnover_20d_cr": 28.17
@@ -31980,7 +32432,9 @@
         "ema50_gap_pct": 5.23,
         "ema20_above_50": true,
         "atr14_pct": 2.47,
+        "atr20_pct": 2.42,
         "vol_ratio20": 0.95,
+        "ret_1d_pct": 1.39,
         "ret_5d_pct": -1.69,
         "ret_20d_pct": 1.69,
         "turnover_20d_cr": 308.36
@@ -32102,7 +32556,9 @@
         "ema50_gap_pct": -13.8,
         "ema20_above_50": false,
         "atr14_pct": 3.88,
+        "atr20_pct": 4.16,
         "vol_ratio20": 0.56,
+        "ret_1d_pct": 1.41,
         "ret_5d_pct": -5.87,
         "ret_20d_pct": -16.81,
         "turnover_20d_cr": 18.22
@@ -32238,7 +32694,9 @@
         "ema50_gap_pct": -3.19,
         "ema20_above_50": false,
         "atr14_pct": 2.46,
+        "atr20_pct": 2.53,
         "vol_ratio20": 1.86,
+        "ret_1d_pct": 2.58,
         "ret_5d_pct": 0.01,
         "ret_20d_pct": -2.49,
         "turnover_20d_cr": 10.68
@@ -32387,7 +32845,9 @@
         "ema50_gap_pct": 2.94,
         "ema20_above_50": true,
         "atr14_pct": 2.54,
+        "atr20_pct": 2.52,
         "vol_ratio20": 1.13,
+        "ret_1d_pct": 3.45,
         "ret_5d_pct": -0.11,
         "ret_20d_pct": -2.07,
         "turnover_20d_cr": 153.88
@@ -32509,7 +32969,9 @@
         "ema50_gap_pct": 3.08,
         "ema20_above_50": true,
         "atr14_pct": 2.47,
+        "atr20_pct": 2.44,
         "vol_ratio20": 2.4,
+        "ret_1d_pct": -2.24,
         "ret_5d_pct": -4.09,
         "ret_20d_pct": 1.95,
         "turnover_20d_cr": 454.64
@@ -32645,7 +33107,9 @@
         "ema50_gap_pct": 8.09,
         "ema20_above_50": true,
         "atr14_pct": 2.82,
+        "atr20_pct": 2.75,
         "vol_ratio20": 1.64,
+        "ret_1d_pct": 3.02,
         "ret_5d_pct": 4.18,
         "ret_20d_pct": 9.94,
         "turnover_20d_cr": 370.67
@@ -32781,7 +33245,9 @@
         "ema50_gap_pct": -3.25,
         "ema20_above_50": false,
         "atr14_pct": 2.11,
+        "atr20_pct": 2.21,
         "vol_ratio20": 1.48,
+        "ret_1d_pct": -1.92,
         "ret_5d_pct": -1.68,
         "ret_20d_pct": -4.89,
         "turnover_20d_cr": 108.36
@@ -32956,7 +33422,9 @@
         "ema50_gap_pct": -3.88,
         "ema20_above_50": true,
         "atr14_pct": 3.1,
+        "atr20_pct": 3.13,
         "vol_ratio20": 0.82,
+        "ret_1d_pct": 0.34,
         "ret_5d_pct": -8.73,
         "ret_20d_pct": 0.64,
         "turnover_20d_cr": 1462.32
@@ -33092,7 +33560,9 @@
         "ema50_gap_pct": 22.66,
         "ema20_above_50": true,
         "atr14_pct": 4.12,
+        "atr20_pct": 3.9,
         "vol_ratio20": 1.6,
+        "ret_1d_pct": -0.41,
         "ret_5d_pct": 14.38,
         "ret_20d_pct": 25.75,
         "turnover_20d_cr": 116.47
@@ -33228,7 +33698,9 @@
         "ema50_gap_pct": -15.56,
         "ema20_above_50": false,
         "atr14_pct": 4.27,
+        "atr20_pct": 4.5,
         "vol_ratio20": 0.98,
+        "ret_1d_pct": -0.79,
         "ret_5d_pct": -2.8,
         "ret_20d_pct": -13.99,
         "turnover_20d_cr": 76.69
@@ -33364,7 +33836,9 @@
         "ema50_gap_pct": -9.87,
         "ema20_above_50": false,
         "atr14_pct": 4.89,
+        "atr20_pct": 4.98,
         "vol_ratio20": 0.6,
+        "ret_1d_pct": 1.28,
         "ret_5d_pct": -6.88,
         "ret_20d_pct": -4.82,
         "turnover_20d_cr": 110.45
@@ -33486,7 +33960,9 @@
         "ema50_gap_pct": -4.73,
         "ema20_above_50": false,
         "atr14_pct": 3.1,
+        "atr20_pct": 3.1,
         "vol_ratio20": 1.15,
+        "ret_1d_pct": -0.27,
         "ret_5d_pct": -5.69,
         "ret_20d_pct": -6.8,
         "turnover_20d_cr": 22.71
@@ -33622,7 +34098,9 @@
         "ema50_gap_pct": 2.22,
         "ema20_above_50": true,
         "atr14_pct": 2.21,
+        "atr20_pct": 2.19,
         "vol_ratio20": 1.1,
+        "ret_1d_pct": 1.81,
         "ret_5d_pct": -1.27,
         "ret_20d_pct": -1.89,
         "turnover_20d_cr": 161.67
@@ -33771,7 +34249,9 @@
         "ema50_gap_pct": 0.95,
         "ema20_above_50": false,
         "atr14_pct": 3.39,
+        "atr20_pct": 3.43,
         "vol_ratio20": 0.4,
+        "ret_1d_pct": -0.57,
         "ret_5d_pct": 3.27,
         "ret_20d_pct": 0.7,
         "turnover_20d_cr": 65.27
@@ -33920,7 +34400,9 @@
         "ema50_gap_pct": -5.96,
         "ema20_above_50": false,
         "atr14_pct": 2.81,
+        "atr20_pct": 2.92,
         "vol_ratio20": 1.28,
+        "ret_1d_pct": 2.54,
         "ret_5d_pct": 0.44,
         "ret_20d_pct": -7.99,
         "turnover_20d_cr": 15.48
@@ -34056,7 +34538,9 @@
         "ema50_gap_pct": -0.5,
         "ema20_above_50": false,
         "atr14_pct": 3.57,
+        "atr20_pct": 3.53,
         "vol_ratio20": 0.75,
+        "ret_1d_pct": -0.78,
         "ret_5d_pct": 0.48,
         "ret_20d_pct": -1.29,
         "turnover_20d_cr": 29.77
@@ -34231,7 +34715,9 @@
         "ema50_gap_pct": -3.09,
         "ema20_above_50": false,
         "atr14_pct": 1.87,
+        "atr20_pct": 1.99,
         "vol_ratio20": 1.75,
+        "ret_1d_pct": 0.31,
         "ret_5d_pct": -0.8,
         "ret_20d_pct": -2.68,
         "turnover_20d_cr": 35.8
@@ -34353,7 +34839,9 @@
         "ema50_gap_pct": -3.39,
         "ema20_above_50": true,
         "atr14_pct": 3.54,
+        "atr20_pct": 3.55,
         "vol_ratio20": 0.27,
+        "ret_1d_pct": -2.08,
         "ret_5d_pct": -3.9,
         "ret_20d_pct": -12.61,
         "turnover_20d_cr": 97.66
@@ -34489,7 +34977,9 @@
         "ema50_gap_pct": -4.28,
         "ema20_above_50": false,
         "atr14_pct": 2.77,
+        "atr20_pct": 2.8,
         "vol_ratio20": 0.88,
+        "ret_1d_pct": -0.9,
         "ret_5d_pct": -4.08,
         "ret_20d_pct": -8.97,
         "turnover_20d_cr": 76.47
@@ -34611,7 +35101,9 @@
         "ema50_gap_pct": 5.11,
         "ema20_above_50": true,
         "atr14_pct": 2.06,
+        "atr20_pct": 2.05,
         "vol_ratio20": 1.34,
+        "ret_1d_pct": 0.2,
         "ret_5d_pct": -0.16,
         "ret_20d_pct": 1.33,
         "turnover_20d_cr": 512.82
@@ -34747,7 +35239,9 @@
         "ema50_gap_pct": 8.59,
         "ema20_above_50": true,
         "atr14_pct": 2.83,
+        "atr20_pct": 2.79,
         "vol_ratio20": 0.42,
+        "ret_1d_pct": -2.4,
         "ret_5d_pct": -1.34,
         "ret_20d_pct": 8.86,
         "turnover_20d_cr": 221.84
@@ -34869,7 +35363,9 @@
         "ema50_gap_pct": -2.76,
         "ema20_above_50": true,
         "atr14_pct": 3.49,
+        "atr20_pct": 3.65,
         "vol_ratio20": 0.04,
+        "ret_1d_pct": -0.3,
         "ret_5d_pct": -2.83,
         "ret_20d_pct": -0.71,
         "turnover_20d_cr": 99.24
@@ -35005,7 +35501,9 @@
         "ema50_gap_pct": -1.29,
         "ema20_above_50": true,
         "atr14_pct": 3.98,
+        "atr20_pct": 3.97,
         "vol_ratio20": 0.48,
+        "ret_1d_pct": -0.87,
         "ret_5d_pct": -2.26,
         "ret_20d_pct": -4.02,
         "turnover_20d_cr": 62.18
@@ -35193,7 +35691,9 @@
         "ema50_gap_pct": -1.52,
         "ema20_above_50": false,
         "atr14_pct": 3.17,
+        "atr20_pct": 3.3,
         "vol_ratio20": 0.23,
+        "ret_1d_pct": -0.11,
         "ret_5d_pct": -1.18,
         "ret_20d_pct": -4.37,
         "turnover_20d_cr": 28.57
@@ -35381,7 +35881,9 @@
         "ema50_gap_pct": -13.08,
         "ema20_above_50": false,
         "atr14_pct": 2.9,
+        "atr20_pct": 3.05,
         "vol_ratio20": 0.69,
+        "ret_1d_pct": 0.21,
         "ret_5d_pct": -7.98,
         "ret_20d_pct": -12.06,
         "turnover_20d_cr": 11.91
@@ -35503,7 +36005,9 @@
         "ema50_gap_pct": -7.72,
         "ema20_above_50": false,
         "atr14_pct": 3.37,
+        "atr20_pct": 3.65,
         "vol_ratio20": 0.59,
+        "ret_1d_pct": -1.06,
         "ret_5d_pct": -2.67,
         "ret_20d_pct": -8.11,
         "turnover_20d_cr": 14.49
@@ -35665,7 +36169,9 @@
         "ema50_gap_pct": -1.19,
         "ema20_above_50": true,
         "atr14_pct": 2.51,
+        "atr20_pct": 2.55,
         "vol_ratio20": 1.37,
+        "ret_1d_pct": -0.43,
         "ret_5d_pct": -0.87,
         "ret_20d_pct": -1.36,
         "turnover_20d_cr": 88.67
@@ -35801,7 +36307,9 @@
         "ema50_gap_pct": -4.35,
         "ema20_above_50": false,
         "atr14_pct": 2.01,
+        "atr20_pct": 2.11,
         "vol_ratio20": 1.48,
+        "ret_1d_pct": -0.51,
         "ret_5d_pct": -1.4,
         "ret_20d_pct": -7.35,
         "turnover_20d_cr": 217.85
@@ -35923,7 +36431,9 @@
         "ema50_gap_pct": -2.58,
         "ema20_above_50": true,
         "atr14_pct": 2.71,
+        "atr20_pct": 2.82,
         "vol_ratio20": 1.76,
+        "ret_1d_pct": -0.3,
         "ret_5d_pct": -0.08,
         "ret_20d_pct": -5.51,
         "turnover_20d_cr": 20.95
@@ -36045,7 +36555,9 @@
         "ema50_gap_pct": -3.04,
         "ema20_above_50": true,
         "atr14_pct": 3.05,
+        "atr20_pct": 3.02,
         "vol_ratio20": 2.66,
+        "ret_1d_pct": -4.11,
         "ret_5d_pct": -9.24,
         "ret_20d_pct": -4.23,
         "turnover_20d_cr": 19.23
@@ -36233,7 +36745,9 @@
         "ema50_gap_pct": -4.19,
         "ema20_above_50": false,
         "atr14_pct": 2.82,
+        "atr20_pct": 2.95,
         "vol_ratio20": 0.97,
+        "ret_1d_pct": -0.13,
         "ret_5d_pct": -1.45,
         "ret_20d_pct": -2.36,
         "turnover_20d_cr": 19.89
@@ -36382,7 +36896,9 @@
         "ema50_gap_pct": -13.45,
         "ema20_above_50": false,
         "atr14_pct": 3.02,
+        "atr20_pct": 3.2,
         "vol_ratio20": 1.26,
+        "ret_1d_pct": 1.04,
         "ret_5d_pct": -6.63,
         "ret_20d_pct": -13.21,
         "turnover_20d_cr": 32.21
@@ -36557,7 +37073,9 @@
         "ema50_gap_pct": -0.34,
         "ema20_above_50": false,
         "atr14_pct": 2.55,
+        "atr20_pct": 2.63,
         "vol_ratio20": 1.43,
+        "ret_1d_pct": 3.25,
         "ret_5d_pct": 1.08,
         "ret_20d_pct": -3.97,
         "turnover_20d_cr": 25.17
@@ -36693,7 +37211,9 @@
         "ema50_gap_pct": -0.05,
         "ema20_above_50": true,
         "atr14_pct": 2.87,
+        "atr20_pct": 2.85,
         "vol_ratio20": 0.14,
+        "ret_1d_pct": 0.01,
         "ret_5d_pct": -1.06,
         "ret_20d_pct": -0.58,
         "turnover_20d_cr": 61.25
@@ -36881,7 +37401,9 @@
         "ema50_gap_pct": -0.95,
         "ema20_above_50": false,
         "atr14_pct": 2.76,
+        "atr20_pct": 2.78,
         "vol_ratio20": 0.66,
+        "ret_1d_pct": -0.04,
         "ret_5d_pct": 0.21,
         "ret_20d_pct": -3.92,
         "turnover_20d_cr": 135.45
@@ -37003,7 +37525,9 @@
         "ema50_gap_pct": -0.98,
         "ema20_above_50": false,
         "atr14_pct": 3.39,
+        "atr20_pct": 3.37,
         "vol_ratio20": 0.86,
+        "ret_1d_pct": 1.55,
         "ret_5d_pct": 0.99,
         "ret_20d_pct": -0.59,
         "turnover_20d_cr": 101.11
@@ -37125,7 +37649,9 @@
         "ema50_gap_pct": 1.51,
         "ema20_above_50": true,
         "atr14_pct": 2.01,
+        "atr20_pct": 2.07,
         "vol_ratio20": 0.77,
+        "ret_1d_pct": 0.99,
         "ret_5d_pct": 1.39,
         "ret_20d_pct": -0.85,
         "turnover_20d_cr": 263.39
@@ -37274,7 +37800,9 @@
         "ema50_gap_pct": 0.09,
         "ema20_above_50": false,
         "atr14_pct": 2.98,
+        "atr20_pct": 2.96,
         "vol_ratio20": 1.86,
+        "ret_1d_pct": 0.56,
         "ret_5d_pct": 3.47,
         "ret_20d_pct": 1.92,
         "turnover_20d_cr": 71.93
@@ -37410,7 +37938,9 @@
         "ema50_gap_pct": -3.31,
         "ema20_above_50": false,
         "atr14_pct": 3.16,
+        "atr20_pct": 3.23,
         "vol_ratio20": 1.88,
+        "ret_1d_pct": 0.64,
         "ret_5d_pct": -0.51,
         "ret_20d_pct": 0.52,
         "turnover_20d_cr": 13.91
@@ -37546,7 +38076,9 @@
         "ema50_gap_pct": -4.39,
         "ema20_above_50": false,
         "atr14_pct": 4.27,
+        "atr20_pct": 4.38,
         "vol_ratio20": 0.09,
+        "ret_1d_pct": -0.67,
         "ret_5d_pct": -1.87,
         "ret_20d_pct": 1.73,
         "turnover_20d_cr": 261.46
@@ -37682,7 +38214,9 @@
         "ema50_gap_pct": 9.86,
         "ema20_above_50": true,
         "atr14_pct": 3.8,
+        "atr20_pct": 3.79,
         "vol_ratio20": 0.67,
+        "ret_1d_pct": 1.31,
         "ret_5d_pct": -1.22,
         "ret_20d_pct": 10.03,
         "turnover_20d_cr": 65.68
@@ -37831,7 +38365,9 @@
         "ema50_gap_pct": -4.74,
         "ema20_above_50": false,
         "atr14_pct": 2.75,
+        "atr20_pct": 2.81,
         "vol_ratio20": 1.06,
+        "ret_1d_pct": 0.4,
         "ret_5d_pct": -0.2,
         "ret_20d_pct": -6.71,
         "turnover_20d_cr": 31.96
@@ -37953,7 +38489,9 @@
         "ema50_gap_pct": 13.15,
         "ema20_above_50": true,
         "atr14_pct": 3.8,
+        "atr20_pct": 3.78,
         "vol_ratio20": 1.27,
+        "ret_1d_pct": 2.66,
         "ret_5d_pct": 5.28,
         "ret_20d_pct": 9.8,
         "turnover_20d_cr": 745.51
@@ -38102,7 +38640,9 @@
         "ema50_gap_pct": -4.37,
         "ema20_above_50": false,
         "atr14_pct": 4.11,
+        "atr20_pct": 4.08,
         "vol_ratio20": 0.72,
+        "ret_1d_pct": 1.3,
         "ret_5d_pct": 1.73,
         "ret_20d_pct": -13.7,
         "turnover_20d_cr": 196.42
@@ -38238,7 +38778,9 @@
         "ema50_gap_pct": -11.66,
         "ema20_above_50": false,
         "atr14_pct": 3.53,
+        "atr20_pct": 3.88,
         "vol_ratio20": 0.73,
+        "ret_1d_pct": 1.12,
         "ret_5d_pct": -2.66,
         "ret_20d_pct": -9.17,
         "turnover_20d_cr": 297.94
@@ -38360,7 +38902,9 @@
         "ema50_gap_pct": -8.64,
         "ema20_above_50": false,
         "atr14_pct": 3.75,
+        "atr20_pct": 3.86,
         "vol_ratio20": 0.64,
+        "ret_1d_pct": 0.08,
         "ret_5d_pct": -4.72,
         "ret_20d_pct": -3.2,
         "turnover_20d_cr": 126.0
@@ -38522,7 +39066,9 @@
         "ema50_gap_pct": -8.86,
         "ema20_above_50": false,
         "atr14_pct": 3.43,
+        "atr20_pct": 3.58,
         "vol_ratio20": 0.83,
+        "ret_1d_pct": -1.66,
         "ret_5d_pct": -3.28,
         "ret_20d_pct": -4.82,
         "turnover_20d_cr": 185.78
@@ -38644,7 +39190,9 @@
         "ema50_gap_pct": 7.57,
         "ema20_above_50": true,
         "atr14_pct": 3.0,
+        "atr20_pct": 2.99,
         "vol_ratio20": 0.56,
+        "ret_1d_pct": 1.96,
         "ret_5d_pct": 2.85,
         "ret_20d_pct": 8.44,
         "turnover_20d_cr": 108.68
@@ -38780,7 +39328,9 @@
         "ema50_gap_pct": 1.31,
         "ema20_above_50": true,
         "atr14_pct": 2.55,
+        "atr20_pct": 2.61,
         "vol_ratio20": 1.07,
+        "ret_1d_pct": 1.43,
         "ret_5d_pct": 1.57,
         "ret_20d_pct": -0.63,
         "turnover_20d_cr": 23.77
@@ -38916,7 +39466,9 @@
         "ema50_gap_pct": 1.71,
         "ema20_above_50": false,
         "atr14_pct": 3.47,
+        "atr20_pct": 3.43,
         "vol_ratio20": 1.69,
+        "ret_1d_pct": -1.99,
         "ret_5d_pct": 4.47,
         "ret_20d_pct": 5.19,
         "turnover_20d_cr": 9.12
@@ -39104,7 +39656,9 @@
         "ema50_gap_pct": -7.95,
         "ema20_above_50": false,
         "atr14_pct": 4.45,
+        "atr20_pct": 4.63,
         "vol_ratio20": 0.6,
+        "ret_1d_pct": 0.16,
         "ret_5d_pct": 0.49,
         "ret_20d_pct": -4.58,
         "turnover_20d_cr": 73.75
@@ -39292,7 +39846,9 @@
         "ema50_gap_pct": 6.94,
         "ema20_above_50": true,
         "atr14_pct": 2.14,
+        "atr20_pct": 2.11,
         "vol_ratio20": 0.94,
+        "ret_1d_pct": 0.38,
         "ret_5d_pct": 0.07,
         "ret_20d_pct": 3.55,
         "turnover_20d_cr": 775.32
@@ -39414,7 +39970,9 @@
         "ema50_gap_pct": 0.49,
         "ema20_above_50": false,
         "atr14_pct": 2.73,
+        "atr20_pct": 2.77,
         "vol_ratio20": 1.07,
+        "ret_1d_pct": 2.04,
         "ret_5d_pct": 2.88,
         "ret_20d_pct": 1.51,
         "turnover_20d_cr": 17.28
@@ -39536,7 +40094,9 @@
         "ema50_gap_pct": 4.67,
         "ema20_above_50": true,
         "atr14_pct": 3.71,
+        "atr20_pct": 3.59,
         "vol_ratio20": 0.98,
+        "ret_1d_pct": 2.45,
         "ret_5d_pct": 1.63,
         "ret_20d_pct": 8.63,
         "turnover_20d_cr": 135.52
@@ -39711,7 +40271,9 @@
         "ema50_gap_pct": 6.48,
         "ema20_above_50": true,
         "atr14_pct": 3.08,
+        "atr20_pct": 3.09,
         "vol_ratio20": 0.6,
+        "ret_1d_pct": 0.06,
         "ret_5d_pct": 1.43,
         "ret_20d_pct": 5.84,
         "turnover_20d_cr": 57.58
@@ -39833,7 +40395,9 @@
         "ema50_gap_pct": -7.96,
         "ema20_above_50": false,
         "atr14_pct": 2.82,
+        "atr20_pct": 3.08,
         "vol_ratio20": 0.6,
+        "ret_1d_pct": 0.77,
         "ret_5d_pct": -2.33,
         "ret_20d_pct": -6.85,
         "turnover_20d_cr": 8.29
@@ -39955,7 +40519,9 @@
         "ema50_gap_pct": 0.62,
         "ema20_above_50": true,
         "atr14_pct": 2.84,
+        "atr20_pct": 2.91,
         "vol_ratio20": 1.14,
+        "ret_1d_pct": -1.39,
         "ret_5d_pct": -0.68,
         "ret_20d_pct": 1.16,
         "turnover_20d_cr": 76.97
@@ -40091,7 +40657,9 @@
         "ema50_gap_pct": 12.52,
         "ema20_above_50": true,
         "atr14_pct": 3.04,
+        "atr20_pct": 2.95,
         "vol_ratio20": 0.92,
+        "ret_1d_pct": -0.92,
         "ret_5d_pct": -0.16,
         "ret_20d_pct": 17.94,
         "turnover_20d_cr": 584.48
@@ -40213,7 +40781,9 @@
         "ema50_gap_pct": 2.75,
         "ema20_above_50": true,
         "atr14_pct": 2.34,
+        "atr20_pct": 2.43,
         "vol_ratio20": 1.11,
+        "ret_1d_pct": -0.2,
         "ret_5d_pct": -1.08,
         "ret_20d_pct": -1.64,
         "turnover_20d_cr": 37.32
@@ -40335,7 +40905,9 @@
         "ema50_gap_pct": 3.73,
         "ema20_above_50": true,
         "atr14_pct": 2.58,
+        "atr20_pct": 2.7,
         "vol_ratio20": 2.54,
+        "ret_1d_pct": 0.25,
         "ret_5d_pct": 1.84,
         "ret_20d_pct": -1.67,
         "turnover_20d_cr": 425.94
@@ -40471,7 +41043,9 @@
         "ema50_gap_pct": 3.01,
         "ema20_above_50": true,
         "atr14_pct": 2.23,
+        "atr20_pct": 2.34,
         "vol_ratio20": 0.41,
+        "ret_1d_pct": 0.43,
         "ret_5d_pct": 1.62,
         "ret_20d_pct": 4.05,
         "turnover_20d_cr": 274.45
@@ -40607,7 +41181,9 @@
         "ema50_gap_pct": 0.37,
         "ema20_above_50": true,
         "atr14_pct": 2.93,
+        "atr20_pct": 2.98,
         "vol_ratio20": 0.55,
+        "ret_1d_pct": 2.27,
         "ret_5d_pct": -0.71,
         "ret_20d_pct": -6.57,
         "turnover_20d_cr": 173.83
@@ -40743,7 +41319,9 @@
         "ema50_gap_pct": 2.31,
         "ema20_above_50": true,
         "atr14_pct": 1.76,
+        "atr20_pct": 1.85,
         "vol_ratio20": 0.31,
+        "ret_1d_pct": 0.17,
         "ret_5d_pct": 1.93,
         "ret_20d_pct": 2.6,
         "turnover_20d_cr": 579.67
@@ -40865,7 +41443,9 @@
         "ema50_gap_pct": -3.29,
         "ema20_above_50": true,
         "atr14_pct": 2.73,
+        "atr20_pct": 2.86,
         "vol_ratio20": 0.46,
+        "ret_1d_pct": 0.59,
         "ret_5d_pct": -2.34,
         "ret_20d_pct": -7.27,
         "turnover_20d_cr": 19.98
@@ -40987,7 +41567,9 @@
         "ema50_gap_pct": -7.1,
         "ema20_above_50": false,
         "atr14_pct": 3.31,
+        "atr20_pct": 3.26,
         "vol_ratio20": 4.59,
+        "ret_1d_pct": -1.12,
         "ret_5d_pct": -1.49,
         "ret_20d_pct": -10.14,
         "turnover_20d_cr": 90.1
@@ -41123,7 +41705,9 @@
         "ema50_gap_pct": 3.89,
         "ema20_above_50": true,
         "atr14_pct": 3.66,
+        "atr20_pct": 3.66,
         "vol_ratio20": 0.86,
+        "ret_1d_pct": -0.4,
         "ret_5d_pct": 2.02,
         "ret_20d_pct": 2.27,
         "turnover_20d_cr": 226.65
@@ -41298,7 +41882,9 @@
         "ema50_gap_pct": 6.15,
         "ema20_above_50": true,
         "atr14_pct": 1.67,
+        "atr20_pct": 1.69,
         "vol_ratio20": 1.13,
+        "ret_1d_pct": 0.81,
         "ret_5d_pct": 3.87,
         "ret_20d_pct": 2.7,
         "turnover_20d_cr": 739.71
@@ -41420,7 +42006,9 @@
         "ema50_gap_pct": -1.58,
         "ema20_above_50": false,
         "atr14_pct": 2.99,
+        "atr20_pct": 3.05,
         "vol_ratio20": 0.54,
+        "ret_1d_pct": 1.46,
         "ret_5d_pct": -0.34,
         "ret_20d_pct": -2.91,
         "turnover_20d_cr": 129.27
@@ -41542,7 +42130,9 @@
         "ema50_gap_pct": 5.26,
         "ema20_above_50": true,
         "atr14_pct": 2.8,
+        "atr20_pct": 2.81,
         "vol_ratio20": 0.18,
+        "ret_1d_pct": 1.04,
         "ret_5d_pct": 5.26,
         "ret_20d_pct": -0.13,
         "turnover_20d_cr": 18.17
@@ -41678,7 +42268,9 @@
         "ema50_gap_pct": -2.9,
         "ema20_above_50": true,
         "atr14_pct": 3.22,
+        "atr20_pct": 3.24,
         "vol_ratio20": 0.98,
+        "ret_1d_pct": -0.81,
         "ret_5d_pct": -6.17,
         "ret_20d_pct": 1.99,
         "turnover_20d_cr": 206.24
@@ -41827,7 +42419,9 @@
         "ema50_gap_pct": 8.8,
         "ema20_above_50": true,
         "atr14_pct": 2.64,
+        "atr20_pct": 2.68,
         "vol_ratio20": 0.86,
+        "ret_1d_pct": 1.42,
         "ret_5d_pct": 1.7,
         "ret_20d_pct": 12.12,
         "turnover_20d_cr": 52.14
@@ -41963,7 +42557,9 @@
         "ema50_gap_pct": 10.0,
         "ema20_above_50": true,
         "atr14_pct": 2.19,
+        "atr20_pct": 2.09,
         "vol_ratio20": 2.09,
+        "ret_1d_pct": 3.76,
         "ret_5d_pct": 9.86,
         "ret_20d_pct": 14.32,
         "turnover_20d_cr": 201.31
@@ -42138,7 +42734,9 @@
         "ema50_gap_pct": 4.87,
         "ema20_above_50": true,
         "atr14_pct": 2.34,
+        "atr20_pct": 2.33,
         "vol_ratio20": 0.96,
+        "ret_1d_pct": -0.87,
         "ret_5d_pct": -0.52,
         "ret_20d_pct": -1.34,
         "turnover_20d_cr": 733.11
@@ -42313,7 +42911,9 @@
         "ema50_gap_pct": -8.75,
         "ema20_above_50": false,
         "atr14_pct": 2.89,
+        "atr20_pct": 3.17,
         "vol_ratio20": 0.84,
+        "ret_1d_pct": -0.17,
         "ret_5d_pct": -4.32,
         "ret_20d_pct": -6.92,
         "turnover_20d_cr": 44.59
@@ -42501,7 +43101,9 @@
         "ema50_gap_pct": 1.09,
         "ema20_above_50": true,
         "atr14_pct": 4.21,
+        "atr20_pct": 3.93,
         "vol_ratio20": 0.84,
+        "ret_1d_pct": 0.47,
         "ret_5d_pct": -12.28,
         "ret_20d_pct": -4.06,
         "turnover_20d_cr": 336.64
@@ -42650,7 +43252,9 @@
         "ema50_gap_pct": -10.93,
         "ema20_above_50": false,
         "atr14_pct": 3.73,
+        "atr20_pct": 3.88,
         "vol_ratio20": 0.5,
+        "ret_1d_pct": 0.99,
         "ret_5d_pct": -3.85,
         "ret_20d_pct": -9.85,
         "turnover_20d_cr": 192.01
@@ -42772,7 +43376,9 @@
         "ema50_gap_pct": 7.6,
         "ema20_above_50": true,
         "atr14_pct": 2.01,
+        "atr20_pct": 2.06,
         "vol_ratio20": 1.25,
+        "ret_1d_pct": 0.78,
         "ret_5d_pct": 3.21,
         "ret_20d_pct": 7.74,
         "turnover_20d_cr": 120.9
@@ -42908,7 +43514,9 @@
         "ema50_gap_pct": 8.34,
         "ema20_above_50": true,
         "atr14_pct": 1.95,
+        "atr20_pct": 1.94,
         "vol_ratio20": 1.27,
+        "ret_1d_pct": 1.53,
         "ret_5d_pct": 2.02,
         "ret_20d_pct": 5.79,
         "turnover_20d_cr": 190.36
@@ -43044,7 +43652,9 @@
         "ema50_gap_pct": 3.79,
         "ema20_above_50": true,
         "atr14_pct": 2.25,
+        "atr20_pct": 2.24,
         "vol_ratio20": 0.52,
+        "ret_1d_pct": 0.51,
         "ret_5d_pct": -1.27,
         "ret_20d_pct": -0.1,
         "turnover_20d_cr": 694.58
@@ -43180,7 +43790,9 @@
         "ema50_gap_pct": 11.58,
         "ema20_above_50": true,
         "atr14_pct": 2.65,
+        "atr20_pct": 2.63,
         "vol_ratio20": 0.71,
+        "ret_1d_pct": 1.41,
         "ret_5d_pct": 5.64,
         "ret_20d_pct": 9.83,
         "turnover_20d_cr": 291.92
@@ -43316,7 +43928,9 @@
         "ema50_gap_pct": -5.01,
         "ema20_above_50": false,
         "atr14_pct": 2.91,
+        "atr20_pct": 3.0,
         "vol_ratio20": 0.73,
+        "ret_1d_pct": -0.8,
         "ret_5d_pct": -3.55,
         "ret_20d_pct": 0.0,
         "turnover_20d_cr": 166.01
@@ -43438,7 +44052,9 @@
         "ema50_gap_pct": 11.77,
         "ema20_above_50": true,
         "atr14_pct": 3.33,
+        "atr20_pct": 3.26,
         "vol_ratio20": 1.34,
+        "ret_1d_pct": 2.16,
         "ret_5d_pct": 0.83,
         "ret_20d_pct": 13.59,
         "turnover_20d_cr": 955.87
@@ -43587,7 +44203,9 @@
         "ema50_gap_pct": 10.64,
         "ema20_above_50": true,
         "atr14_pct": 3.33,
+        "atr20_pct": 3.23,
         "vol_ratio20": 3.39,
+        "ret_1d_pct": 4.09,
         "ret_5d_pct": 7.73,
         "ret_20d_pct": 7.98,
         "turnover_20d_cr": 53.34
@@ -43709,7 +44327,9 @@
         "ema50_gap_pct": 8.78,
         "ema20_above_50": true,
         "atr14_pct": 3.71,
+        "atr20_pct": 3.69,
         "vol_ratio20": 0.89,
+        "ret_1d_pct": 2.24,
         "ret_5d_pct": 1.52,
         "ret_20d_pct": 4.17,
         "turnover_20d_cr": 739.2
@@ -43845,7 +44465,9 @@
         "ema50_gap_pct": 1.89,
         "ema20_above_50": true,
         "atr14_pct": 3.09,
+        "atr20_pct": 3.13,
         "vol_ratio20": 1.2,
+        "ret_1d_pct": -0.42,
         "ret_5d_pct": 2.84,
         "ret_20d_pct": 1.17,
         "turnover_20d_cr": 122.31
@@ -43967,7 +44589,9 @@
         "ema50_gap_pct": 2.88,
         "ema20_above_50": true,
         "atr14_pct": 2.19,
+        "atr20_pct": 2.27,
         "vol_ratio20": 0.71,
+        "ret_1d_pct": 0.21,
         "ret_5d_pct": 3.77,
         "ret_20d_pct": 1.5,
         "turnover_20d_cr": 15.35
@@ -44089,7 +44713,9 @@
         "ema50_gap_pct": 15.82,
         "ema20_above_50": true,
         "atr14_pct": 3.45,
+        "atr20_pct": 3.33,
         "vol_ratio20": 0.92,
+        "ret_1d_pct": 3.51,
         "ret_5d_pct": 14.59,
         "ret_20d_pct": 10.12,
         "turnover_20d_cr": 62.4
@@ -44225,7 +44851,9 @@
         "ema50_gap_pct": -6.37,
         "ema20_above_50": false,
         "atr14_pct": 3.07,
+        "atr20_pct": 3.21,
         "vol_ratio20": 0.37,
+        "ret_1d_pct": -0.06,
         "ret_5d_pct": -4.07,
         "ret_20d_pct": -4.11,
         "turnover_20d_cr": 9.58
@@ -44361,7 +44989,9 @@
         "ema50_gap_pct": 1.32,
         "ema20_above_50": true,
         "atr14_pct": 3.37,
+        "atr20_pct": 3.33,
         "vol_ratio20": 0.78,
+        "ret_1d_pct": -1.67,
         "ret_5d_pct": -1.82,
         "ret_20d_pct": 0.44,
         "turnover_20d_cr": 386.48
@@ -44497,7 +45127,9 @@
         "ema50_gap_pct": 12.49,
         "ema20_above_50": true,
         "atr14_pct": 3.46,
+        "atr20_pct": 3.39,
         "vol_ratio20": 0.72,
+        "ret_1d_pct": 2.33,
         "ret_5d_pct": 1.64,
         "ret_20d_pct": 8.78,
         "turnover_20d_cr": 175.42
@@ -44659,7 +45291,9 @@
         "ema50_gap_pct": -1.77,
         "ema20_above_50": true,
         "atr14_pct": 3.44,
+        "atr20_pct": 3.46,
         "vol_ratio20": 1.83,
+        "ret_1d_pct": -0.84,
         "ret_5d_pct": -0.27,
         "ret_20d_pct": 1.64,
         "turnover_20d_cr": 299.08
@@ -44781,7 +45415,9 @@
         "ema50_gap_pct": 3.22,
         "ema20_above_50": true,
         "atr14_pct": 1.54,
+        "atr20_pct": 1.56,
         "vol_ratio20": 1.15,
+        "ret_1d_pct": 0.87,
         "ret_5d_pct": 1.77,
         "ret_20d_pct": 2.04,
         "turnover_20d_cr": 56.19
@@ -44917,7 +45553,9 @@
         "ema50_gap_pct": -8.22,
         "ema20_above_50": false,
         "atr14_pct": 3.14,
+        "atr20_pct": 3.47,
         "vol_ratio20": 0.7,
+        "ret_1d_pct": 0.89,
         "ret_5d_pct": -2.31,
         "ret_20d_pct": -13.45,
         "turnover_20d_cr": 50.8
@@ -45053,7 +45691,9 @@
         "ema50_gap_pct": 7.59,
         "ema20_above_50": true,
         "atr14_pct": 2.71,
+        "atr20_pct": 2.67,
         "vol_ratio20": 0.55,
+        "ret_1d_pct": 0.35,
         "ret_5d_pct": 3.87,
         "ret_20d_pct": 3.54,
         "turnover_20d_cr": 35.81
@@ -45189,7 +45829,9 @@
         "ema50_gap_pct": 7.27,
         "ema20_above_50": true,
         "atr14_pct": 3.99,
+        "atr20_pct": 4.14,
         "vol_ratio20": 1.21,
+        "ret_1d_pct": 0.89,
         "ret_5d_pct": 0.83,
         "ret_20d_pct": 20.55,
         "turnover_20d_cr": 257.19
@@ -45351,7 +45993,9 @@
         "ema50_gap_pct": -5.76,
         "ema20_above_50": false,
         "atr14_pct": 2.99,
+        "atr20_pct": 3.11,
         "vol_ratio20": 0.8,
+        "ret_1d_pct": 0.02,
         "ret_5d_pct": -1.04,
         "ret_20d_pct": -5.84,
         "turnover_20d_cr": 289.86
@@ -45487,7 +46131,9 @@
         "ema50_gap_pct": -3.64,
         "ema20_above_50": false,
         "atr14_pct": 3.48,
+        "atr20_pct": 3.55,
         "vol_ratio20": 0.51,
+        "ret_1d_pct": -1.11,
         "ret_5d_pct": -1.75,
         "ret_20d_pct": -5.2,
         "turnover_20d_cr": 125.96
@@ -45623,7 +46269,9 @@
         "ema50_gap_pct": 7.65,
         "ema20_above_50": true,
         "atr14_pct": 2.76,
+        "atr20_pct": 2.62,
         "vol_ratio20": 8.51,
+        "ret_1d_pct": 5.56,
         "ret_5d_pct": 8.99,
         "ret_20d_pct": 7.26,
         "turnover_20d_cr": 57.09
@@ -45745,7 +46393,9 @@
         "ema50_gap_pct": -3.5,
         "ema20_above_50": false,
         "atr14_pct": 3.04,
+        "atr20_pct": 3.16,
         "vol_ratio20": 1.47,
+        "ret_1d_pct": 3.05,
         "ret_5d_pct": 2.62,
         "ret_20d_pct": -0.96,
         "turnover_20d_cr": 194.11
@@ -45867,7 +46517,9 @@
         "ema50_gap_pct": 1.24,
         "ema20_above_50": true,
         "atr14_pct": 2.89,
+        "atr20_pct": 2.93,
         "vol_ratio20": 1.5,
+        "ret_1d_pct": -1.73,
         "ret_5d_pct": -2.71,
         "ret_20d_pct": 7.14,
         "turnover_20d_cr": 142.45
@@ -46003,7 +46655,9 @@
         "ema50_gap_pct": -3.8,
         "ema20_above_50": false,
         "atr14_pct": 3.26,
+        "atr20_pct": 3.33,
         "vol_ratio20": 0.49,
+        "ret_1d_pct": -1.34,
         "ret_5d_pct": -4.46,
         "ret_20d_pct": -2.23,
         "turnover_20d_cr": 13.49
@@ -46139,7 +46793,9 @@
         "ema50_gap_pct": 19.81,
         "ema20_above_50": true,
         "atr14_pct": 2.61,
+        "atr20_pct": 2.57,
         "vol_ratio20": 0.7,
+        "ret_1d_pct": 1.1,
         "ret_5d_pct": 6.0,
         "ret_20d_pct": 18.49,
         "turnover_20d_cr": 222.38
@@ -46275,7 +46931,9 @@
         "ema50_gap_pct": -5.67,
         "ema20_above_50": false,
         "atr14_pct": 2.74,
+        "atr20_pct": 2.85,
         "vol_ratio20": 0.62,
+        "ret_1d_pct": -0.7,
         "ret_5d_pct": -2.24,
         "ret_20d_pct": -9.07,
         "turnover_20d_cr": 42.45
@@ -46411,7 +47069,9 @@
         "ema50_gap_pct": -7.96,
         "ema20_above_50": false,
         "atr14_pct": 2.95,
+        "atr20_pct": 3.08,
         "vol_ratio20": 0.71,
+        "ret_1d_pct": -1.19,
         "ret_5d_pct": -3.53,
         "ret_20d_pct": -13.66,
         "turnover_20d_cr": 24.82
@@ -46547,7 +47207,9 @@
         "ema50_gap_pct": 1.2,
         "ema20_above_50": false,
         "atr14_pct": 2.13,
+        "atr20_pct": 2.2,
         "vol_ratio20": 1.22,
+        "ret_1d_pct": 1.24,
         "ret_5d_pct": 2.36,
         "ret_20d_pct": 1.13,
         "turnover_20d_cr": 162.42
@@ -46669,7 +47331,9 @@
         "ema50_gap_pct": 3.31,
         "ema20_above_50": false,
         "atr14_pct": 3.37,
+        "atr20_pct": 3.57,
         "vol_ratio20": 1.87,
+        "ret_1d_pct": 2.64,
         "ret_5d_pct": 3.18,
         "ret_20d_pct": 7.27,
         "turnover_20d_cr": 305.27
@@ -46844,7 +47508,9 @@
         "ema50_gap_pct": 7.73,
         "ema20_above_50": true,
         "atr14_pct": 2.98,
+        "atr20_pct": 3.0,
         "vol_ratio20": 0.51,
+        "ret_1d_pct": 0.41,
         "ret_5d_pct": 4.82,
         "ret_20d_pct": 9.21,
         "turnover_20d_cr": 93.35
@@ -46966,7 +47632,9 @@
         "ema50_gap_pct": 8.62,
         "ema20_above_50": true,
         "atr14_pct": 2.45,
+        "atr20_pct": 2.44,
         "vol_ratio20": 0.76,
+        "ret_1d_pct": 1.89,
         "ret_5d_pct": 0.59,
         "ret_20d_pct": 12.96,
         "turnover_20d_cr": 44.83
@@ -47141,7 +47809,9 @@
         "ema50_gap_pct": -0.66,
         "ema20_above_50": true,
         "atr14_pct": 2.05,
+        "atr20_pct": 2.15,
         "vol_ratio20": 1.3,
+        "ret_1d_pct": -0.21,
         "ret_5d_pct": -1.12,
         "ret_20d_pct": -0.13,
         "turnover_20d_cr": 70.82
@@ -47263,7 +47933,9 @@
         "ema50_gap_pct": -7.4,
         "ema20_above_50": false,
         "atr14_pct": 3.25,
+        "atr20_pct": 3.55,
         "vol_ratio20": 2.14,
+        "ret_1d_pct": 3.03,
         "ret_5d_pct": -1.41,
         "ret_20d_pct": -6.19,
         "turnover_20d_cr": 8.67
@@ -47385,7 +48057,9 @@
         "ema50_gap_pct": -3.12,
         "ema20_above_50": false,
         "atr14_pct": 2.99,
+        "atr20_pct": 3.08,
         "vol_ratio20": 4.04,
+        "ret_1d_pct": 6.4,
         "ret_5d_pct": 2.57,
         "ret_20d_pct": -2.19,
         "turnover_20d_cr": 40.71
@@ -47534,7 +48208,9 @@
         "ema50_gap_pct": -4.2,
         "ema20_above_50": false,
         "atr14_pct": 1.85,
+        "atr20_pct": 2.0,
         "vol_ratio20": 0.59,
+        "ret_1d_pct": 1.73,
         "ret_5d_pct": 0.27,
         "ret_20d_pct": -1.83,
         "turnover_20d_cr": 81.38
@@ -47656,7 +48332,9 @@
         "ema50_gap_pct": -9.56,
         "ema20_above_50": false,
         "atr14_pct": 2.26,
+        "atr20_pct": 2.49,
         "vol_ratio20": 2.11,
+        "ret_1d_pct": -0.2,
         "ret_5d_pct": -4.75,
         "ret_20d_pct": -10.67,
         "turnover_20d_cr": 8.14
@@ -47818,7 +48496,9 @@
         "ema50_gap_pct": 0.36,
         "ema20_above_50": false,
         "atr14_pct": 2.02,
+        "atr20_pct": 2.07,
         "vol_ratio20": 0.92,
+        "ret_1d_pct": 1.43,
         "ret_5d_pct": 1.37,
         "ret_20d_pct": -0.75,
         "turnover_20d_cr": 331.92
@@ -47940,7 +48620,9 @@
         "ema50_gap_pct": -5.3,
         "ema20_above_50": false,
         "atr14_pct": 1.74,
+        "atr20_pct": 1.88,
         "vol_ratio20": 1.57,
+        "ret_1d_pct": -1.48,
         "ret_5d_pct": -2.52,
         "ret_20d_pct": -4.04,
         "turnover_20d_cr": 11.05
@@ -48115,7 +48797,9 @@
         "ema50_gap_pct": -0.48,
         "ema20_above_50": false,
         "atr14_pct": 3.28,
+        "atr20_pct": 3.48,
         "vol_ratio20": 0.65,
+        "ret_1d_pct": 0.35,
         "ret_5d_pct": 1.2,
         "ret_20d_pct": -2.91,
         "turnover_20d_cr": 42.96
@@ -48251,7 +48935,9 @@
         "ema50_gap_pct": -2.17,
         "ema20_above_50": true,
         "atr14_pct": 3.53,
+        "atr20_pct": 3.45,
         "vol_ratio20": 0.25,
+        "ret_1d_pct": 2.95,
         "ret_5d_pct": -7.18,
         "ret_20d_pct": -3.33,
         "turnover_20d_cr": 25.26
@@ -48373,7 +49059,9 @@
         "ema50_gap_pct": 7.82,
         "ema20_above_50": true,
         "atr14_pct": 2.57,
+        "atr20_pct": 2.57,
         "vol_ratio20": 1.34,
+        "ret_1d_pct": 1.56,
         "ret_5d_pct": 2.26,
         "ret_20d_pct": 7.6,
         "turnover_20d_cr": 185.61
@@ -48509,7 +49197,9 @@
         "ema50_gap_pct": 0.76,
         "ema20_above_50": true,
         "atr14_pct": 2.8,
+        "atr20_pct": 2.8,
         "vol_ratio20": 1.16,
+        "ret_1d_pct": -0.63,
         "ret_5d_pct": -2.53,
         "ret_20d_pct": 1.67,
         "turnover_20d_cr": 100.88
@@ -48631,7 +49321,9 @@
         "ema50_gap_pct": -5.35,
         "ema20_above_50": false,
         "atr14_pct": 2.62,
+        "atr20_pct": 2.77,
         "vol_ratio20": 0.9,
+        "ret_1d_pct": 1.17,
         "ret_5d_pct": -0.7,
         "ret_20d_pct": -4.66,
         "turnover_20d_cr": 166.09
@@ -48767,7 +49459,9 @@
         "ema50_gap_pct": -1.88,
         "ema20_above_50": false,
         "atr14_pct": 2.17,
+        "atr20_pct": 2.24,
         "vol_ratio20": 1.17,
+        "ret_1d_pct": 1.86,
         "ret_5d_pct": 1.05,
         "ret_20d_pct": -1.46,
         "turnover_20d_cr": 63.94
@@ -48942,7 +49636,9 @@
         "ema50_gap_pct": -9.98,
         "ema20_above_50": false,
         "atr14_pct": 5.81,
+        "atr20_pct": 5.83,
         "vol_ratio20": 0.75,
+        "ret_1d_pct": 0.27,
         "ret_5d_pct": -10.19,
         "ret_20d_pct": -8.79,
         "turnover_20d_cr": 405.28
@@ -49078,7 +49774,9 @@
         "ema50_gap_pct": -8.89,
         "ema20_above_50": false,
         "atr14_pct": 3.08,
+        "atr20_pct": 3.24,
         "vol_ratio20": 1.35,
+        "ret_1d_pct": -1.69,
         "ret_5d_pct": -6.7,
         "ret_20d_pct": -6.25,
         "turnover_20d_cr": 31.31
@@ -49266,7 +49964,9 @@
         "ema50_gap_pct": -8.22,
         "ema20_above_50": false,
         "atr14_pct": 4.07,
+        "atr20_pct": 4.1,
         "vol_ratio20": 1.45,
+        "ret_1d_pct": 0.18,
         "ret_5d_pct": -2.44,
         "ret_20d_pct": -14.07,
         "turnover_20d_cr": 49.57
@@ -49402,7 +50102,9 @@
         "ema50_gap_pct": -3.5,
         "ema20_above_50": false,
         "atr14_pct": 1.55,
+        "atr20_pct": 1.63,
         "vol_ratio20": 0.84,
+        "ret_1d_pct": 0.7,
         "ret_5d_pct": -1.04,
         "ret_20d_pct": -3.35,
         "turnover_20d_cr": 249.49
@@ -49564,7 +50266,9 @@
         "ema50_gap_pct": -8.18,
         "ema20_above_50": false,
         "atr14_pct": 2.48,
+        "atr20_pct": 2.63,
         "vol_ratio20": 0.43,
+        "ret_1d_pct": -0.82,
         "ret_5d_pct": -3.88,
         "ret_20d_pct": -2.61,
         "turnover_20d_cr": 91.14
@@ -49713,7 +50417,9 @@
         "ema50_gap_pct": 9.01,
         "ema20_above_50": true,
         "atr14_pct": 4.0,
+        "atr20_pct": 3.82,
         "vol_ratio20": 2.92,
+        "ret_1d_pct": 1.67,
         "ret_5d_pct": 13.28,
         "ret_20d_pct": 13.38,
         "turnover_20d_cr": 94.61
@@ -49862,7 +50568,9 @@
         "ema50_gap_pct": -17.38,
         "ema20_above_50": false,
         "atr14_pct": 5.86,
+        "atr20_pct": 5.37,
         "vol_ratio20": 1.47,
+        "ret_1d_pct": -0.51,
         "ret_5d_pct": -6.63,
         "ret_20d_pct": -22.54,
         "turnover_20d_cr": 333.76
@@ -49998,7 +50706,9 @@
         "ema50_gap_pct": -2.03,
         "ema20_above_50": true,
         "atr14_pct": 3.25,
+        "atr20_pct": 3.41,
         "vol_ratio20": 0.99,
+        "ret_1d_pct": 1.16,
         "ret_5d_pct": -1.47,
         "ret_20d_pct": -2.66,
         "turnover_20d_cr": 675.4
@@ -50120,7 +50830,9 @@
         "ema50_gap_pct": -10.51,
         "ema20_above_50": false,
         "atr14_pct": 3.61,
+        "atr20_pct": 3.68,
         "vol_ratio20": 0.73,
+        "ret_1d_pct": -0.66,
         "ret_5d_pct": -7.4,
         "ret_20d_pct": -8.1,
         "turnover_20d_cr": 21.75
@@ -50269,7 +50981,9 @@
         "ema50_gap_pct": 6.06,
         "ema20_above_50": true,
         "atr14_pct": 2.78,
+        "atr20_pct": 2.75,
         "vol_ratio20": 0.98,
+        "ret_1d_pct": 3.78,
         "ret_5d_pct": 1.07,
         "ret_20d_pct": 9.34,
         "turnover_20d_cr": 340.23
@@ -50405,7 +51119,9 @@
         "ema50_gap_pct": 5.92,
         "ema20_above_50": true,
         "atr14_pct": 2.56,
+        "atr20_pct": 2.44,
         "vol_ratio20": 0.62,
+        "ret_1d_pct": 1.36,
         "ret_5d_pct": -1.43,
         "ret_20d_pct": 2.8,
         "turnover_20d_cr": 100.52
@@ -50541,7 +51257,9 @@
         "ema50_gap_pct": -4.15,
         "ema20_above_50": false,
         "atr14_pct": 2.12,
+        "atr20_pct": 2.24,
         "vol_ratio20": 1.12,
+        "ret_1d_pct": 1.28,
         "ret_5d_pct": -0.55,
         "ret_20d_pct": -4.92,
         "turnover_20d_cr": 189.46
@@ -50663,7 +51381,9 @@
         "ema50_gap_pct": -3.37,
         "ema20_above_50": false,
         "atr14_pct": 5.63,
+        "atr20_pct": 5.81,
         "vol_ratio20": 1.46,
+        "ret_1d_pct": 3.78,
         "ret_5d_pct": 3.65,
         "ret_20d_pct": -5.81,
         "turnover_20d_cr": 101.47
@@ -50799,7 +51519,9 @@
         "ema50_gap_pct": 2.28,
         "ema20_above_50": true,
         "atr14_pct": 3.45,
+        "atr20_pct": 3.44,
         "vol_ratio20": 0.58,
+        "ret_1d_pct": 0.8,
         "ret_5d_pct": 2.87,
         "ret_20d_pct": -2.12,
         "turnover_20d_cr": 69.05
@@ -50948,7 +51670,9 @@
         "ema50_gap_pct": 1.95,
         "ema20_above_50": true,
         "atr14_pct": 3.48,
+        "atr20_pct": 3.39,
         "vol_ratio20": 2.23,
+        "ret_1d_pct": -4.54,
         "ret_5d_pct": -4.11,
         "ret_20d_pct": -1.61,
         "turnover_20d_cr": 165.36
@@ -51123,7 +51847,9 @@
         "ema50_gap_pct": 2.04,
         "ema20_above_50": true,
         "atr14_pct": 2.22,
+        "atr20_pct": 2.25,
         "vol_ratio20": 0.72,
+        "ret_1d_pct": 0.1,
         "ret_5d_pct": -2.18,
         "ret_20d_pct": 1.38,
         "turnover_20d_cr": 156.68
@@ -51259,7 +51985,9 @@
         "ema50_gap_pct": -24.53,
         "ema20_above_50": false,
         "atr14_pct": 4.66,
+        "atr20_pct": 4.69,
         "vol_ratio20": 0.43,
+        "ret_1d_pct": -0.54,
         "ret_5d_pct": -1.51,
         "ret_20d_pct": -18.54,
         "turnover_20d_cr": 303.06
@@ -51381,7 +52109,9 @@
         "ema50_gap_pct": -1.38,
         "ema20_above_50": false,
         "atr14_pct": 3.42,
+        "atr20_pct": 3.64,
         "vol_ratio20": 2.02,
+        "ret_1d_pct": 1.22,
         "ret_5d_pct": -1.54,
         "ret_20d_pct": 1.3,
         "turnover_20d_cr": 106.43
@@ -51517,7 +52247,9 @@
         "ema50_gap_pct": -5.33,
         "ema20_above_50": false,
         "atr14_pct": 3.84,
+        "atr20_pct": 3.89,
         "vol_ratio20": 6.42,
+        "ret_1d_pct": 7.46,
         "ret_5d_pct": 2.34,
         "ret_20d_pct": -9.3,
         "turnover_20d_cr": 71.47
@@ -51666,7 +52398,9 @@
         "ema50_gap_pct": 7.62,
         "ema20_above_50": true,
         "atr14_pct": 2.89,
+        "atr20_pct": 2.81,
         "vol_ratio20": 0.89,
+        "ret_1d_pct": 3.36,
         "ret_5d_pct": -1.49,
         "ret_20d_pct": -3.97,
         "turnover_20d_cr": 408.71
@@ -51802,7 +52536,9 @@
         "ema50_gap_pct": -2.49,
         "ema20_above_50": true,
         "atr14_pct": 2.88,
+        "atr20_pct": 2.95,
         "vol_ratio20": 1.76,
+        "ret_1d_pct": -2.2,
         "ret_5d_pct": -2.26,
         "ret_20d_pct": -4.26,
         "turnover_20d_cr": 69.32
@@ -51938,7 +52674,9 @@
         "ema50_gap_pct": 4.26,
         "ema20_above_50": false,
         "atr14_pct": 4.15,
+        "atr20_pct": 4.24,
         "vol_ratio20": 1.88,
+        "ret_1d_pct": 2.49,
         "ret_5d_pct": 0.35,
         "ret_20d_pct": 21.77,
         "turnover_20d_cr": 451.47
@@ -52113,7 +52851,9 @@
         "ema50_gap_pct": -5.22,
         "ema20_above_50": false,
         "atr14_pct": 2.54,
+        "atr20_pct": 2.7,
         "vol_ratio20": 0.61,
+        "ret_1d_pct": -1.27,
         "ret_5d_pct": -1.23,
         "ret_20d_pct": -2.82,
         "turnover_20d_cr": 282.12
@@ -52249,7 +52989,9 @@
         "ema50_gap_pct": 12.86,
         "ema20_above_50": true,
         "atr14_pct": 3.44,
+        "atr20_pct": 3.25,
         "vol_ratio20": 5.25,
+        "ret_1d_pct": 5.81,
         "ret_5d_pct": 18.42,
         "ret_20d_pct": 9.79,
         "turnover_20d_cr": 26.14
@@ -52385,7 +53127,9 @@
         "ema50_gap_pct": 10.53,
         "ema20_above_50": true,
         "atr14_pct": 2.85,
+        "atr20_pct": 2.95,
         "vol_ratio20": 0.73,
+        "ret_1d_pct": 1.13,
         "ret_5d_pct": 6.71,
         "ret_20d_pct": 7.42,
         "turnover_20d_cr": 95.52
@@ -52521,7 +53265,9 @@
         "ema50_gap_pct": 0.95,
         "ema20_above_50": true,
         "atr14_pct": 2.23,
+        "atr20_pct": 2.27,
         "vol_ratio20": 0.59,
+        "ret_1d_pct": -0.24,
         "ret_5d_pct": 0.36,
         "ret_20d_pct": 0.72,
         "turnover_20d_cr": 310.44
@@ -52643,7 +53389,9 @@
         "ema50_gap_pct": 4.02,
         "ema20_above_50": true,
         "atr14_pct": 3.39,
+        "atr20_pct": 3.44,
         "vol_ratio20": 0.79,
+        "ret_1d_pct": -0.06,
         "ret_5d_pct": 5.09,
         "ret_20d_pct": 4.07,
         "turnover_20d_cr": 382.07
@@ -52779,7 +53527,9 @@
         "ema50_gap_pct": 14.47,
         "ema20_above_50": true,
         "atr14_pct": 3.15,
+        "atr20_pct": 3.14,
         "vol_ratio20": 0.68,
+        "ret_1d_pct": 2.92,
         "ret_5d_pct": 5.37,
         "ret_20d_pct": 14.24,
         "turnover_20d_cr": 156.18
@@ -52928,7 +53678,9 @@
         "ema50_gap_pct": -14.07,
         "ema20_above_50": false,
         "atr14_pct": 3.92,
+        "atr20_pct": 3.83,
         "vol_ratio20": 21.03,
+        "ret_1d_pct": -7.22,
         "ret_5d_pct": -10.48,
         "ret_20d_pct": -12.01,
         "turnover_20d_cr": 172.06
@@ -53050,7 +53802,9 @@
         "ema50_gap_pct": -0.14,
         "ema20_above_50": true,
         "atr14_pct": 3.65,
+        "atr20_pct": 3.58,
         "vol_ratio20": 0.88,
+        "ret_1d_pct": -2.31,
         "ret_5d_pct": -5.65,
         "ret_20d_pct": 0.28,
         "turnover_20d_cr": 197.62
@@ -53186,7 +53940,9 @@
         "ema50_gap_pct": 9.49,
         "ema20_above_50": true,
         "atr14_pct": 2.33,
+        "atr20_pct": 2.46,
         "vol_ratio20": 0.75,
+        "ret_1d_pct": 1.92,
         "ret_5d_pct": 2.74,
         "ret_20d_pct": 12.68,
         "turnover_20d_cr": 45.48
@@ -53335,7 +54091,9 @@
         "ema50_gap_pct": 8.36,
         "ema20_above_50": true,
         "atr14_pct": 4.02,
+        "atr20_pct": 3.85,
         "vol_ratio20": 2.23,
+        "ret_1d_pct": 4.3,
         "ret_5d_pct": 6.49,
         "ret_20d_pct": 11.43,
         "turnover_20d_cr": 105.3
@@ -53484,7 +54242,9 @@
         "ema50_gap_pct": 8.85,
         "ema20_above_50": true,
         "atr14_pct": 3.36,
+        "atr20_pct": 3.32,
         "vol_ratio20": 1.37,
+        "ret_1d_pct": -1.57,
         "ret_5d_pct": 4.0,
         "ret_20d_pct": 0.82,
         "turnover_20d_cr": 116.0
@@ -53620,7 +54380,9 @@
         "ema50_gap_pct": 6.51,
         "ema20_above_50": true,
         "atr14_pct": 3.72,
+        "atr20_pct": 3.8,
         "vol_ratio20": 0.51,
+        "ret_1d_pct": 2.13,
         "ret_5d_pct": -0.78,
         "ret_20d_pct": 6.2,
         "turnover_20d_cr": 133.18
@@ -53756,7 +54518,9 @@
         "ema50_gap_pct": -5.31,
         "ema20_above_50": true,
         "atr14_pct": 3.23,
+        "atr20_pct": 3.16,
         "vol_ratio20": 3.4,
+        "ret_1d_pct": -3.45,
         "ret_5d_pct": -8.18,
         "ret_20d_pct": -8.37,
         "turnover_20d_cr": 212.67
@@ -53892,7 +54656,9 @@
         "ema50_gap_pct": -4.07,
         "ema20_above_50": false,
         "atr14_pct": 3.93,
+        "atr20_pct": 3.86,
         "vol_ratio20": 0.75,
+        "ret_1d_pct": -2.44,
         "ret_5d_pct": -2.72,
         "ret_20d_pct": -6.11,
         "turnover_20d_cr": 22.56
@@ -54041,7 +54807,9 @@
         "ema50_gap_pct": 2.33,
         "ema20_above_50": true,
         "atr14_pct": 2.99,
+        "atr20_pct": 3.0,
         "vol_ratio20": 0.85,
+        "ret_1d_pct": 2.13,
         "ret_5d_pct": 1.64,
         "ret_20d_pct": 7.33,
         "turnover_20d_cr": 24.51
@@ -54163,7 +54931,9 @@
         "ema50_gap_pct": -6.7,
         "ema20_above_50": false,
         "atr14_pct": 3.24,
+        "atr20_pct": 3.3,
         "vol_ratio20": 0.87,
+        "ret_1d_pct": -1.59,
         "ret_5d_pct": -4.19,
         "ret_20d_pct": -9.26,
         "turnover_20d_cr": 14.45
@@ -54351,7 +55121,9 @@
         "ema50_gap_pct": 5.77,
         "ema20_above_50": true,
         "atr14_pct": 2.88,
+        "atr20_pct": 2.84,
         "vol_ratio20": 2.22,
+        "ret_1d_pct": 0.71,
         "ret_5d_pct": 0.54,
         "ret_20d_pct": 7.55,
         "turnover_20d_cr": 206.15
@@ -54487,7 +55259,9 @@
         "ema50_gap_pct": -3.68,
         "ema20_above_50": false,
         "atr14_pct": 2.24,
+        "atr20_pct": 2.34,
         "vol_ratio20": 0.7,
+        "ret_1d_pct": 1.99,
         "ret_5d_pct": -0.59,
         "ret_20d_pct": -4.18,
         "turnover_20d_cr": 85.32
@@ -54623,7 +55397,9 @@
         "ema50_gap_pct": -7.52,
         "ema20_above_50": false,
         "atr14_pct": 4.19,
+        "atr20_pct": 4.46,
         "vol_ratio20": 0.64,
+        "ret_1d_pct": -0.77,
         "ret_5d_pct": -0.32,
         "ret_20d_pct": -9.23,
         "turnover_20d_cr": 93.53
@@ -54798,7 +55574,9 @@
         "ema50_gap_pct": -3.8,
         "ema20_above_50": true,
         "atr14_pct": 2.18,
+        "atr20_pct": 2.2,
         "vol_ratio20": 0.84,
+        "ret_1d_pct": 0.16,
         "ret_5d_pct": -3.01,
         "ret_20d_pct": -9.42,
         "turnover_20d_cr": 2245.32
@@ -54920,7 +55698,9 @@
         "ema50_gap_pct": -3.39,
         "ema20_above_50": false,
         "atr14_pct": 3.02,
+        "atr20_pct": 3.05,
         "vol_ratio20": 6.11,
+        "ret_1d_pct": -1.12,
         "ret_5d_pct": -1.18,
         "ret_20d_pct": -2.26,
         "turnover_20d_cr": 14.17
@@ -55056,7 +55836,9 @@
         "ema50_gap_pct": -6.46,
         "ema20_above_50": false,
         "atr14_pct": 2.51,
+        "atr20_pct": 2.67,
         "vol_ratio20": 0.79,
+        "ret_1d_pct": -0.74,
         "ret_5d_pct": -1.09,
         "ret_20d_pct": -5.79,
         "turnover_20d_cr": 8.72
@@ -55244,7 +56026,9 @@
         "ema50_gap_pct": 19.02,
         "ema20_above_50": true,
         "atr14_pct": 3.27,
+        "atr20_pct": 3.22,
         "vol_ratio20": 0.78,
+        "ret_1d_pct": -0.04,
         "ret_5d_pct": 10.17,
         "ret_20d_pct": 20.48,
         "turnover_20d_cr": 79.09
@@ -55432,7 +56216,9 @@
         "ema50_gap_pct": -11.38,
         "ema20_above_50": false,
         "atr14_pct": 3.45,
+        "atr20_pct": 3.68,
         "vol_ratio20": 0.81,
+        "ret_1d_pct": 0.82,
         "ret_5d_pct": -3.22,
         "ret_20d_pct": -10.61,
         "turnover_20d_cr": 26.14
@@ -55568,7 +56354,9 @@
         "ema50_gap_pct": -16.9,
         "ema20_above_50": false,
         "atr14_pct": 4.58,
+        "atr20_pct": 4.92,
         "vol_ratio20": 1.21,
+        "ret_1d_pct": -0.07,
         "ret_5d_pct": -1.82,
         "ret_20d_pct": -11.56,
         "turnover_20d_cr": 79.54
@@ -55704,7 +56492,9 @@
         "ema50_gap_pct": 20.27,
         "ema20_above_50": true,
         "atr14_pct": 3.41,
+        "atr20_pct": 3.38,
         "vol_ratio20": 1.46,
+        "ret_1d_pct": 1.53,
         "ret_5d_pct": 10.67,
         "ret_20d_pct": 27.21,
         "turnover_20d_cr": 50.77
@@ -55853,7 +56643,9 @@
         "ema50_gap_pct": -3.4,
         "ema20_above_50": false,
         "atr14_pct": 3.09,
+        "atr20_pct": 3.17,
         "vol_ratio20": 0.81,
+        "ret_1d_pct": 0.22,
         "ret_5d_pct": -0.88,
         "ret_20d_pct": -4.82,
         "turnover_20d_cr": 110.17
@@ -55989,7 +56781,9 @@
         "ema50_gap_pct": -3.37,
         "ema20_above_50": true,
         "atr14_pct": 2.92,
+        "atr20_pct": 2.99,
         "vol_ratio20": 0.83,
+        "ret_1d_pct": -1.15,
         "ret_5d_pct": -3.63,
         "ret_20d_pct": -4.03,
         "turnover_20d_cr": 98.57
@@ -56125,7 +56919,9 @@
         "ema50_gap_pct": -4.81,
         "ema20_above_50": false,
         "atr14_pct": 2.67,
+        "atr20_pct": 2.88,
         "vol_ratio20": 1.66,
+        "ret_1d_pct": 2.09,
         "ret_5d_pct": 0.17,
         "ret_20d_pct": -4.42,
         "turnover_20d_cr": 333.43
@@ -56261,7 +57057,9 @@
         "ema50_gap_pct": 17.39,
         "ema20_above_50": true,
         "atr14_pct": 3.27,
+        "atr20_pct": 3.2,
         "vol_ratio20": 1.17,
+        "ret_1d_pct": -2.07,
         "ret_5d_pct": 4.87,
         "ret_20d_pct": 18.11,
         "turnover_20d_cr": 150.53
@@ -56449,7 +57247,9 @@
         "ema50_gap_pct": -1.68,
         "ema20_above_50": false,
         "atr14_pct": 3.68,
+        "atr20_pct": 3.69,
         "vol_ratio20": 1.82,
+        "ret_1d_pct": -0.1,
         "ret_5d_pct": -1.42,
         "ret_20d_pct": -1.29,
         "turnover_20d_cr": 127.34
@@ -56585,7 +57385,9 @@
         "ema50_gap_pct": 11.02,
         "ema20_above_50": true,
         "atr14_pct": 3.56,
+        "atr20_pct": 3.54,
         "vol_ratio20": 1.18,
+        "ret_1d_pct": 0.3,
         "ret_5d_pct": -2.6,
         "ret_20d_pct": 11.5,
         "turnover_20d_cr": 114.85
@@ -56721,7 +57523,9 @@
         "ema50_gap_pct": -0.6,
         "ema20_above_50": false,
         "atr14_pct": 2.8,
+        "atr20_pct": 2.87,
         "vol_ratio20": 1.16,
+        "ret_1d_pct": 1.83,
         "ret_5d_pct": 3.55,
         "ret_20d_pct": -3.13,
         "turnover_20d_cr": 9.62
@@ -56843,7 +57647,9 @@
         "ema50_gap_pct": -2.6,
         "ema20_above_50": false,
         "atr14_pct": 2.44,
+        "atr20_pct": 2.58,
         "vol_ratio20": 0.66,
+        "ret_1d_pct": -0.38,
         "ret_5d_pct": -0.72,
         "ret_20d_pct": -2.58,
         "turnover_20d_cr": 68.7
@@ -56979,7 +57785,9 @@
         "ema50_gap_pct": 1.53,
         "ema20_above_50": true,
         "atr14_pct": 2.22,
+        "atr20_pct": 2.23,
         "vol_ratio20": 0.89,
+        "ret_1d_pct": -0.15,
         "ret_5d_pct": 1.27,
         "ret_20d_pct": 0.28,
         "turnover_20d_cr": 179.15
@@ -57115,7 +57923,9 @@
         "ema50_gap_pct": 3.38,
         "ema20_above_50": true,
         "atr14_pct": 2.27,
+        "atr20_pct": 2.21,
         "vol_ratio20": 1.1,
+        "ret_1d_pct": 2.7,
         "ret_5d_pct": -2.54,
         "ret_20d_pct": -3.81,
         "turnover_20d_cr": 1275.63
@@ -57251,7 +58061,9 @@
         "ema50_gap_pct": 0.04,
         "ema20_above_50": false,
         "atr14_pct": 2.61,
+        "atr20_pct": 2.65,
         "vol_ratio20": 0.43,
+        "ret_1d_pct": -0.57,
         "ret_5d_pct": 0.88,
         "ret_20d_pct": 2.43,
         "turnover_20d_cr": 61.66
@@ -57387,7 +58199,9 @@
         "ema50_gap_pct": -7.27,
         "ema20_above_50": false,
         "atr14_pct": 4.14,
+        "atr20_pct": 4.23,
         "vol_ratio20": 1.61,
+        "ret_1d_pct": -1.23,
         "ret_5d_pct": -7.55,
         "ret_20d_pct": 2.19,
         "turnover_20d_cr": 21.22
@@ -57509,7 +58323,9 @@
         "ema50_gap_pct": -19.42,
         "ema20_above_50": false,
         "atr14_pct": 4.37,
+        "atr20_pct": 4.36,
         "vol_ratio20": 3.32,
+        "ret_1d_pct": -3.05,
         "ret_5d_pct": -16.5,
         "ret_20d_pct": -17.98,
         "turnover_20d_cr": 50.1
@@ -57684,7 +58500,9 @@
         "ema50_gap_pct": -2.79,
         "ema20_above_50": true,
         "atr14_pct": 2.32,
+        "atr20_pct": 2.34,
         "vol_ratio20": 1.63,
+        "ret_1d_pct": 0.32,
         "ret_5d_pct": -2.98,
         "ret_20d_pct": -6.79,
         "turnover_20d_cr": 55.11
@@ -57820,7 +58638,9 @@
         "ema50_gap_pct": 5.34,
         "ema20_above_50": true,
         "atr14_pct": 3.56,
+        "atr20_pct": 3.39,
         "vol_ratio20": 2.43,
+        "ret_1d_pct": 2.14,
         "ret_5d_pct": 5.72,
         "ret_20d_pct": 7.74,
         "turnover_20d_cr": 53.96
@@ -57942,7 +58762,9 @@
         "ema50_gap_pct": -4.83,
         "ema20_above_50": false,
         "atr14_pct": 3.03,
+        "atr20_pct": 3.11,
         "vol_ratio20": 7.32,
+        "ret_1d_pct": 2.0,
         "ret_5d_pct": -1.86,
         "ret_20d_pct": -8.66,
         "turnover_20d_cr": 942.97
@@ -58078,7 +58900,9 @@
         "ema50_gap_pct": 1.72,
         "ema20_above_50": true,
         "atr14_pct": 3.25,
+        "atr20_pct": 3.28,
         "vol_ratio20": 2.98,
+        "ret_1d_pct": -1.55,
         "ret_5d_pct": -4.98,
         "ret_20d_pct": -0.85,
         "turnover_20d_cr": 34.19
@@ -58227,7 +59051,9 @@
         "ema50_gap_pct": 2.62,
         "ema20_above_50": true,
         "atr14_pct": 2.86,
+        "atr20_pct": 2.86,
         "vol_ratio20": 1.11,
+        "ret_1d_pct": -1.31,
         "ret_5d_pct": 3.49,
         "ret_20d_pct": 4.08,
         "turnover_20d_cr": 139.36
@@ -58349,7 +59175,9 @@
         "ema50_gap_pct": 3.34,
         "ema20_above_50": true,
         "atr14_pct": 3.97,
+        "atr20_pct": 3.85,
         "vol_ratio20": 0.57,
+        "ret_1d_pct": -3.3,
         "ret_5d_pct": -3.79,
         "ret_20d_pct": -1.0,
         "turnover_20d_cr": 36.15
@@ -58524,7 +59352,9 @@
         "ema50_gap_pct": -4.07,
         "ema20_above_50": false,
         "atr14_pct": 3.34,
+        "atr20_pct": 3.33,
         "vol_ratio20": 0.35,
+        "ret_1d_pct": 0.13,
         "ret_5d_pct": 1.06,
         "ret_20d_pct": -4.73,
         "turnover_20d_cr": 60.16
@@ -58646,7 +59476,9 @@
         "ema50_gap_pct": 4.17,
         "ema20_above_50": true,
         "atr14_pct": 3.13,
+        "atr20_pct": 3.17,
         "vol_ratio20": 0.56,
+        "ret_1d_pct": 0.87,
         "ret_5d_pct": 2.01,
         "ret_20d_pct": 4.51,
         "turnover_20d_cr": 21.82
@@ -58808,7 +59640,9 @@
         "ema50_gap_pct": 2.12,
         "ema20_above_50": true,
         "atr14_pct": 2.81,
+        "atr20_pct": 2.87,
         "vol_ratio20": 0.86,
+        "ret_1d_pct": 0.45,
         "ret_5d_pct": -0.17,
         "ret_20d_pct": 6.05,
         "turnover_20d_cr": 231.31
@@ -58970,7 +59804,9 @@
         "ema50_gap_pct": 8.56,
         "ema20_above_50": true,
         "atr14_pct": 2.68,
+        "atr20_pct": 2.66,
         "vol_ratio20": 0.67,
+        "ret_1d_pct": -2.07,
         "ret_5d_pct": 0.16,
         "ret_20d_pct": 9.1,
         "turnover_20d_cr": 193.91
@@ -59106,7 +59942,9 @@
         "ema50_gap_pct": 4.09,
         "ema20_above_50": true,
         "atr14_pct": 2.34,
+        "atr20_pct": 2.3,
         "vol_ratio20": 0.87,
+        "ret_1d_pct": -0.06,
         "ret_5d_pct": -0.5,
         "ret_20d_pct": 6.07,
         "turnover_20d_cr": 82.76
@@ -59242,7 +60080,9 @@
         "ema50_gap_pct": 8.68,
         "ema20_above_50": true,
         "atr14_pct": 3.07,
+        "atr20_pct": 3.03,
         "vol_ratio20": 2.05,
+        "ret_1d_pct": 1.81,
         "ret_5d_pct": 3.75,
         "ret_20d_pct": 10.51,
         "turnover_20d_cr": 27.96
@@ -59364,7 +60204,9 @@
         "ema50_gap_pct": 1.16,
         "ema20_above_50": false,
         "atr14_pct": 3.54,
+        "atr20_pct": 3.54,
         "vol_ratio20": 2.08,
+        "ret_1d_pct": 2.33,
         "ret_5d_pct": 4.72,
         "ret_20d_pct": 7.69,
         "turnover_20d_cr": 12.03
@@ -59513,7 +60355,9 @@
         "ema50_gap_pct": -1.24,
         "ema20_above_50": false,
         "atr14_pct": 2.98,
+        "atr20_pct": 2.99,
         "vol_ratio20": 1.92,
+        "ret_1d_pct": 1.45,
         "ret_5d_pct": -1.19,
         "ret_20d_pct": -3.89,
         "turnover_20d_cr": 31.25
@@ -59635,7 +60479,9 @@
         "ema50_gap_pct": 13.86,
         "ema20_above_50": true,
         "atr14_pct": 2.24,
+        "atr20_pct": 2.13,
         "vol_ratio20": 3.46,
+        "ret_1d_pct": 4.62,
         "ret_5d_pct": 12.65,
         "ret_20d_pct": 14.25,
         "turnover_20d_cr": 559.22
@@ -59771,7 +60617,9 @@
         "ema50_gap_pct": -4.03,
         "ema20_above_50": true,
         "atr14_pct": 4.24,
+        "atr20_pct": 4.34,
         "vol_ratio20": 0.53,
+        "ret_1d_pct": -0.91,
         "ret_5d_pct": -2.23,
         "ret_20d_pct": -15.67,
         "turnover_20d_cr": 27.85
@@ -59933,7 +60781,9 @@
         "ema50_gap_pct": -6.79,
         "ema20_above_50": false,
         "atr14_pct": 2.63,
+        "atr20_pct": 2.76,
         "vol_ratio20": 1.79,
+        "ret_1d_pct": 2.27,
         "ret_5d_pct": -1.48,
         "ret_20d_pct": -6.26,
         "turnover_20d_cr": 72.9
@@ -60055,7 +60905,9 @@
         "ema50_gap_pct": -10.12,
         "ema20_above_50": false,
         "atr14_pct": 2.85,
+        "atr20_pct": 3.03,
         "vol_ratio20": 1.2,
+        "ret_1d_pct": -1.36,
         "ret_5d_pct": -1.59,
         "ret_20d_pct": -9.45,
         "turnover_20d_cr": 159.95
@@ -60177,7 +61029,9 @@
         "ema50_gap_pct": 6.66,
         "ema20_above_50": true,
         "atr14_pct": 4.55,
+        "atr20_pct": 4.32,
         "vol_ratio20": 1.5,
+        "ret_1d_pct": 1.7,
         "ret_5d_pct": 1.05,
         "ret_20d_pct": 16.87,
         "turnover_20d_cr": 50.06
@@ -60313,7 +61167,9 @@
         "ema50_gap_pct": 4.42,
         "ema20_above_50": false,
         "atr14_pct": 5.52,
+        "atr20_pct": 5.19,
         "vol_ratio20": 0.99,
+        "ret_1d_pct": 1.89,
         "ret_5d_pct": -1.95,
         "ret_20d_pct": 16.2,
         "turnover_20d_cr": 1248.51
@@ -60449,7 +61305,9 @@
         "ema50_gap_pct": 3.36,
         "ema20_above_50": true,
         "atr14_pct": 3.59,
+        "atr20_pct": 3.48,
         "vol_ratio20": 1.15,
+        "ret_1d_pct": 1.49,
         "ret_5d_pct": 0.07,
         "ret_20d_pct": 1.43,
         "turnover_20d_cr": 43.32
@@ -60571,7 +61429,9 @@
         "ema50_gap_pct": 8.17,
         "ema20_above_50": true,
         "atr14_pct": 3.68,
+        "atr20_pct": 3.75,
         "vol_ratio20": 1.12,
+        "ret_1d_pct": 1.7,
         "ret_5d_pct": 4.34,
         "ret_20d_pct": 12.62,
         "turnover_20d_cr": 188.25
@@ -60693,7 +61553,9 @@
         "ema50_gap_pct": -5.08,
         "ema20_above_50": false,
         "atr14_pct": 3.0,
+        "atr20_pct": 3.26,
         "vol_ratio20": 0.65,
+        "ret_1d_pct": -0.49,
         "ret_5d_pct": -2.41,
         "ret_20d_pct": -7.31,
         "turnover_20d_cr": 26.88
@@ -60829,7 +61691,9 @@
         "ema50_gap_pct": 1.11,
         "ema20_above_50": true,
         "atr14_pct": 2.2,
+        "atr20_pct": 2.31,
         "vol_ratio20": 7.37,
+        "ret_1d_pct": 0.88,
         "ret_5d_pct": 1.58,
         "ret_20d_pct": -0.61,
         "turnover_20d_cr": 46.89
@@ -60951,7 +61815,9 @@
         "ema50_gap_pct": 2.35,
         "ema20_above_50": true,
         "atr14_pct": 3.65,
+        "atr20_pct": 3.67,
         "vol_ratio20": 0.16,
+        "ret_1d_pct": 1.64,
         "ret_5d_pct": -4.81,
         "ret_20d_pct": 3.37,
         "turnover_20d_cr": 161.56
@@ -61087,7 +61953,9 @@
         "ema50_gap_pct": 2.19,
         "ema20_above_50": true,
         "atr14_pct": 3.22,
+        "atr20_pct": 3.15,
         "vol_ratio20": 0.92,
+        "ret_1d_pct": -0.8,
         "ret_5d_pct": 3.25,
         "ret_20d_pct": 2.23,
         "turnover_20d_cr": 62.08
@@ -61236,7 +62104,9 @@
         "ema50_gap_pct": 6.24,
         "ema20_above_50": true,
         "atr14_pct": 2.18,
+        "atr20_pct": 2.16,
         "vol_ratio20": 0.86,
+        "ret_1d_pct": 1.5,
         "ret_5d_pct": 1.75,
         "ret_20d_pct": 1.94,
         "turnover_20d_cr": 157.41
@@ -61372,7 +62242,9 @@
         "ema50_gap_pct": -0.22,
         "ema20_above_50": true,
         "atr14_pct": 4.14,
+        "atr20_pct": 3.88,
         "vol_ratio20": 1.95,
+        "ret_1d_pct": -1.01,
         "ret_5d_pct": -3.96,
         "ret_20d_pct": 0.94,
         "turnover_20d_cr": 310.62
@@ -61508,7 +62380,9 @@
         "ema50_gap_pct": -1.35,
         "ema20_above_50": true,
         "atr14_pct": 3.2,
+        "atr20_pct": 3.23,
         "vol_ratio20": 0.28,
+        "ret_1d_pct": 0.81,
         "ret_5d_pct": -4.44,
         "ret_20d_pct": 1.96,
         "turnover_20d_cr": 69.03
@@ -61657,7 +62531,9 @@
         "ema50_gap_pct": -4.75,
         "ema20_above_50": false,
         "atr14_pct": 2.01,
+        "atr20_pct": 2.13,
         "vol_ratio20": 0.93,
+        "ret_1d_pct": -1.24,
         "ret_5d_pct": -1.63,
         "ret_20d_pct": -5.01,
         "turnover_20d_cr": 192.81
@@ -61779,7 +62655,9 @@
         "ema50_gap_pct": -4.66,
         "ema20_above_50": false,
         "atr14_pct": 2.27,
+        "atr20_pct": 2.44,
         "vol_ratio20": 0.65,
+        "ret_1d_pct": 0.57,
         "ret_5d_pct": 1.08,
         "ret_20d_pct": -9.87,
         "turnover_20d_cr": 694.4
@@ -61901,7 +62779,9 @@
         "ema50_gap_pct": -3.31,
         "ema20_above_50": false,
         "atr14_pct": 2.98,
+        "atr20_pct": 3.12,
         "vol_ratio20": 0.51,
+        "ret_1d_pct": -1.35,
         "ret_5d_pct": -1.81,
         "ret_20d_pct": -3.88,
         "turnover_20d_cr": 63.36
@@ -62023,7 +62903,9 @@
         "ema50_gap_pct": -3.18,
         "ema20_above_50": false,
         "atr14_pct": 3.04,
+        "atr20_pct": 3.19,
         "vol_ratio20": 0.62,
+        "ret_1d_pct": -1.51,
         "ret_5d_pct": -0.84,
         "ret_20d_pct": -3.74,
         "turnover_20d_cr": 10.64
@@ -62172,7 +63054,9 @@
         "ema50_gap_pct": 2.38,
         "ema20_above_50": true,
         "atr14_pct": 2.93,
+        "atr20_pct": 2.9,
         "vol_ratio20": 1.11,
+        "ret_1d_pct": 1.8,
         "ret_5d_pct": -4.03,
         "ret_20d_pct": 8.42,
         "turnover_20d_cr": 1046.69
@@ -62308,7 +63192,9 @@
         "ema50_gap_pct": -5.42,
         "ema20_above_50": false,
         "atr14_pct": 5.11,
+        "atr20_pct": 5.37,
         "vol_ratio20": 1.18,
+        "ret_1d_pct": 0.17,
         "ret_5d_pct": -4.02,
         "ret_20d_pct": -1.52,
         "turnover_20d_cr": 222.1
@@ -62444,7 +63330,9 @@
         "ema50_gap_pct": 7.27,
         "ema20_above_50": true,
         "atr14_pct": 2.88,
+        "atr20_pct": 2.81,
         "vol_ratio20": 0.99,
+        "ret_1d_pct": 3.15,
         "ret_5d_pct": 0.55,
         "ret_20d_pct": 11.53,
         "turnover_20d_cr": 539.91
@@ -62566,7 +63454,9 @@
         "ema50_gap_pct": 1.18,
         "ema20_above_50": false,
         "atr14_pct": 3.51,
+        "atr20_pct": 3.52,
         "vol_ratio20": 0.33,
+        "ret_1d_pct": 2.23,
         "ret_5d_pct": 0.78,
         "ret_20d_pct": 1.91,
         "turnover_20d_cr": 87.47
@@ -62715,7 +63605,9 @@
         "ema50_gap_pct": -8.81,
         "ema20_above_50": false,
         "atr14_pct": 3.86,
+        "atr20_pct": 4.22,
         "vol_ratio20": 0.48,
+        "ret_1d_pct": -1.31,
         "ret_5d_pct": -5.1,
         "ret_20d_pct": -6.57,
         "turnover_20d_cr": 21.37
@@ -62837,7 +63729,9 @@
         "ema50_gap_pct": -9.51,
         "ema20_above_50": false,
         "atr14_pct": 3.67,
+        "atr20_pct": 3.88,
         "vol_ratio20": 0.27,
+        "ret_1d_pct": -0.79,
         "ret_5d_pct": -4.92,
         "ret_20d_pct": -4.06,
         "turnover_20d_cr": 107.23
@@ -62973,7 +63867,9 @@
         "ema50_gap_pct": 3.79,
         "ema20_above_50": true,
         "atr14_pct": 3.18,
+        "atr20_pct": 3.26,
         "vol_ratio20": 1.19,
+        "ret_1d_pct": -0.9,
         "ret_5d_pct": -1.42,
         "ret_20d_pct": 12.08,
         "turnover_20d_cr": 52.66
@@ -63095,7 +63991,9 @@
         "ema50_gap_pct": -14.78,
         "ema20_above_50": false,
         "atr14_pct": 4.09,
+        "atr20_pct": 4.35,
         "vol_ratio20": 0.69,
+        "ret_1d_pct": -1.78,
         "ret_5d_pct": -3.57,
         "ret_20d_pct": -11.43,
         "turnover_20d_cr": 27.12
@@ -63231,7 +64129,9 @@
         "ema50_gap_pct": -8.6,
         "ema20_above_50": false,
         "atr14_pct": 2.91,
+        "atr20_pct": 3.2,
         "vol_ratio20": 0.3,
+        "ret_1d_pct": -1.01,
         "ret_5d_pct": 0.73,
         "ret_20d_pct": -1.24,
         "turnover_20d_cr": 114.66
@@ -63419,7 +64319,9 @@
         "ema50_gap_pct": -6.97,
         "ema20_above_50": false,
         "atr14_pct": 2.93,
+        "atr20_pct": 3.09,
         "vol_ratio20": 1.2,
+        "ret_1d_pct": 0.0,
         "ret_5d_pct": -1.64,
         "ret_20d_pct": -6.27,
         "turnover_20d_cr": 61.86
@@ -63555,7 +64457,9 @@
         "ema50_gap_pct": 0.33,
         "ema20_above_50": false,
         "atr14_pct": 2.54,
+        "atr20_pct": 2.61,
         "vol_ratio20": 0.53,
+        "ret_1d_pct": -0.68,
         "ret_5d_pct": 2.39,
         "ret_20d_pct": -1.18,
         "turnover_20d_cr": 21.05
@@ -63691,7 +64595,9 @@
         "ema50_gap_pct": -4.75,
         "ema20_above_50": false,
         "atr14_pct": 3.09,
+        "atr20_pct": 3.24,
         "vol_ratio20": 0.48,
+        "ret_1d_pct": -0.8,
         "ret_5d_pct": -2.83,
         "ret_20d_pct": -4.66,
         "turnover_20d_cr": 51.81
@@ -63813,7 +64719,9 @@
         "ema50_gap_pct": -0.89,
         "ema20_above_50": true,
         "atr14_pct": 2.45,
+        "atr20_pct": 2.45,
         "vol_ratio20": 0.91,
+        "ret_1d_pct": -0.68,
         "ret_5d_pct": -3.1,
         "ret_20d_pct": -0.8,
         "turnover_20d_cr": 527.97
@@ -63935,7 +64843,9 @@
         "ema50_gap_pct": 0.09,
         "ema20_above_50": false,
         "atr14_pct": 3.28,
+        "atr20_pct": 3.34,
         "vol_ratio20": 0.96,
+        "ret_1d_pct": 1.5,
         "ret_5d_pct": -0.11,
         "ret_20d_pct": -4.46,
         "turnover_20d_cr": 309.66
@@ -64071,7 +64981,9 @@
         "ema50_gap_pct": -5.69,
         "ema20_above_50": false,
         "atr14_pct": 2.85,
+        "atr20_pct": 2.91,
         "vol_ratio20": 1.16,
+        "ret_1d_pct": 1.22,
         "ret_5d_pct": -3.58,
         "ret_20d_pct": -2.43,
         "turnover_20d_cr": 284.68
@@ -64207,7 +65119,9 @@
         "ema50_gap_pct": 7.47,
         "ema20_above_50": true,
         "atr14_pct": 2.11,
+        "atr20_pct": 2.08,
         "vol_ratio20": 0.71,
+        "ret_1d_pct": 1.69,
         "ret_5d_pct": 5.53,
         "ret_20d_pct": 14.16,
         "turnover_20d_cr": 222.73
@@ -64329,7 +65243,9 @@
         "ema50_gap_pct": -3.26,
         "ema20_above_50": false,
         "atr14_pct": 2.44,
+        "atr20_pct": 2.52,
         "vol_ratio20": 1.18,
+        "ret_1d_pct": 2.1,
         "ret_5d_pct": -1.82,
         "ret_20d_pct": -5.79,
         "turnover_20d_cr": 26.31
@@ -64478,7 +65394,9 @@
         "ema50_gap_pct": 1.87,
         "ema20_above_50": true,
         "atr14_pct": 2.83,
+        "atr20_pct": 2.75,
         "vol_ratio20": 11.96,
+        "ret_1d_pct": -0.78,
         "ret_5d_pct": -0.9,
         "ret_20d_pct": -0.9,
         "turnover_20d_cr": 472.04
@@ -64600,7 +65518,9 @@
         "ema50_gap_pct": 7.8,
         "ema20_above_50": true,
         "atr14_pct": 4.09,
+        "atr20_pct": 3.72,
         "vol_ratio20": 0.24,
+        "ret_1d_pct": -0.8,
         "ret_5d_pct": -2.62,
         "ret_20d_pct": 10.92,
         "turnover_20d_cr": 108.03
@@ -64762,7 +65682,9 @@
         "ema50_gap_pct": -0.44,
         "ema20_above_50": false,
         "atr14_pct": 3.41,
+        "atr20_pct": 3.52,
         "vol_ratio20": 0.26,
+        "ret_1d_pct": 0.88,
         "ret_5d_pct": 5.51,
         "ret_20d_pct": 2.84,
         "turnover_20d_cr": 49.97
@@ -64898,7 +65820,9 @@
         "ema50_gap_pct": -11.16,
         "ema20_above_50": false,
         "atr14_pct": 4.11,
+        "atr20_pct": 4.64,
         "vol_ratio20": 0.27,
+        "ret_1d_pct": -0.84,
         "ret_5d_pct": -4.97,
         "ret_20d_pct": -16.92,
         "turnover_20d_cr": 30.17
@@ -65020,7 +65944,9 @@
         "ema50_gap_pct": 0.32,
         "ema20_above_50": true,
         "atr14_pct": 2.85,
+        "atr20_pct": 2.81,
         "vol_ratio20": 1.14,
+        "ret_1d_pct": 0.12,
         "ret_5d_pct": -2.9,
         "ret_20d_pct": -5.46,
         "turnover_20d_cr": 389.68
@@ -65142,7 +66068,9 @@
         "ema50_gap_pct": 1.06,
         "ema20_above_50": true,
         "atr14_pct": 2.4,
+        "atr20_pct": 2.49,
         "vol_ratio20": 1.53,
+        "ret_1d_pct": -1.64,
         "ret_5d_pct": -2.7,
         "ret_20d_pct": -0.17,
         "turnover_20d_cr": 18.96
@@ -65278,7 +66206,9 @@
         "ema50_gap_pct": -3.31,
         "ema20_above_50": false,
         "atr14_pct": 2.68,
+        "atr20_pct": 2.69,
         "vol_ratio20": 0.78,
+        "ret_1d_pct": 0.39,
         "ret_5d_pct": -4.68,
         "ret_20d_pct": -7.38,
         "turnover_20d_cr": 16.03
@@ -65400,7 +66330,9 @@
         "ema50_gap_pct": 1.25,
         "ema20_above_50": true,
         "atr14_pct": 2.09,
+        "atr20_pct": 2.1,
         "vol_ratio20": 1.1,
+        "ret_1d_pct": 0.57,
         "ret_5d_pct": -0.66,
         "ret_20d_pct": -3.51,
         "turnover_20d_cr": 322.98
@@ -65562,7 +66494,9 @@
         "ema50_gap_pct": 3.89,
         "ema20_above_50": true,
         "atr14_pct": 3.21,
+        "atr20_pct": 3.06,
         "vol_ratio20": 1.08,
+        "ret_1d_pct": 3.8,
         "ret_5d_pct": -3.21,
         "ret_20d_pct": -1.67,
         "turnover_20d_cr": 365.57
@@ -65698,7 +66632,9 @@
         "ema50_gap_pct": 0.81,
         "ema20_above_50": true,
         "atr14_pct": 2.48,
+        "atr20_pct": 2.46,
         "vol_ratio20": 1.51,
+        "ret_1d_pct": 2.13,
         "ret_5d_pct": 0.86,
         "ret_20d_pct": -1.71,
         "turnover_20d_cr": 107.65
@@ -65820,7 +66756,9 @@
         "ema50_gap_pct": 4.0,
         "ema20_above_50": true,
         "atr14_pct": 3.11,
+        "atr20_pct": 3.05,
         "vol_ratio20": 1.47,
+        "ret_1d_pct": -2.65,
         "ret_5d_pct": -4.11,
         "ret_20d_pct": -0.58,
         "turnover_20d_cr": 125.29
@@ -65942,7 +66880,9 @@
         "ema50_gap_pct": -7.64,
         "ema20_above_50": false,
         "atr14_pct": 3.24,
+        "atr20_pct": 3.29,
         "vol_ratio20": 1.56,
+        "ret_1d_pct": -1.15,
         "ret_5d_pct": -7.59,
         "ret_20d_pct": -11.87,
         "turnover_20d_cr": 123.85
@@ -66078,7 +67018,9 @@
         "ema50_gap_pct": 18.16,
         "ema20_above_50": true,
         "atr14_pct": 4.07,
+        "atr20_pct": 4.0,
         "vol_ratio20": 2.44,
+        "ret_1d_pct": 7.79,
         "ret_5d_pct": 8.65,
         "ret_20d_pct": 17.15,
         "turnover_20d_cr": 246.42
@@ -66200,7 +67142,9 @@
         "ema50_gap_pct": -6.67,
         "ema20_above_50": false,
         "atr14_pct": 3.44,
+        "atr20_pct": 3.38,
         "vol_ratio20": 2.82,
+        "ret_1d_pct": -4.71,
         "ret_5d_pct": -1.33,
         "ret_20d_pct": -8.74,
         "turnover_20d_cr": 25.09
@@ -66349,7 +67293,9 @@
         "ema50_gap_pct": -3.11,
         "ema20_above_50": false,
         "atr14_pct": 2.08,
+        "atr20_pct": 2.14,
         "vol_ratio20": 1.62,
+        "ret_1d_pct": 0.95,
         "ret_5d_pct": -2.01,
         "ret_20d_pct": -2.71,
         "turnover_20d_cr": 5.36
@@ -66471,7 +67417,9 @@
         "ema50_gap_pct": -9.18,
         "ema20_above_50": false,
         "atr14_pct": 5.25,
+        "atr20_pct": 5.03,
         "vol_ratio20": 10.54,
+        "ret_1d_pct": -4.34,
         "ret_5d_pct": -6.13,
         "ret_20d_pct": -5.89,
         "turnover_20d_cr": 453.51
@@ -66593,7 +67541,9 @@
         "ema50_gap_pct": 1.8,
         "ema20_above_50": false,
         "atr14_pct": 2.8,
+        "atr20_pct": 2.75,
         "vol_ratio20": 1.12,
+        "ret_1d_pct": 0.69,
         "ret_5d_pct": 4.31,
         "ret_20d_pct": 3.69,
         "turnover_20d_cr": 193.03
@@ -66715,7 +67665,9 @@
         "ema50_gap_pct": -5.82,
         "ema20_above_50": false,
         "atr14_pct": 2.77,
+        "atr20_pct": 2.86,
         "vol_ratio20": 1.39,
+        "ret_1d_pct": 1.93,
         "ret_5d_pct": -1.39,
         "ret_20d_pct": -5.32,
         "turnover_20d_cr": 246.19
@@ -66837,7 +67789,9 @@
         "ema50_gap_pct": -4.77,
         "ema20_above_50": true,
         "atr14_pct": 4.32,
+        "atr20_pct": 4.34,
         "vol_ratio20": 6.71,
+        "ret_1d_pct": -4.47,
         "ret_5d_pct": -5.03,
         "ret_20d_pct": -7.25,
         "turnover_20d_cr": 53.12
@@ -67025,7 +67979,9 @@
         "ema50_gap_pct": 3.06,
         "ema20_above_50": true,
         "atr14_pct": 3.26,
+        "atr20_pct": 3.33,
         "vol_ratio20": 0.67,
+        "ret_1d_pct": 0.5,
         "ret_5d_pct": -2.38,
         "ret_20d_pct": 4.14,
         "turnover_20d_cr": 29.86
@@ -67174,7 +68130,9 @@
         "ema50_gap_pct": -13.82,
         "ema20_above_50": false,
         "atr14_pct": 3.64,
+        "atr20_pct": 4.0,
         "vol_ratio20": 0.91,
+        "ret_1d_pct": -0.09,
         "ret_5d_pct": -4.22,
         "ret_20d_pct": -8.37,
         "turnover_20d_cr": 21.94
@@ -67323,7 +68281,9 @@
         "ema50_gap_pct": -9.92,
         "ema20_above_50": false,
         "atr14_pct": 4.0,
+        "atr20_pct": 3.87,
         "vol_ratio20": 3.14,
+        "ret_1d_pct": -0.84,
         "ret_5d_pct": -0.52,
         "ret_20d_pct": -10.21,
         "turnover_20d_cr": 148.09
@@ -67445,7 +68405,9 @@
         "ema50_gap_pct": -11.61,
         "ema20_above_50": false,
         "atr14_pct": 4.07,
+        "atr20_pct": 4.16,
         "vol_ratio20": 8.38,
+        "ret_1d_pct": -4.88,
         "ret_5d_pct": -7.78,
         "ret_20d_pct": -10.38,
         "turnover_20d_cr": 30.32
@@ -67581,7 +68543,9 @@
         "ema50_gap_pct": 2.92,
         "ema20_above_50": true,
         "atr14_pct": 2.99,
+        "atr20_pct": 3.02,
         "vol_ratio20": 0.39,
+        "ret_1d_pct": -0.85,
         "ret_5d_pct": -2.67,
         "ret_20d_pct": -2.91,
         "turnover_20d_cr": 126.28
@@ -67717,7 +68681,9 @@
         "ema50_gap_pct": -1.42,
         "ema20_above_50": false,
         "atr14_pct": 2.9,
+        "atr20_pct": 2.99,
         "vol_ratio20": 0.84,
+        "ret_1d_pct": -1.47,
         "ret_5d_pct": -0.43,
         "ret_20d_pct": -1.88,
         "turnover_20d_cr": 14.7
@@ -67853,7 +68819,9 @@
         "ema50_gap_pct": -11.91,
         "ema20_above_50": false,
         "atr14_pct": 3.66,
+        "atr20_pct": 3.59,
         "vol_ratio20": 13.23,
+        "ret_1d_pct": -8.28,
         "ret_5d_pct": -10.94,
         "ret_20d_pct": -12.91,
         "turnover_20d_cr": 190.47
@@ -67975,7 +68943,9 @@
         "ema50_gap_pct": 0.95,
         "ema20_above_50": false,
         "atr14_pct": 4.11,
+        "atr20_pct": 4.35,
         "vol_ratio20": 1.27,
+        "ret_1d_pct": 4.69,
         "ret_5d_pct": 5.93,
         "ret_20d_pct": 4.89,
         "turnover_20d_cr": 160.38
@@ -68111,7 +69081,9 @@
         "ema50_gap_pct": 11.97,
         "ema20_above_50": true,
         "atr14_pct": 3.75,
+        "atr20_pct": 3.81,
         "vol_ratio20": 0.3,
+        "ret_1d_pct": -0.48,
         "ret_5d_pct": 2.61,
         "ret_20d_pct": 14.92,
         "turnover_20d_cr": 159.97
@@ -68260,7 +69232,9 @@
         "ema50_gap_pct": -2.3,
         "ema20_above_50": false,
         "atr14_pct": 2.6,
+        "atr20_pct": 2.86,
         "vol_ratio20": 0.78,
+        "ret_1d_pct": -1.78,
         "ret_5d_pct": -2.63,
         "ret_20d_pct": -4.2,
         "turnover_20d_cr": 15.99
@@ -68382,7 +69356,9 @@
         "ema50_gap_pct": -1.36,
         "ema20_above_50": true,
         "atr14_pct": 2.74,
+        "atr20_pct": 2.71,
         "vol_ratio20": 0.77,
+        "ret_1d_pct": -0.48,
         "ret_5d_pct": -5.53,
         "ret_20d_pct": 1.56,
         "turnover_20d_cr": 233.94
@@ -68544,7 +69520,9 @@
         "ema50_gap_pct": 8.78,
         "ema20_above_50": true,
         "atr14_pct": 3.95,
+        "atr20_pct": 3.87,
         "vol_ratio20": 0.9,
+        "ret_1d_pct": 5.46,
         "ret_5d_pct": 1.56,
         "ret_20d_pct": 8.39,
         "turnover_20d_cr": 291.41
@@ -68680,7 +69658,9 @@
         "ema50_gap_pct": 1.65,
         "ema20_above_50": false,
         "atr14_pct": 2.6,
+        "atr20_pct": 2.69,
         "vol_ratio20": 2.78,
+        "ret_1d_pct": 4.79,
         "ret_5d_pct": 2.88,
         "ret_20d_pct": 4.15,
         "turnover_20d_cr": 184.53
@@ -68802,7 +69782,9 @@
         "ema50_gap_pct": -10.17,
         "ema20_above_50": false,
         "atr14_pct": 3.61,
+        "atr20_pct": 3.91,
         "vol_ratio20": 0.71,
+        "ret_1d_pct": -1.12,
         "ret_5d_pct": -5.9,
         "ret_20d_pct": -10.98,
         "turnover_20d_cr": 63.47
@@ -68951,7 +69933,9 @@
         "ema50_gap_pct": 4.74,
         "ema20_above_50": true,
         "atr14_pct": 3.42,
+        "atr20_pct": 3.44,
         "vol_ratio20": 0.46,
+        "ret_1d_pct": -0.13,
         "ret_5d_pct": -4.4,
         "ret_20d_pct": 8.98,
         "turnover_20d_cr": 42.94
@@ -69139,7 +70123,9 @@
         "ema50_gap_pct": 3.52,
         "ema20_above_50": true,
         "atr14_pct": 3.82,
+        "atr20_pct": 3.75,
         "vol_ratio20": 0.24,
+        "ret_1d_pct": 0.13,
         "ret_5d_pct": -6.71,
         "ret_20d_pct": 9.03,
         "turnover_20d_cr": 177.97
@@ -69261,7 +70247,9 @@
         "ema50_gap_pct": -6.21,
         "ema20_above_50": false,
         "atr14_pct": 3.31,
+        "atr20_pct": 3.37,
         "vol_ratio20": 0.47,
+        "ret_1d_pct": 1.11,
         "ret_5d_pct": -1.2,
         "ret_20d_pct": -7.68,
         "turnover_20d_cr": 19.33
@@ -69449,7 +70437,9 @@
         "ema50_gap_pct": 10.95,
         "ema20_above_50": true,
         "atr14_pct": 2.57,
+        "atr20_pct": 2.49,
         "vol_ratio20": 1.0,
+        "ret_1d_pct": 0.43,
         "ret_5d_pct": 6.73,
         "ret_20d_pct": 11.34,
         "turnover_20d_cr": 185.45
@@ -69585,7 +70575,9 @@
         "ema50_gap_pct": -6.76,
         "ema20_above_50": false,
         "atr14_pct": 3.19,
+        "atr20_pct": 3.38,
         "vol_ratio20": 1.43,
+        "ret_1d_pct": 0.31,
         "ret_5d_pct": 0.86,
         "ret_20d_pct": -4.85,
         "turnover_20d_cr": 6.43
