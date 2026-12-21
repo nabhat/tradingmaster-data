@@ -1,59 +1,117 @@
 {
   "schema_version": 2,
   "latest_market_date": "2026-12-18",
-  "generated_at_utc": "2026-12-21T11:46:42.740761+00:00",
-  "universe": "nifty50",
-  "model": "NeoQuasar/Kronos-base",
-  "primary_model_id": "kronos-base",
+  "generated_at_utc": "2026-12-21T17:00:17.434620+00:00",
+  "universe": "nifty500",
+  "model": "internal/lgbm-reg-rank",
+  "primary_model_id": "lgbm-5d",
   "pred_len": 5,
-  "elapsed_seconds": 124.36,
+  "elapsed_seconds": 535.93,
   "devices": [
     "cuda:0",
     "cuda:1"
   ],
   "summary": {
-    "total_stocks": 50,
-    "bullish_count": 14,
-    "bearish_count": 36,
-    "avg_pred_return_pct": -3.68,
+    "total_stocks": 457,
+    "bullish_count": 229,
+    "bearish_count": 228,
+    "avg_pred_return_pct": -0.22,
     "top_gainers": [
-      "TATASTEEL",
-      "COALINDIA",
-      "TMPV",
-      "RELIANCE",
-      "INFY"
+      "INDUSINDBK",
+      "PRESTIGE",
+      "LAURUSLABS",
+      "COFORGE",
+      "SCI"
     ],
     "top_losers": [
-      "ETERNAL",
-      "KOTAKBANK",
-      "BSE",
-      "TECHM",
-      "ICICIBANK"
+      "HEGAM",
+      "JWL",
+      "OLAELEC",
+      "APLAPOLLO",
+      "SWIGGY"
     ]
   },
   "consensus_summary": {
-    "total_stocks": 50,
-    "bullish_count": 14,
-    "bearish_count": 36,
-    "unanimous_count": 15,
-    "avg_pred_return_pct": -1.18,
+    "total_stocks": 457,
+    "bullish_count": 234,
+    "bearish_count": 222,
+    "unanimous_count": 52,
+    "avg_pred_return_pct": -0.13,
     "top_gainers": [
-      "TATASTEEL",
-      "RELIANCE",
-      "COALINDIA",
-      "TMPV",
-      "ONGC"
+      "SCI",
+      "ASAHIINDIA",
+      "PCBL",
+      "NAVINFLUOR",
+      "APOLLOTYRE"
     ],
     "top_losers": [
-      "ETERNAL",
-      "KOTAKBANK",
-      "BSE",
-      "TECHM",
-      "SUNPHARMA"
+      "BBOX",
+      "MTARTECH",
+      "PFOCUS",
+      "HFCL",
+      "BLS"
     ]
   },
   "consensus_path": "data/consensus.json",
   "models": [
+    {
+      "id": "lgbm-5d",
+      "label": "LGBM Rank 5D",
+      "repo": "internal/lgbm-reg-rank",
+      "type": "quantile",
+      "path": "data/models/lgbm-5d/latest.json",
+      "history_prefix": "data/models/lgbm-5d/history",
+      "elapsed_seconds": 21.89,
+      "summary": {
+        "total_stocks": 457,
+        "bullish_count": 229,
+        "bearish_count": 228,
+        "avg_pred_return_pct": -0.22,
+        "top_gainers": [
+          "INDUSINDBK",
+          "PRESTIGE",
+          "LAURUSLABS",
+          "COFORGE",
+          "SCI"
+        ],
+        "top_losers": [
+          "HEGAM",
+          "JWL",
+          "OLAELEC",
+          "APLAPOLLO",
+          "SWIGGY"
+        ]
+      }
+    },
+    {
+      "id": "lgbm-3d",
+      "label": "LGBM Rank 3D",
+      "repo": "internal/lgbm-reg-rank",
+      "type": "quantile",
+      "path": "data/models/lgbm-3d/latest.json",
+      "history_prefix": "data/models/lgbm-3d/history",
+      "elapsed_seconds": 22.13,
+      "summary": {
+        "total_stocks": 457,
+        "bullish_count": 229,
+        "bearish_count": 227,
+        "avg_pred_return_pct": -0.19,
+        "top_gainers": [
+          "PRESTIGE",
+          "INDUSINDBK",
+          "CUB",
+          "COFORGE",
+          "SCHNEIDER"
+        ],
+        "top_losers": [
+          "HEGAM",
+          "JWL",
+          "APLAPOLLO",
+          "SWIGGY",
+          "OLAELEC"
+        ]
+      }
+    },
     {
       "id": "kronos-base",
       "label": "Kronos Base",
@@ -61,25 +119,25 @@
       "type": "ohlc",
       "path": "data/models/kronos-base/latest.json",
       "history_prefix": "data/models/kronos-base/history",
-      "elapsed_seconds": 75.87,
+      "elapsed_seconds": 337.17,
       "summary": {
-        "total_stocks": 50,
-        "bullish_count": 14,
-        "bearish_count": 36,
-        "avg_pred_return_pct": -3.68,
+        "total_stocks": 457,
+        "bullish_count": 197,
+        "bearish_count": 260,
+        "avg_pred_return_pct": -1.92,
         "top_gainers": [
-          "TATASTEEL",
-          "COALINDIA",
-          "TMPV",
-          "RELIANCE",
-          "INFY"
+          "PIIND",
+          "HEGAM",
+          "INOXWIND",
+          "JBMA",
+          "DALBHARAT"
         ],
         "top_losers": [
-          "ETERNAL",
-          "KOTAKBANK",
-          "BSE",
-          "TECHM",
-          "ICICIBANK"
+          "CUPID",
+          "LAURUSLABS",
+          "WELSPUNLIV",
+          "WELCORP",
+          "SANSERA"
         ]
       }
     },
@@ -90,25 +148,25 @@
       "type": "quantile",
       "path": "data/models/chronos-2/latest.json",
       "history_prefix": "data/models/chronos-2/history",
-      "elapsed_seconds": 4.74,
+      "elapsed_seconds": 6.45,
       "summary": {
-        "total_stocks": 50,
-        "bullish_count": 24,
-        "bearish_count": 26,
-        "avg_pred_return_pct": -0.11,
+        "total_stocks": 457,
+        "bullish_count": 213,
+        "bearish_count": 241,
+        "avg_pred_return_pct": -0.04,
         "top_gainers": [
-          "GRASIM",
-          "POWERGRID",
-          "HINDALCO",
-          "AXISBANK",
-          "HINDUNILVR"
+          "HYUNDAI",
+          "NAVINFLUOR",
+          "POLICYBZR",
+          "WAAREEENER",
+          "SANSERA"
         ],
         "top_losers": [
+          "INOXWIND",
+          "THANGAMAYL",
+          "RPOWER",
           "CIPLA",
-          "BSE",
-          "ADANIENT",
-          "DRREDDY",
-          "TMPV"
+          "KEC"
         ]
       }
     },
@@ -119,25 +177,25 @@
       "type": "quantile",
       "path": "data/models/chronos-bolt/latest.json",
       "history_prefix": "data/models/chronos-bolt/history",
-      "elapsed_seconds": 6.73,
+      "elapsed_seconds": 8.53,
       "summary": {
-        "total_stocks": 50,
-        "bullish_count": 29,
-        "bearish_count": 21,
-        "avg_pred_return_pct": 0.24,
+        "total_stocks": 457,
+        "bullish_count": 272,
+        "bearish_count": 184,
+        "avg_pred_return_pct": 0.25,
         "top_gainers": [
-          "GRASIM",
-          "JSWSTEEL",
-          "APOLLOHOSP",
-          "HCLTECH",
-          "HINDALCO"
+          "INOXWIND",
+          "KEC",
+          "JINDALSAW",
+          "ACC",
+          "CEMPRO"
         ],
         "top_losers": [
-          "INFY",
-          "JIOFIN",
-          "BSE",
-          "TMPV",
-          "CIPLA"
+          "OLECTRA",
+          "SUMICHEM",
+          "KAYNES",
+          "TEJASNET",
+          "CROMPTON"
         ]
       }
     }
