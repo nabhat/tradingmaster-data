@@ -1,0 +1,2694 @@
+{
+  "schema_version": 2,
+  "generated_at_utc": "2026-12-21T11:46:42.740761+00:00",
+  "last_market_date": "2026-12-18",
+  "universe": "nifty50",
+  "model": "consensus (3 models)",
+  "model_id": "consensus",
+  "model_type": "consensus",
+  "model_ids": [
+    "kronos-base",
+    "chronos-2",
+    "chronos-bolt"
+  ],
+  "pred_len": 5,
+  "elapsed_seconds": 124.36,
+  "devices": [
+    "cuda:0",
+    "cuda:1"
+  ],
+  "summary": {
+    "total_stocks": 50,
+    "bullish_count": 14,
+    "bearish_count": 36,
+    "unanimous_count": 15,
+    "avg_pred_return_pct": -1.18,
+    "top_gainers": [
+      "TATASTEEL",
+      "RELIANCE",
+      "COALINDIA",
+      "TMPV",
+      "ONGC"
+    ],
+    "top_losers": [
+      "ETERNAL",
+      "KOTAKBANK",
+      "BSE",
+      "TECHM",
+      "SUNPHARMA"
+    ]
+  },
+  "results": [
+    {
+      "symbol": "TATASTEEL",
+      "name": "TATA STEEL LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 163.04,
+      "pred_end_close": 167.02,
+      "pred_return_pct": 2.44,
+      "agreement_dir": "bullish",
+      "agreement_count": 3,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": 6.3,
+        "chronos-2": 0.28,
+        "chronos-bolt": 0.74
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 163.12,
+          "p50": 163.12,
+          "low": 162.41,
+          "high": 164.18
+        },
+        {
+          "date": "2026-12-22",
+          "close": 164.42,
+          "p50": 164.42,
+          "low": 162.73,
+          "high": 167.52
+        },
+        {
+          "date": "2026-12-23",
+          "close": 165.19,
+          "p50": 165.19,
+          "low": 163.05,
+          "high": 169.37
+        },
+        {
+          "date": "2026-12-24",
+          "close": 165.97,
+          "p50": 165.97,
+          "low": 163.38,
+          "high": 170.68
+        },
+        {
+          "date": "2026-12-25",
+          "close": 167.01,
+          "p50": 167.01,
+          "low": 163.49,
+          "high": 173.3
+        }
+      ]
+    },
+    {
+      "symbol": "RELIANCE",
+      "name": "RELIANCE INDUSTRIES LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 1246.0,
+      "pred_end_close": 1265.94,
+      "pred_return_pct": 1.6,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": 4.23,
+        "chronos-2": -0.13,
+        "chronos-bolt": 0.71
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 1250.77,
+          "p50": 1250.77,
+          "low": 1244.18,
+          "high": 1256.38
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1255.05,
+          "p50": 1255.05,
+          "low": 1244.42,
+          "high": 1267.59
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1256.92,
+          "p50": 1256.92,
+          "low": 1244.75,
+          "high": 1272.26
+        },
+        {
+          "date": "2026-12-24",
+          "close": 1265.71,
+          "p50": 1265.71,
+          "low": 1245.1,
+          "high": 1295.92
+        },
+        {
+          "date": "2026-12-25",
+          "close": 1266.0,
+          "p50": 1266.0,
+          "low": 1244.38,
+          "high": 1298.76
+        }
+      ]
+    },
+    {
+      "symbol": "COALINDIA",
+      "name": "COAL INDIA LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 388.15,
+      "pred_end_close": 394.32,
+      "pred_return_pct": 1.59,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": 5.16,
+        "chronos-2": -0.29,
+        "chronos-bolt": -0.1
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 387.35,
+          "p50": 387.35,
+          "low": 387.13,
+          "high": 387.78
+        },
+        {
+          "date": "2026-12-22",
+          "close": 390.41,
+          "p50": 390.41,
+          "low": 387.13,
+          "high": 396.75
+        },
+        {
+          "date": "2026-12-23",
+          "close": 393.56,
+          "p50": 393.56,
+          "low": 387.37,
+          "high": 405.76
+        },
+        {
+          "date": "2026-12-24",
+          "close": 395.15,
+          "p50": 395.15,
+          "low": 387.55,
+          "high": 409.95
+        },
+        {
+          "date": "2026-12-25",
+          "close": 394.32,
+          "p50": 394.32,
+          "low": 387.03,
+          "high": 408.18
+        }
+      ]
+    },
+    {
+      "symbol": "TMPV",
+      "name": "TATA MOTORS PASS VEH LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 257.1,
+      "pred_end_close": 259.8,
+      "pred_return_pct": 1.05,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": 4.57,
+        "chronos-2": -0.7,
+        "chronos-bolt": -0.72
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 257.65,
+          "p50": 257.65,
+          "low": 251.73,
+          "high": 263.2
+        },
+        {
+          "date": "2026-12-22",
+          "close": 258.71,
+          "p50": 258.71,
+          "low": 253.64,
+          "high": 265.04
+        },
+        {
+          "date": "2026-12-23",
+          "close": 258.21,
+          "p50": 258.21,
+          "low": 253.83,
+          "high": 263.23
+        },
+        {
+          "date": "2026-12-24",
+          "close": 258.94,
+          "p50": 258.94,
+          "low": 254.56,
+          "high": 266.55
+        },
+        {
+          "date": "2026-12-25",
+          "close": 259.81,
+          "p50": 259.81,
+          "low": 255.25,
+          "high": 268.86
+        }
+      ]
+    },
+    {
+      "symbol": "ONGC",
+      "name": "OIL AND NATURAL GAS CORP.",
+      "last_market_date": "2026-12-18",
+      "last_close": 217.0,
+      "pred_end_close": 219.26,
+      "pred_return_pct": 1.04,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": 2.69,
+        "chronos-2": -0.04,
+        "chronos-bolt": 0.47
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 216.93,
+          "p50": 216.93,
+          "low": 216.4,
+          "high": 217.81
+        },
+        {
+          "date": "2026-12-22",
+          "close": 217.39,
+          "p50": 217.39,
+          "low": 216.65,
+          "high": 218.34
+        },
+        {
+          "date": "2026-12-23",
+          "close": 217.92,
+          "p50": 217.92,
+          "low": 217.03,
+          "high": 219.17
+        },
+        {
+          "date": "2026-12-24",
+          "close": 218.79,
+          "p50": 218.79,
+          "low": 216.8,
+          "high": 221.9
+        },
+        {
+          "date": "2026-12-25",
+          "close": 219.26,
+          "p50": 219.26,
+          "low": 216.92,
+          "high": 222.84
+        }
+      ]
+    },
+    {
+      "symbol": "NTPC",
+      "name": "NTPC LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 322.55,
+      "pred_end_close": 325.26,
+      "pred_return_pct": 0.84,
+      "agreement_dir": "bullish",
+      "agreement_count": 3,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": 1.15,
+        "chronos-2": 0.43,
+        "chronos-bolt": 0.94
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 322.97,
+          "p50": 322.97,
+          "low": 321.89,
+          "high": 323.59
+        },
+        {
+          "date": "2026-12-22",
+          "close": 323.91,
+          "p50": 323.91,
+          "low": 323.61,
+          "high": 324.3
+        },
+        {
+          "date": "2026-12-23",
+          "close": 324.69,
+          "p50": 324.69,
+          "low": 324.15,
+          "high": 325.01
+        },
+        {
+          "date": "2026-12-24",
+          "close": 325.1,
+          "p50": 325.1,
+          "low": 324.4,
+          "high": 325.49
+        },
+        {
+          "date": "2026-12-25",
+          "close": 325.26,
+          "p50": 325.26,
+          "low": 323.94,
+          "high": 326.27
+        }
+      ]
+    },
+    {
+      "symbol": "HINDALCO",
+      "name": "HINDALCO  INDUSTRIES  LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 925.6,
+      "pred_end_close": 932.91,
+      "pred_return_pct": 0.79,
+      "agreement_dir": "bullish",
+      "agreement_count": 3,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": 0.61,
+        "chronos-2": 0.58,
+        "chronos-bolt": 1.18
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 925.24,
+          "p50": 925.24,
+          "low": 923.78,
+          "high": 927.08
+        },
+        {
+          "date": "2026-12-22",
+          "close": 925.18,
+          "p50": 925.18,
+          "low": 922.05,
+          "high": 928.02
+        },
+        {
+          "date": "2026-12-23",
+          "close": 928.03,
+          "p50": 928.03,
+          "low": 926.77,
+          "high": 929.46
+        },
+        {
+          "date": "2026-12-24",
+          "close": 930.28,
+          "p50": 930.28,
+          "low": 928.25,
+          "high": 932.32
+        },
+        {
+          "date": "2026-12-25",
+          "close": 932.93,
+          "p50": 932.93,
+          "low": 930.99,
+          "high": 936.52
+        }
+      ]
+    },
+    {
+      "symbol": "BEL",
+      "name": "BHARAT ELECTRONICS LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 419.2,
+      "pred_end_close": 422.47,
+      "pred_return_pct": 0.78,
+      "agreement_dir": "bullish",
+      "agreement_count": 3,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": 1.21,
+        "chronos-2": 0.47,
+        "chronos-bolt": 0.65
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 421.1,
+          "p50": 421.1,
+          "low": 419.29,
+          "high": 423.22
+        },
+        {
+          "date": "2026-12-22",
+          "close": 421.78,
+          "p50": 421.78,
+          "low": 421.15,
+          "high": 423.04
+        },
+        {
+          "date": "2026-12-23",
+          "close": 421.74,
+          "p50": 421.74,
+          "low": 421.39,
+          "high": 422.36
+        },
+        {
+          "date": "2026-12-24",
+          "close": 421.64,
+          "p50": 421.64,
+          "low": 421.22,
+          "high": 422.15
+        },
+        {
+          "date": "2026-12-25",
+          "close": 422.45,
+          "p50": 422.45,
+          "low": 421.15,
+          "high": 424.28
+        }
+      ]
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "name": "ASIAN PAINTS LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 2536.7,
+      "pred_end_close": 2550.65,
+      "pred_return_pct": 0.55,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": 1.45,
+        "chronos-2": -0.26,
+        "chronos-bolt": 0.47
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 2539.41,
+          "p50": 2539.41,
+          "low": 2534.59,
+          "high": 2547.94
+        },
+        {
+          "date": "2026-12-22",
+          "close": 2542.46,
+          "p50": 2542.46,
+          "low": 2533.94,
+          "high": 2547.53
+        },
+        {
+          "date": "2026-12-23",
+          "close": 2543.5,
+          "p50": 2543.5,
+          "low": 2532.7,
+          "high": 2551.63
+        },
+        {
+          "date": "2026-12-24",
+          "close": 2543.78,
+          "p50": 2543.78,
+          "low": 2534.07,
+          "high": 2550.13
+        },
+        {
+          "date": "2026-12-25",
+          "close": 2550.8,
+          "p50": 2550.8,
+          "low": 2530.12,
+          "high": 2573.6
+        }
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "name": "INFOSYS LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 1098.9,
+      "pred_end_close": 1104.06,
+      "pred_return_pct": 0.47,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": 3.14,
+        "chronos-2": 0.15,
+        "chronos-bolt": -1.89
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 1100.29,
+          "p50": 1100.29,
+          "low": 1099.02,
+          "high": 1102.69
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1099.07,
+          "p50": 1099.07,
+          "low": 1094.18,
+          "high": 1102.79
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1100.17,
+          "p50": 1100.17,
+          "low": 1085.29,
+          "high": 1113.33
+        },
+        {
+          "date": "2026-12-24",
+          "close": 1101.12,
+          "p50": 1101.12,
+          "low": 1081.23,
+          "high": 1122.13
+        },
+        {
+          "date": "2026-12-25",
+          "close": 1104.0,
+          "p50": 1104.0,
+          "low": 1078.08,
+          "high": 1133.36
+        }
+      ]
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "name": "BAJAJ FINSERV LTD.",
+      "last_market_date": "2026-12-18",
+      "last_close": 1860.1,
+      "pred_end_close": 1868.66,
+      "pred_return_pct": 0.46,
+      "agreement_dir": "bullish",
+      "agreement_count": 3,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": 0.47,
+        "chronos-2": 0.27,
+        "chronos-bolt": 0.64
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 1860.09,
+          "p50": 1860.09,
+          "low": 1855.11,
+          "high": 1863.05
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1861.32,
+          "p50": 1861.32,
+          "low": 1853.51,
+          "high": 1865.65
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1866.12,
+          "p50": 1866.12,
+          "low": 1864.41,
+          "high": 1867.64
+        },
+        {
+          "date": "2026-12-24",
+          "close": 1865.72,
+          "p50": 1865.72,
+          "low": 1859.7,
+          "high": 1870.5
+        },
+        {
+          "date": "2026-12-25",
+          "close": 1868.62,
+          "p50": 1868.62,
+          "low": 1865.13,
+          "high": 1871.98
+        }
+      ]
+    },
+    {
+      "symbol": "MARUTI",
+      "name": "MARUTI SUZUKI INDIA LTD.",
+      "last_market_date": "2026-12-18",
+      "last_close": 13576.0,
+      "pred_end_close": 13604.51,
+      "pred_return_pct": 0.21,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": 0.99,
+        "chronos-2": -0.18,
+        "chronos-bolt": -0.19
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 13563.72,
+          "p50": 13563.72,
+          "low": 13553.04,
+          "high": 13576.25
+        },
+        {
+          "date": "2026-12-22",
+          "close": 13609.44,
+          "p50": 13609.44,
+          "low": 13557.42,
+          "high": 13710.56
+        },
+        {
+          "date": "2026-12-23",
+          "close": 13600.87,
+          "p50": 13600.87,
+          "low": 13541.43,
+          "high": 13699.24
+        },
+        {
+          "date": "2026-12-24",
+          "close": 13621.73,
+          "p50": 13621.73,
+          "low": 13562.17,
+          "high": 13738.94
+        },
+        {
+          "date": "2026-12-25",
+          "close": 13604.27,
+          "p50": 13604.27,
+          "low": 13550.53,
+          "high": 13710.63
+        }
+      ]
+    },
+    {
+      "symbol": "POWERGRID",
+      "name": "POWER GRID CORP. LTD.",
+      "last_market_date": "2026-12-18",
+      "last_close": 266.4,
+      "pred_end_close": 266.67,
+      "pred_return_pct": 0.1,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -1.33,
+        "chronos-2": 0.9,
+        "chronos-bolt": 0.74
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 266.45,
+          "p50": 266.45,
+          "low": 264.85,
+          "high": 267.43
+        },
+        {
+          "date": "2026-12-22",
+          "close": 266.48,
+          "p50": 266.48,
+          "low": 264.15,
+          "high": 267.9
+        },
+        {
+          "date": "2026-12-23",
+          "close": 266.9,
+          "p50": 266.9,
+          "low": 264.45,
+          "high": 268.6
+        },
+        {
+          "date": "2026-12-24",
+          "close": 267.1,
+          "p50": 267.1,
+          "low": 264.24,
+          "high": 268.96
+        },
+        {
+          "date": "2026-12-25",
+          "close": 266.68,
+          "p50": 266.68,
+          "low": 262.85,
+          "high": 268.81
+        }
+      ]
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "name": "HINDUSTAN UNILEVER LTD.",
+      "last_market_date": "2026-12-18",
+      "last_close": 2177.6,
+      "pred_end_close": 2178.25,
+      "pred_return_pct": 0.03,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": 0.15,
+        "chronos-2": 0.51,
+        "chronos-bolt": -0.58
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 2174.95,
+          "p50": 2174.95,
+          "low": 2165.64,
+          "high": 2182.99
+        },
+        {
+          "date": "2026-12-22",
+          "close": 2174.48,
+          "p50": 2174.48,
+          "low": 2163.75,
+          "high": 2185.76
+        },
+        {
+          "date": "2026-12-23",
+          "close": 2180.14,
+          "p50": 2180.14,
+          "low": 2173.61,
+          "high": 2188.23
+        },
+        {
+          "date": "2026-12-24",
+          "close": 2177.06,
+          "p50": 2177.06,
+          "low": 2169.95,
+          "high": 2189.73
+        },
+        {
+          "date": "2026-12-25",
+          "close": 2178.17,
+          "p50": 2178.17,
+          "low": 2165.04,
+          "high": 2188.6
+        }
+      ]
+    },
+    {
+      "symbol": "JIOFIN",
+      "name": "JIO FIN SERVICES LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 210.12,
+      "pred_end_close": 210.08,
+      "pred_return_pct": -0.02,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": 1.7,
+        "chronos-2": -0.36,
+        "chronos-bolt": -1.41
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 210.22,
+          "p50": 210.22,
+          "low": 208.71,
+          "high": 211.24
+        },
+        {
+          "date": "2026-12-22",
+          "close": 210.55,
+          "p50": 210.55,
+          "low": 209.1,
+          "high": 212.0
+        },
+        {
+          "date": "2026-12-23",
+          "close": 210.26,
+          "p50": 210.26,
+          "low": 208.44,
+          "high": 211.99
+        },
+        {
+          "date": "2026-12-24",
+          "close": 209.91,
+          "p50": 209.91,
+          "low": 207.48,
+          "high": 212.56
+        },
+        {
+          "date": "2026-12-25",
+          "close": 210.08,
+          "p50": 210.08,
+          "low": 207.16,
+          "high": 213.7
+        }
+      ]
+    },
+    {
+      "symbol": "INDIGO",
+      "name": "INTERGLOBE AVIATION LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 5582.0,
+      "pred_end_close": 5579.77,
+      "pred_return_pct": -0.04,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -0.81,
+        "chronos-2": 0.14,
+        "chronos-bolt": 0.55
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 5568.6,
+          "p50": 5568.6,
+          "low": 5519.81,
+          "high": 5606.33
+        },
+        {
+          "date": "2026-12-22",
+          "close": 5565.37,
+          "p50": 5565.37,
+          "low": 5509.28,
+          "high": 5608.29
+        },
+        {
+          "date": "2026-12-23",
+          "close": 5569.23,
+          "p50": 5569.23,
+          "low": 5516.65,
+          "high": 5603.65
+        },
+        {
+          "date": "2026-12-24",
+          "close": 5574.34,
+          "p50": 5574.34,
+          "low": 5521.27,
+          "high": 5610.13
+        },
+        {
+          "date": "2026-12-25",
+          "close": 5579.72,
+          "p50": 5579.72,
+          "low": 5536.58,
+          "high": 5612.56
+        }
+      ]
+    },
+    {
+      "symbol": "SBILIFE",
+      "name": "SBI LIFE INSURANCE CO LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 1809.7,
+      "pred_end_close": 1808.43,
+      "pred_return_pct": -0.07,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -0.29,
+        "chronos-2": 0.31,
+        "chronos-bolt": -0.22
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 1808.0,
+          "p50": 1808.0,
+          "low": 1798.33,
+          "high": 1813.36
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1807.04,
+          "p50": 1807.04,
+          "low": 1796.73,
+          "high": 1814.36
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1806.53,
+          "p50": 1806.53,
+          "low": 1798.06,
+          "high": 1814.72
+        },
+        {
+          "date": "2026-12-24",
+          "close": 1805.34,
+          "p50": 1805.34,
+          "low": 1794.42,
+          "high": 1815.52
+        },
+        {
+          "date": "2026-12-25",
+          "close": 1808.49,
+          "p50": 1808.49,
+          "low": 1804.47,
+          "high": 1815.24
+        }
+      ]
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "name": "BHARTI AIRTEL LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 2002.4,
+      "pred_end_close": 2000.8,
+      "pred_return_pct": -0.08,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -0.21,
+        "chronos-2": -0.08,
+        "chronos-bolt": 0.05
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 2000.93,
+          "p50": 2000.93,
+          "low": 1996.8,
+          "high": 2003.06
+        },
+        {
+          "date": "2026-12-22",
+          "close": 2000.39,
+          "p50": 2000.39,
+          "low": 1997.89,
+          "high": 2001.7
+        },
+        {
+          "date": "2026-12-23",
+          "close": 2000.74,
+          "p50": 2000.74,
+          "low": 1998.2,
+          "high": 2002.54
+        },
+        {
+          "date": "2026-12-24",
+          "close": 1999.49,
+          "p50": 1999.49,
+          "low": 1993.56,
+          "high": 2002.87
+        },
+        {
+          "date": "2026-12-25",
+          "close": 2000.79,
+          "p50": 2000.79,
+          "low": 1998.12,
+          "high": 2003.4
+        }
+      ]
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "name": "SHRIRAM FINANCE LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 889.0,
+      "pred_end_close": 888.02,
+      "pred_return_pct": -0.11,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -0.81,
+        "chronos-2": -0.43,
+        "chronos-bolt": 0.9
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 884.68,
+          "p50": 884.68,
+          "low": 874.48,
+          "high": 890.65
+        },
+        {
+          "date": "2026-12-22",
+          "close": 887.96,
+          "p50": 887.96,
+          "low": 882.4,
+          "high": 891.6
+        },
+        {
+          "date": "2026-12-23",
+          "close": 888.01,
+          "p50": 888.01,
+          "low": 884.29,
+          "high": 892.27
+        },
+        {
+          "date": "2026-12-24",
+          "close": 887.69,
+          "p50": 887.69,
+          "low": 881.79,
+          "high": 894.35
+        },
+        {
+          "date": "2026-12-25",
+          "close": 887.99,
+          "p50": 887.99,
+          "low": 881.83,
+          "high": 896.96
+        }
+      ]
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "name": "ULTRATECH CEMENT LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 12119.0,
+      "pred_end_close": 12105.67,
+      "pred_return_pct": -0.11,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -0.86,
+        "chronos-2": 0.07,
+        "chronos-bolt": 0.47
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 12073.12,
+          "p50": 12073.12,
+          "low": 11984.54,
+          "high": 12125.98
+        },
+        {
+          "date": "2026-12-22",
+          "close": 12082.91,
+          "p50": 12082.91,
+          "low": 11998.82,
+          "high": 12132.27
+        },
+        {
+          "date": "2026-12-23",
+          "close": 12085.32,
+          "p50": 12085.32,
+          "low": 12002.61,
+          "high": 12136.61
+        },
+        {
+          "date": "2026-12-24",
+          "close": 12100.36,
+          "p50": 12100.36,
+          "low": 12014.94,
+          "high": 12156.53
+        },
+        {
+          "date": "2026-12-25",
+          "close": 12105.93,
+          "p50": 12105.93,
+          "low": 12014.49,
+          "high": 12175.85
+        }
+      ]
+    },
+    {
+      "symbol": "GRASIM",
+      "name": "GRASIM INDUSTRIES LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 3136.8,
+      "pred_end_close": 3131.15,
+      "pred_return_pct": -0.18,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -4.29,
+        "chronos-2": 1.51,
+        "chronos-bolt": 2.23
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 3128.96,
+          "p50": 3128.96,
+          "low": 3082.99,
+          "high": 3165.2
+        },
+        {
+          "date": "2026-12-22",
+          "close": 3123.42,
+          "p50": 3123.42,
+          "low": 3059.91,
+          "high": 3170.99
+        },
+        {
+          "date": "2026-12-23",
+          "close": 3117.27,
+          "p50": 3117.27,
+          "low": 3036.03,
+          "high": 3174.65
+        },
+        {
+          "date": "2026-12-24",
+          "close": 3119.76,
+          "p50": 3119.76,
+          "low": 3012.17,
+          "high": 3187.44
+        },
+        {
+          "date": "2026-12-25",
+          "close": 3131.04,
+          "p50": 3131.04,
+          "low": 3002.17,
+          "high": 3206.7
+        }
+      ]
+    },
+    {
+      "symbol": "NESTLEIND",
+      "name": "NESTLE INDIA LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 1318.1,
+      "pred_end_close": 1314.28,
+      "pred_return_pct": -0.29,
+      "agreement_dir": "bearish",
+      "agreement_count": 3,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -0.07,
+        "chronos-2": -0.24,
+        "chronos-bolt": -0.55
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 1311.07,
+          "p50": 1311.07,
+          "low": 1307.48,
+          "high": 1313.19
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1313.34,
+          "p50": 1313.34,
+          "low": 1311.44,
+          "high": 1314.78
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1313.87,
+          "p50": 1313.87,
+          "low": 1310.89,
+          "high": 1315.8
+        },
+        {
+          "date": "2026-12-24",
+          "close": 1314.15,
+          "p50": 1314.15,
+          "low": 1310.41,
+          "high": 1316.38
+        },
+        {
+          "date": "2026-12-25",
+          "close": 1314.36,
+          "p50": 1314.36,
+          "low": 1310.89,
+          "high": 1317.18
+        }
+      ]
+    },
+    {
+      "symbol": "HDFCBANK",
+      "name": "HDFC BANK LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 876.45,
+      "pred_end_close": 872.94,
+      "pred_return_pct": -0.4,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -2.49,
+        "chronos-2": 0.23,
+        "chronos-bolt": 1.05
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 873.31,
+          "p50": 873.31,
+          "low": 862.46,
+          "high": 880.65
+        },
+        {
+          "date": "2026-12-22",
+          "close": 872.73,
+          "p50": 872.73,
+          "low": 858.01,
+          "high": 882.49
+        },
+        {
+          "date": "2026-12-23",
+          "close": 871.14,
+          "p50": 871.14,
+          "low": 852.51,
+          "high": 882.97
+        },
+        {
+          "date": "2026-12-24",
+          "close": 871.91,
+          "p50": 871.91,
+          "low": 852.49,
+          "high": 884.22
+        },
+        {
+          "date": "2026-12-25",
+          "close": 872.92,
+          "p50": 872.92,
+          "low": 854.66,
+          "high": 885.67
+        }
+      ]
+    },
+    {
+      "symbol": "ITC",
+      "name": "ITC LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 305.0,
+      "pred_end_close": 303.75,
+      "pred_return_pct": -0.41,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -0.76,
+        "chronos-2": 0.22,
+        "chronos-bolt": -0.69
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 304.41,
+          "p50": 304.41,
+          "low": 303.12,
+          "high": 305.89
+        },
+        {
+          "date": "2026-12-22",
+          "close": 304.22,
+          "p50": 304.22,
+          "low": 302.5,
+          "high": 305.93
+        },
+        {
+          "date": "2026-12-23",
+          "close": 304.39,
+          "p50": 304.39,
+          "low": 303.5,
+          "high": 305.81
+        },
+        {
+          "date": "2026-12-24",
+          "close": 304.24,
+          "p50": 304.24,
+          "low": 303.36,
+          "high": 305.92
+        },
+        {
+          "date": "2026-12-25",
+          "close": 303.75,
+          "p50": 303.75,
+          "low": 302.69,
+          "high": 305.66
+        }
+      ]
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "name": "MAX HEALTHCARE INS LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 1142.9,
+      "pred_end_close": 1137.87,
+      "pred_return_pct": -0.44,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -1.69,
+        "chronos-2": -0.21,
+        "chronos-bolt": 0.57
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 1140.23,
+          "p50": 1140.23,
+          "low": 1130.46,
+          "high": 1147.73
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1138.83,
+          "p50": 1138.83,
+          "low": 1126.28,
+          "high": 1148.16
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1136.85,
+          "p50": 1136.85,
+          "low": 1121.3,
+          "high": 1147.34
+        },
+        {
+          "date": "2026-12-24",
+          "close": 1137.0,
+          "p50": 1137.0,
+          "low": 1120.85,
+          "high": 1148.46
+        },
+        {
+          "date": "2026-12-25",
+          "close": 1137.86,
+          "p50": 1137.86,
+          "low": 1123.59,
+          "high": 1149.45
+        }
+      ]
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "name": "BAJAJ AUTO LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 10351.0,
+      "pred_end_close": 10304.42,
+      "pred_return_pct": -0.45,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -1.99,
+        "chronos-2": -0.45,
+        "chronos-bolt": 1.1
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 10324.6,
+          "p50": 10324.6,
+          "low": 10264.28,
+          "high": 10392.11
+        },
+        {
+          "date": "2026-12-22",
+          "close": 10317.0,
+          "p50": 10317.0,
+          "low": 10244.07,
+          "high": 10397.44
+        },
+        {
+          "date": "2026-12-23",
+          "close": 10312.37,
+          "p50": 10312.37,
+          "low": 10226.83,
+          "high": 10397.95
+        },
+        {
+          "date": "2026-12-24",
+          "close": 10312.54,
+          "p50": 10312.54,
+          "low": 10205.6,
+          "high": 10423.9
+        },
+        {
+          "date": "2026-12-25",
+          "close": 10304.71,
+          "p50": 10304.71,
+          "low": 10145.27,
+          "high": 10464.47
+        }
+      ]
+    },
+    {
+      "symbol": "HDFCLIFE",
+      "name": "HDFC LIFE INS CO LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 596.7,
+      "pred_end_close": 593.6,
+      "pred_return_pct": -0.52,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -1.43,
+        "chronos-2": 0.01,
+        "chronos-bolt": -0.15
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 595.2,
+          "p50": 595.2,
+          "low": 592.6,
+          "high": 596.52
+        },
+        {
+          "date": "2026-12-22",
+          "close": 593.57,
+          "p50": 593.57,
+          "low": 588.64,
+          "high": 596.61
+        },
+        {
+          "date": "2026-12-23",
+          "close": 592.63,
+          "p50": 592.63,
+          "low": 586.82,
+          "high": 596.46
+        },
+        {
+          "date": "2026-12-24",
+          "close": 593.7,
+          "p50": 593.7,
+          "low": 588.54,
+          "high": 597.34
+        },
+        {
+          "date": "2026-12-25",
+          "close": 593.59,
+          "p50": 593.59,
+          "low": 588.16,
+          "high": 596.78
+        }
+      ]
+    },
+    {
+      "symbol": "TCS",
+      "name": "TATA CONSULTANCY SERV LT",
+      "last_market_date": "2026-12-18",
+      "last_close": 2540.0,
+      "pred_end_close": 2518.66,
+      "pred_return_pct": -0.84,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -2.78,
+        "chronos-2": -0.14,
+        "chronos-bolt": 0.4
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 2535.57,
+          "p50": 2535.57,
+          "low": 2520.93,
+          "high": 2544.72
+        },
+        {
+          "date": "2026-12-22",
+          "close": 2535.18,
+          "p50": 2535.18,
+          "low": 2524.01,
+          "high": 2541.14
+        },
+        {
+          "date": "2026-12-23",
+          "close": 2523.15,
+          "p50": 2523.15,
+          "low": 2492.67,
+          "high": 2539.0
+        },
+        {
+          "date": "2026-12-24",
+          "close": 2525.88,
+          "p50": 2525.88,
+          "low": 2491.6,
+          "high": 2544.89
+        },
+        {
+          "date": "2026-12-25",
+          "close": 2518.69,
+          "p50": 2518.69,
+          "low": 2469.37,
+          "high": 2550.27
+        }
+      ]
+    },
+    {
+      "symbol": "ADANIENT",
+      "name": "ADANI ENTERPRISES LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 2385.8,
+      "pred_end_close": 2365.28,
+      "pred_return_pct": -0.86,
+      "agreement_dir": "bearish",
+      "agreement_count": 3,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -0.74,
+        "chronos-2": -1.66,
+        "chronos-bolt": -0.19
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 2380.74,
+          "p50": 2380.74,
+          "low": 2376.06,
+          "high": 2389.35
+        },
+        {
+          "date": "2026-12-22",
+          "close": 2375.05,
+          "p50": 2375.05,
+          "low": 2367.97,
+          "high": 2379.75
+        },
+        {
+          "date": "2026-12-23",
+          "close": 2369.23,
+          "p50": 2369.23,
+          "low": 2360.69,
+          "high": 2376.68
+        },
+        {
+          "date": "2026-12-24",
+          "close": 2371.12,
+          "p50": 2371.12,
+          "low": 2353.86,
+          "high": 2380.0
+        },
+        {
+          "date": "2026-12-25",
+          "close": 2365.22,
+          "p50": 2365.22,
+          "low": 2346.24,
+          "high": 2381.18
+        }
+      ]
+    },
+    {
+      "symbol": "M&M",
+      "name": "MAHINDRA & MAHINDRA LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 3462.0,
+      "pred_end_close": 3430.5,
+      "pred_return_pct": -0.91,
+      "agreement_dir": "bearish",
+      "agreement_count": 3,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -1.67,
+        "chronos-2": -0.65,
+        "chronos-bolt": -0.41
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 3446.18,
+          "p50": 3446.18,
+          "low": 3435.39,
+          "high": 3455.19
+        },
+        {
+          "date": "2026-12-22",
+          "close": 3440.8,
+          "p50": 3440.8,
+          "low": 3423.03,
+          "high": 3454.59
+        },
+        {
+          "date": "2026-12-23",
+          "close": 3437.36,
+          "p50": 3437.36,
+          "low": 3417.0,
+          "high": 3449.88
+        },
+        {
+          "date": "2026-12-24",
+          "close": 3433.71,
+          "p50": 3433.71,
+          "low": 3406.97,
+          "high": 3450.88
+        },
+        {
+          "date": "2026-12-25",
+          "close": 3430.5,
+          "p50": 3430.5,
+          "low": 3404.33,
+          "high": 3447.8
+        }
+      ]
+    },
+    {
+      "symbol": "TRENT",
+      "name": "TRENT LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 3195.9,
+      "pred_end_close": 3165.54,
+      "pred_return_pct": -0.95,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -3.66,
+        "chronos-2": 0.41,
+        "chronos-bolt": 0.41
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 3190.87,
+          "p50": 3190.87,
+          "low": 3152.59,
+          "high": 3214.39
+        },
+        {
+          "date": "2026-12-22",
+          "close": 3181.42,
+          "p50": 3181.42,
+          "low": 3122.18,
+          "high": 3214.75
+        },
+        {
+          "date": "2026-12-23",
+          "close": 3177.53,
+          "p50": 3177.53,
+          "low": 3106.95,
+          "high": 3218.96
+        },
+        {
+          "date": "2026-12-24",
+          "close": 3178.07,
+          "p50": 3178.07,
+          "low": 3098.78,
+          "high": 3223.98
+        },
+        {
+          "date": "2026-12-25",
+          "close": 3165.67,
+          "p50": 3165.67,
+          "low": 3078.95,
+          "high": 3209.11
+        }
+      ]
+    },
+    {
+      "symbol": "TATACONSUM",
+      "name": "TATA CONSUMER PRODUCT LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 1166.2,
+      "pred_end_close": 1154.89,
+      "pred_return_pct": -0.97,
+      "agreement_dir": "bearish",
+      "agreement_count": 3,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -2.23,
+        "chronos-2": -0.44,
+        "chronos-bolt": -0.25
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 1157.9,
+          "p50": 1157.9,
+          "low": 1155.94,
+          "high": 1159.98
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1156.8,
+          "p50": 1156.8,
+          "low": 1151.08,
+          "high": 1160.54
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1156.35,
+          "p50": 1156.35,
+          "low": 1146.45,
+          "high": 1161.48
+        },
+        {
+          "date": "2026-12-24",
+          "close": 1156.35,
+          "p50": 1156.35,
+          "low": 1144.59,
+          "high": 1162.84
+        },
+        {
+          "date": "2026-12-25",
+          "close": 1154.85,
+          "p50": 1154.85,
+          "low": 1140.24,
+          "high": 1163.26
+        }
+      ]
+    },
+    {
+      "symbol": "HCLTECH",
+      "name": "HCL TECHNOLOGIES LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 1446.1,
+      "pred_end_close": 1428.75,
+      "pred_return_pct": -1.2,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -4.89,
+        "chronos-2": -0.16,
+        "chronos-bolt": 1.45
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 1445.15,
+          "p50": 1445.15,
+          "low": 1431.86,
+          "high": 1459.28
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1440.05,
+          "p50": 1440.05,
+          "low": 1416.36,
+          "high": 1459.06
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1431.8,
+          "p50": 1431.8,
+          "low": 1392.19,
+          "high": 1458.78
+        },
+        {
+          "date": "2026-12-24",
+          "close": 1429.59,
+          "p50": 1429.59,
+          "low": 1381.59,
+          "high": 1462.21
+        },
+        {
+          "date": "2026-12-25",
+          "close": 1428.75,
+          "p50": 1428.75,
+          "low": 1375.42,
+          "high": 1467.07
+        }
+      ]
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "name": "JSW STEEL LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 1325.4,
+      "pred_end_close": 1308.7,
+      "pred_return_pct": -1.26,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -5.8,
+        "chronos-2": 0.28,
+        "chronos-bolt": 1.75
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 1314.98,
+          "p50": 1314.98,
+          "low": 1280.61,
+          "high": 1336.67
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1313.45,
+          "p50": 1313.45,
+          "low": 1276.27,
+          "high": 1336.89
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1310.17,
+          "p50": 1310.17,
+          "low": 1264.0,
+          "high": 1338.81
+        },
+        {
+          "date": "2026-12-24",
+          "close": 1309.13,
+          "p50": 1309.13,
+          "low": 1255.57,
+          "high": 1343.28
+        },
+        {
+          "date": "2026-12-25",
+          "close": 1308.74,
+          "p50": 1308.74,
+          "low": 1248.48,
+          "high": 1348.62
+        }
+      ]
+    },
+    {
+      "symbol": "CIPLA",
+      "name": "CIPLA LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 1589.5,
+      "pred_end_close": 1565.82,
+      "pred_return_pct": -1.49,
+      "agreement_dir": "bearish",
+      "agreement_count": 3,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -1.45,
+        "chronos-2": -2.29,
+        "chronos-bolt": -0.72
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 1577.53,
+          "p50": 1577.53,
+          "low": 1567.61,
+          "high": 1586.24
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1574.19,
+          "p50": 1574.19,
+          "low": 1568.52,
+          "high": 1584.01
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1569.98,
+          "p50": 1569.98,
+          "low": 1563.04,
+          "high": 1581.03
+        },
+        {
+          "date": "2026-12-24",
+          "close": 1568.33,
+          "p50": 1568.33,
+          "low": 1560.44,
+          "high": 1579.89
+        },
+        {
+          "date": "2026-12-25",
+          "close": 1565.83,
+          "p50": 1565.83,
+          "low": 1553.03,
+          "high": 1578.07
+        }
+      ]
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "name": "BAJAJ FINANCE LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 1088.0,
+      "pred_end_close": 1069.94,
+      "pred_return_pct": -1.66,
+      "agreement_dir": "bearish",
+      "agreement_count": 3,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -4.22,
+        "chronos-2": -0.68,
+        "chronos-bolt": -0.09
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 1076.91,
+          "p50": 1076.91,
+          "low": 1058.63,
+          "high": 1089.88
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1072.85,
+          "p50": 1072.85,
+          "low": 1046.4,
+          "high": 1089.64
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1071.52,
+          "p50": 1071.52,
+          "low": 1044.99,
+          "high": 1087.67
+        },
+        {
+          "date": "2026-12-24",
+          "close": 1071.77,
+          "p50": 1071.77,
+          "low": 1046.1,
+          "high": 1087.26
+        },
+        {
+          "date": "2026-12-25",
+          "close": 1069.91,
+          "p50": 1069.91,
+          "low": 1042.06,
+          "high": 1087.06
+        }
+      ]
+    },
+    {
+      "symbol": "TITAN",
+      "name": "TITAN COMPANY LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 4662.6,
+      "pred_end_close": 4581.47,
+      "pred_return_pct": -1.74,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -5.01,
+        "chronos-2": -0.48,
+        "chronos-bolt": 0.27
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 4619.61,
+          "p50": 4619.61,
+          "low": 4549.42,
+          "high": 4670.3
+        },
+        {
+          "date": "2026-12-22",
+          "close": 4602.79,
+          "p50": 4602.79,
+          "low": 4500.5,
+          "high": 4668.06
+        },
+        {
+          "date": "2026-12-23",
+          "close": 4593.15,
+          "p50": 4593.15,
+          "low": 4477.5,
+          "high": 4661.89
+        },
+        {
+          "date": "2026-12-24",
+          "close": 4585.92,
+          "p50": 4585.92,
+          "low": 4448.92,
+          "high": 4666.54
+        },
+        {
+          "date": "2026-12-25",
+          "close": 4581.41,
+          "p50": 4581.41,
+          "low": 4429.04,
+          "high": 4675.12
+        }
+      ]
+    },
+    {
+      "symbol": "LT",
+      "name": "LARSEN & TOUBRO LTD.",
+      "last_market_date": "2026-12-18",
+      "last_close": 4324.8,
+      "pred_end_close": 4244.79,
+      "pred_return_pct": -1.85,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -6.84,
+        "chronos-2": 0.31,
+        "chronos-bolt": 0.98
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 4297.35,
+          "p50": 4297.35,
+          "low": 4225.36,
+          "high": 4336.89
+        },
+        {
+          "date": "2026-12-22",
+          "close": 4276.16,
+          "p50": 4276.16,
+          "low": 4144.81,
+          "high": 4346.21
+        },
+        {
+          "date": "2026-12-23",
+          "close": 4258.77,
+          "p50": 4258.77,
+          "low": 4089.73,
+          "high": 4348.49
+        },
+        {
+          "date": "2026-12-24",
+          "close": 4256.42,
+          "p50": 4256.42,
+          "low": 4073.21,
+          "high": 4357.02
+        },
+        {
+          "date": "2026-12-25",
+          "close": 4244.82,
+          "p50": 4244.82,
+          "low": 4029.16,
+          "high": 4367.3
+        }
+      ]
+    },
+    {
+      "symbol": "SBIN",
+      "name": "STATE BANK OF INDIA",
+      "last_market_date": "2026-12-18",
+      "last_close": 1112.0,
+      "pred_end_close": 1089.76,
+      "pred_return_pct": -2.0,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -6.03,
+        "chronos-2": -0.39,
+        "chronos-bolt": 0.41
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 1098.19,
+          "p50": 1098.19,
+          "low": 1076.23,
+          "high": 1110.89
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1093.98,
+          "p50": 1093.98,
+          "low": 1062.63,
+          "high": 1111.73
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1092.47,
+          "p50": 1092.47,
+          "low": 1058.76,
+          "high": 1111.53
+        },
+        {
+          "date": "2026-12-24",
+          "close": 1090.26,
+          "p50": 1090.26,
+          "low": 1049.83,
+          "high": 1113.16
+        },
+        {
+          "date": "2026-12-25",
+          "close": 1089.73,
+          "p50": 1089.73,
+          "low": 1044.94,
+          "high": 1116.55
+        }
+      ]
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "name": "ADANI PORT & SEZ LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 1825.4,
+      "pred_end_close": 1787.8,
+      "pred_return_pct": -2.06,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -6.43,
+        "chronos-2": -0.31,
+        "chronos-bolt": 0.56
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 1815.98,
+          "p50": 1815.98,
+          "low": 1787.82,
+          "high": 1835.67
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1805.36,
+          "p50": 1805.36,
+          "low": 1757.72,
+          "high": 1835.15
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1801.37,
+          "p50": 1801.37,
+          "low": 1748.82,
+          "high": 1833.58
+        },
+        {
+          "date": "2026-12-24",
+          "close": 1792.44,
+          "p50": 1792.44,
+          "low": 1721.95,
+          "high": 1835.33
+        },
+        {
+          "date": "2026-12-25",
+          "close": 1787.82,
+          "p50": 1787.82,
+          "low": 1708.09,
+          "high": 1835.65
+        }
+      ]
+    },
+    {
+      "symbol": "AXISBANK",
+      "name": "AXIS BANK LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 1405.4,
+      "pred_end_close": 1375.18,
+      "pred_return_pct": -2.15,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -6.52,
+        "chronos-2": 0.51,
+        "chronos-bolt": -0.44
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 1388.1,
+          "p50": 1388.1,
+          "low": 1352.35,
+          "high": 1412.33
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1384.24,
+          "p50": 1384.24,
+          "low": 1340.02,
+          "high": 1413.77
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1380.01,
+          "p50": 1380.01,
+          "low": 1329.13,
+          "high": 1413.14
+        },
+        {
+          "date": "2026-12-24",
+          "close": 1375.91,
+          "p50": 1375.91,
+          "low": 1315.81,
+          "high": 1413.73
+        },
+        {
+          "date": "2026-12-25",
+          "close": 1375.16,
+          "p50": 1375.16,
+          "low": 1313.8,
+          "high": 1412.5
+        }
+      ]
+    },
+    {
+      "symbol": "DRREDDY",
+      "name": "DR. REDDY S LABORATORIES",
+      "last_market_date": "2026-12-18",
+      "last_close": 1385.7,
+      "pred_end_close": 1343.85,
+      "pred_return_pct": -3.02,
+      "agreement_dir": "bearish",
+      "agreement_count": 3,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -7.74,
+        "chronos-2": -1.05,
+        "chronos-bolt": -0.27
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 1363.55,
+          "p50": 1363.55,
+          "low": 1325.56,
+          "high": 1382.71
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1352.67,
+          "p50": 1352.67,
+          "low": 1296.56,
+          "high": 1382.97
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1348.88,
+          "p50": 1348.88,
+          "low": 1286.47,
+          "high": 1383.39
+        },
+        {
+          "date": "2026-12-24",
+          "close": 1346.36,
+          "p50": 1346.36,
+          "low": 1281.48,
+          "high": 1383.97
+        },
+        {
+          "date": "2026-12-25",
+          "close": 1343.82,
+          "p50": 1343.82,
+          "low": 1278.38,
+          "high": 1381.92
+        }
+      ]
+    },
+    {
+      "symbol": "EICHERMOT",
+      "name": "EICHER MOTORS LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 8411.0,
+      "pred_end_close": 8119.14,
+      "pred_return_pct": -3.47,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -11.62,
+        "chronos-2": 0.5,
+        "chronos-bolt": 0.71
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 8259.14,
+          "p50": 8259.14,
+          "low": 7918.48,
+          "high": 8432.86
+        },
+        {
+          "date": "2026-12-22",
+          "close": 8201.22,
+          "p50": 8201.22,
+          "low": 7736.1,
+          "high": 8437.16
+        },
+        {
+          "date": "2026-12-23",
+          "close": 8173.13,
+          "p50": 8173.13,
+          "low": 7648.27,
+          "high": 8435.88
+        },
+        {
+          "date": "2026-12-24",
+          "close": 8138.57,
+          "p50": 8138.57,
+          "low": 7514.49,
+          "high": 8455.83
+        },
+        {
+          "date": "2026-12-25",
+          "close": 8119.03,
+          "p50": 8119.03,
+          "low": 7433.7,
+          "high": 8470.42
+        }
+      ]
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "name": "APOLLO HOSPITALS ENTER. L",
+      "last_market_date": "2026-12-18",
+      "last_close": 9628.0,
+      "pred_end_close": 9264.06,
+      "pred_return_pct": -3.78,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -13.23,
+        "chronos-2": 0.38,
+        "chronos-bolt": 1.52
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 9522.83,
+          "p50": 9522.83,
+          "low": 9201.16,
+          "high": 9734.44
+        },
+        {
+          "date": "2026-12-22",
+          "close": 9423.43,
+          "p50": 9423.43,
+          "low": 8881.86,
+          "high": 9746.54
+        },
+        {
+          "date": "2026-12-23",
+          "close": 9347.07,
+          "p50": 9347.07,
+          "low": 8646.95,
+          "high": 9744.83
+        },
+        {
+          "date": "2026-12-24",
+          "close": 9294.2,
+          "p50": 9294.2,
+          "low": 8470.24,
+          "high": 9755.95
+        },
+        {
+          "date": "2026-12-25",
+          "close": 9264.45,
+          "p50": 9264.45,
+          "low": 8354.47,
+          "high": 9774.68
+        }
+      ]
+    },
+    {
+      "symbol": "ICICIBANK",
+      "name": "ICICI BANK LTD.",
+      "last_market_date": "2026-12-18",
+      "last_close": 1636.3,
+      "pred_end_close": 1555.3,
+      "pred_return_pct": -4.95,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -15.17,
+        "chronos-2": 0.42,
+        "chronos-bolt": -0.1
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 1602.23,
+          "p50": 1602.23,
+          "low": 1525.12,
+          "high": 1643.49
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1578.1,
+          "p50": 1578.1,
+          "low": 1451.23,
+          "high": 1645.0
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1567.01,
+          "p50": 1567.01,
+          "low": 1420.82,
+          "high": 1644.28
+        },
+        {
+          "date": "2026-12-24",
+          "close": 1558.73,
+          "p50": 1558.73,
+          "low": 1396.77,
+          "high": 1643.47
+        },
+        {
+          "date": "2026-12-25",
+          "close": 1555.27,
+          "p50": 1555.27,
+          "low": 1388.04,
+          "high": 1643.16
+        }
+      ]
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "name": "SUN PHARMACEUTICAL IND L",
+      "last_market_date": "2026-12-18",
+      "last_close": 2170.8,
+      "pred_end_close": 2055.96,
+      "pred_return_pct": -5.29,
+      "agreement_dir": "bearish",
+      "agreement_count": 3,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -15.04,
+        "chronos-2": -0.53,
+        "chronos-bolt": -0.29
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 2097.52,
+          "p50": 2097.52,
+          "low": 1951.45,
+          "high": 2182.05
+        },
+        {
+          "date": "2026-12-22",
+          "close": 2084.54,
+          "p50": 2084.54,
+          "low": 1916.71,
+          "high": 2176.91
+        },
+        {
+          "date": "2026-12-23",
+          "close": 2072.25,
+          "p50": 2072.25,
+          "low": 1887.06,
+          "high": 2170.11
+        },
+        {
+          "date": "2026-12-24",
+          "close": 2063.3,
+          "p50": 2063.3,
+          "low": 1861.63,
+          "high": 2168.01
+        },
+        {
+          "date": "2026-12-25",
+          "close": 2055.96,
+          "p50": 2055.96,
+          "low": 1844.26,
+          "high": 2164.4
+        }
+      ]
+    },
+    {
+      "symbol": "TECHM",
+      "name": "TECH MAHINDRA LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 960.8,
+      "pred_end_close": 908.44,
+      "pred_return_pct": -5.45,
+      "agreement_dir": "bearish",
+      "agreement_count": 3,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -15.19,
+        "chronos-2": -0.61,
+        "chronos-bolt": -0.55
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 936.94,
+          "p50": 936.94,
+          "low": 897.46,
+          "high": 957.24
+        },
+        {
+          "date": "2026-12-22",
+          "close": 919.29,
+          "p50": 919.29,
+          "low": 845.4,
+          "high": 956.4
+        },
+        {
+          "date": "2026-12-23",
+          "close": 914.57,
+          "p50": 914.57,
+          "low": 833.63,
+          "high": 955.63
+        },
+        {
+          "date": "2026-12-24",
+          "close": 910.18,
+          "p50": 910.18,
+          "low": 820.54,
+          "high": 955.51
+        },
+        {
+          "date": "2026-12-25",
+          "close": 908.42,
+          "p50": 908.42,
+          "low": 814.83,
+          "high": 955.48
+        }
+      ]
+    },
+    {
+      "symbol": "BSE",
+      "name": "BSE LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 4317.1,
+      "pred_end_close": 4036.06,
+      "pred_return_pct": -6.51,
+      "agreement_dir": "bearish",
+      "agreement_count": 3,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -16.23,
+        "chronos-2": -1.99,
+        "chronos-bolt": -1.32
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 4071.35,
+          "p50": 4071.35,
+          "low": 3647.07,
+          "high": 4319.85
+        },
+        {
+          "date": "2026-12-22",
+          "close": 4054.63,
+          "p50": 4054.63,
+          "low": 3617.41,
+          "high": 4300.21
+        },
+        {
+          "date": "2026-12-23",
+          "close": 4042.72,
+          "p50": 4042.72,
+          "low": 3619.64,
+          "high": 4272.36
+        },
+        {
+          "date": "2026-12-24",
+          "close": 4039.79,
+          "p50": 4039.79,
+          "low": 3629.3,
+          "high": 4260.86
+        },
+        {
+          "date": "2026-12-25",
+          "close": 4035.78,
+          "p50": 4035.78,
+          "low": 3616.28,
+          "high": 4260.0
+        }
+      ]
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "name": "KOTAK MAHINDRA BANK LTD",
+      "last_market_date": "2026-12-18",
+      "last_close": 520.85,
+      "pred_end_close": 482.98,
+      "pred_return_pct": -7.27,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -22.28,
+        "chronos-2": 0.02,
+        "chronos-bolt": 0.46
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 492.54,
+          "p50": 492.54,
+          "low": 435.66,
+          "high": 521.9
+        },
+        {
+          "date": "2026-12-22",
+          "close": 486.16,
+          "p50": 486.16,
+          "low": 415.71,
+          "high": 522.56
+        },
+        {
+          "date": "2026-12-23",
+          "close": 483.96,
+          "p50": 483.96,
+          "low": 409.03,
+          "high": 522.68
+        },
+        {
+          "date": "2026-12-24",
+          "close": 482.58,
+          "p50": 482.58,
+          "low": 404.49,
+          "high": 522.91
+        },
+        {
+          "date": "2026-12-25",
+          "close": 483.01,
+          "p50": 483.01,
+          "low": 404.82,
+          "high": 523.25
+        }
+      ]
+    },
+    {
+      "symbol": "ETERNAL",
+      "name": "ETERNAL LIMITED",
+      "last_market_date": "2026-12-18",
+      "last_close": 410.25,
+      "pred_end_close": 376.24,
+      "pred_return_pct": -8.29,
+      "agreement_dir": "split",
+      "agreement_count": 2,
+      "model_count": 3,
+      "model_calls": {
+        "kronos-base": -25.91,
+        "chronos-2": 0.44,
+        "chronos-bolt": 0.6
+      },
+      "forecast": [
+        {
+          "date": "2026-12-21",
+          "close": 399.95,
+          "p50": 399.95,
+          "low": 376.91,
+          "high": 411.49
+        },
+        {
+          "date": "2026-12-22",
+          "close": 384.34,
+          "p50": 384.34,
+          "low": 329.37,
+          "high": 411.93
+        },
+        {
+          "date": "2026-12-23",
+          "close": 378.12,
+          "p50": 378.12,
+          "low": 311.08,
+          "high": 411.72
+        },
+        {
+          "date": "2026-12-24",
+          "close": 375.81,
+          "p50": 375.81,
+          "low": 303.49,
+          "high": 412.28
+        },
+        {
+          "date": "2026-12-25",
+          "close": 376.24,
+          "p50": 376.24,
+          "low": 303.96,
+          "high": 412.7
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

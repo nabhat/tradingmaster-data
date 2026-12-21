@@ -1,21 +1,27 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "latest_market_date": "2026-12-18",
-  "generated_at_utc": "2026-12-21T11:11:59.774606+00:00",
+  "generated_at_utc": "2026-12-21T11:46:42.740761+00:00",
   "universe": "nifty50",
   "model": "NeoQuasar/Kronos-base",
+  "primary_model_id": "kronos-base",
   "pred_len": 5,
+  "elapsed_seconds": 124.36,
+  "devices": [
+    "cuda:0",
+    "cuda:1"
+  ],
   "summary": {
     "total_stocks": 50,
-    "bullish_count": 15,
-    "bearish_count": 35,
-    "avg_pred_return_pct": -3.44,
+    "bullish_count": 14,
+    "bearish_count": 36,
+    "avg_pred_return_pct": -3.68,
     "top_gainers": [
-      "TMPV",
       "TATASTEEL",
-      "RELIANCE",
       "COALINDIA",
-      "ONGC"
+      "TMPV",
+      "RELIANCE",
+      "INFY"
     ],
     "top_losers": [
       "ETERNAL",
@@ -25,6 +31,118 @@
       "ICICIBANK"
     ]
   },
+  "consensus_summary": {
+    "total_stocks": 50,
+    "bullish_count": 14,
+    "bearish_count": 36,
+    "unanimous_count": 15,
+    "avg_pred_return_pct": -1.18,
+    "top_gainers": [
+      "TATASTEEL",
+      "RELIANCE",
+      "COALINDIA",
+      "TMPV",
+      "ONGC"
+    ],
+    "top_losers": [
+      "ETERNAL",
+      "KOTAKBANK",
+      "BSE",
+      "TECHM",
+      "SUNPHARMA"
+    ]
+  },
+  "consensus_path": "data/consensus.json",
+  "models": [
+    {
+      "id": "kronos-base",
+      "label": "Kronos Base",
+      "repo": "NeoQuasar/Kronos-base",
+      "type": "ohlc",
+      "path": "data/models/kronos-base/latest.json",
+      "history_prefix": "data/models/kronos-base/history",
+      "elapsed_seconds": 75.87,
+      "summary": {
+        "total_stocks": 50,
+        "bullish_count": 14,
+        "bearish_count": 36,
+        "avg_pred_return_pct": -3.68,
+        "top_gainers": [
+          "TATASTEEL",
+          "COALINDIA",
+          "TMPV",
+          "RELIANCE",
+          "INFY"
+        ],
+        "top_losers": [
+          "ETERNAL",
+          "KOTAKBANK",
+          "BSE",
+          "TECHM",
+          "ICICIBANK"
+        ]
+      }
+    },
+    {
+      "id": "chronos-2",
+      "label": "Chronos-2",
+      "repo": "amazon/chronos-2",
+      "type": "quantile",
+      "path": "data/models/chronos-2/latest.json",
+      "history_prefix": "data/models/chronos-2/history",
+      "elapsed_seconds": 4.74,
+      "summary": {
+        "total_stocks": 50,
+        "bullish_count": 24,
+        "bearish_count": 26,
+        "avg_pred_return_pct": -0.11,
+        "top_gainers": [
+          "GRASIM",
+          "POWERGRID",
+          "HINDALCO",
+          "AXISBANK",
+          "HINDUNILVR"
+        ],
+        "top_losers": [
+          "CIPLA",
+          "BSE",
+          "ADANIENT",
+          "DRREDDY",
+          "TMPV"
+        ]
+      }
+    },
+    {
+      "id": "chronos-bolt",
+      "label": "Chronos Bolt",
+      "repo": "amazon/chronos-bolt-base",
+      "type": "quantile",
+      "path": "data/models/chronos-bolt/latest.json",
+      "history_prefix": "data/models/chronos-bolt/history",
+      "elapsed_seconds": 6.73,
+      "summary": {
+        "total_stocks": 50,
+        "bullish_count": 29,
+        "bearish_count": 21,
+        "avg_pred_return_pct": 0.24,
+        "top_gainers": [
+          "GRASIM",
+          "JSWSTEEL",
+          "APOLLOHOSP",
+          "HCLTECH",
+          "HINDALCO"
+        ],
+        "top_losers": [
+          "INFY",
+          "JIOFIN",
+          "BSE",
+          "TMPV",
+          "CIPLA"
+        ]
+      }
+    }
+  ],
+  "model_errors": {},
   "latest_path": "data/latest.json",
   "history_count": 1,
   "history_dates": [
