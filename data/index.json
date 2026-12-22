@@ -1,56 +1,91 @@
 {
   "schema_version": 2,
-  "latest_market_date": "2026-12-18",
-  "generated_at_utc": "2026-12-21T17:58:25.180736+00:00",
+  "latest_market_date": "2026-12-21",
+  "generated_at_utc": "2026-12-22T16:33:08.466197+00:00",
   "universe": "nifty500",
   "model": "internal/lgbm-reg-rank",
   "primary_model_id": "lgbm-5d",
   "pred_len": 5,
-  "elapsed_seconds": 257.58,
+  "elapsed_seconds": 313.6,
   "devices": [
     "cuda:0",
     "cuda:1"
   ],
   "summary": {
     "total_stocks": 457,
-    "bullish_count": 229,
-    "bearish_count": 228,
-    "avg_pred_return_pct": -0.22,
+    "bullish_count": 230,
+    "bearish_count": 226,
+    "avg_pred_return_pct": -0.1,
     "top_gainers": [
-      "INDUSINDBK",
-      "PRESTIGE",
+      "SCI",
+      "WOCKPHARMA",
+      "VIJAYA",
       "LAURUSLABS",
-      "COFORGE",
-      "SCI"
+      "GLAND"
     ],
     "top_losers": [
       "HEGAM",
       "JWL",
+      "SWIGGY",
       "OLAELEC",
-      "APLAPOLLO",
-      "SWIGGY"
+      "AVANTIFEED"
     ]
   },
   "consensus_summary": {
     "total_stocks": 457,
-    "bullish_count": 214,
-    "bearish_count": 240,
-    "unanimous_count": 67,
-    "avg_pred_return_pct": -0.2,
+    "bullish_count": 238,
+    "bearish_count": 219,
+    "unanimous_count": 172,
+    "avg_pred_return_pct": -0.03,
     "top_gainers": [
+      "LAURUSLABS",
       "SCI",
-      "ASAHIINDIA",
-      "PCBL",
       "NAVINFLUOR",
-      "APOLLOTYRE"
+      "LALPATHLAB",
+      "RADICO"
     ],
     "top_losers": [
-      "HEGAM",
-      "SWIGGY",
-      "BBOX",
       "BLS",
-      "CROMPTON"
+      "AVANTIFEED",
+      "SWIGGY",
+      "MTARTECH",
+      "BBOX"
     ]
+  },
+  "consensus_calibration": {
+    "method": "causal_scorecard_ic",
+    "included_models": [
+      "lgbm-5d",
+      "lgbm-3d",
+      "chronos-3-small",
+      "chronos-3-base"
+    ],
+    "weights": {
+      "lgbm-5d": 0.3241,
+      "lgbm-3d": 0.3328,
+      "chronos-3-small": 0.1852,
+      "chronos-3-base": 0.158
+    },
+    "pruned_models": [],
+    "gate": {
+      "min_settled_dates": 5,
+      "min_mean_ic": 0.02,
+      "min_ic_t": 1.5,
+      "as_of_before_date": "2026-12-21"
+    },
+    "smoothing": {
+      "enabled": true,
+      "alpha": 0.5,
+      "models": [
+        "lgbm-3d",
+        "lgbm-5d"
+      ],
+      "prior_date": "2026-12-18",
+      "smoothed_counts": {
+        "lgbm-3d": 457,
+        "lgbm-5d": 457
+      }
+    }
   },
   "consensus_path": "data/consensus.json",
   "models": [
@@ -61,25 +96,25 @@
       "type": "quantile",
       "path": "data/models/lgbm-5d/latest.json",
       "history_prefix": "data/models/lgbm-5d/history",
-      "elapsed_seconds": 20.74,
+      "elapsed_seconds": 48.33,
       "summary": {
         "total_stocks": 457,
-        "bullish_count": 229,
-        "bearish_count": 228,
-        "avg_pred_return_pct": -0.22,
+        "bullish_count": 230,
+        "bearish_count": 226,
+        "avg_pred_return_pct": -0.1,
         "top_gainers": [
-          "INDUSINDBK",
-          "PRESTIGE",
+          "SCI",
+          "WOCKPHARMA",
+          "VIJAYA",
           "LAURUSLABS",
-          "COFORGE",
-          "SCI"
+          "GLAND"
         ],
         "top_losers": [
           "HEGAM",
           "JWL",
+          "SWIGGY",
           "OLAELEC",
-          "APLAPOLLO",
-          "SWIGGY"
+          "AVANTIFEED"
         ]
       }
     },
@@ -90,112 +125,83 @@
       "type": "quantile",
       "path": "data/models/lgbm-3d/latest.json",
       "history_prefix": "data/models/lgbm-3d/history",
-      "elapsed_seconds": 20.76,
+      "elapsed_seconds": 59.66,
       "summary": {
         "total_stocks": 457,
-        "bullish_count": 229,
-        "bearish_count": 227,
-        "avg_pred_return_pct": -0.19,
+        "bullish_count": 232,
+        "bearish_count": 224,
+        "avg_pred_return_pct": -0.11,
         "top_gainers": [
-          "PRESTIGE",
-          "INDUSINDBK",
-          "CUB",
-          "COFORGE",
-          "SCHNEIDER"
+          "SCI",
+          "VIJAYA",
+          "LAURUSLABS",
+          "GLAXO",
+          "LALPATHLAB"
         ],
         "top_losers": [
           "HEGAM",
           "JWL",
-          "APLAPOLLO",
+          "AVANTIFEED",
           "SWIGGY",
-          "OLAELEC"
+          "PFOCUS"
         ]
       }
     },
     {
-      "id": "kronos-base",
-      "label": "Kronos Base",
-      "repo": "NeoQuasar/Kronos-base",
-      "type": "ohlc",
-      "path": "data/models/kronos-base/latest.json",
-      "history_prefix": "data/models/kronos-base/history",
-      "elapsed_seconds": 69.25,
+      "id": "chronos-3-small",
+      "label": "Chronos-3 Small",
+      "repo": "amazon/chronos-3-small",
+      "type": "quantile",
+      "path": "data/models/chronos-3-small/latest.json",
+      "history_prefix": "data/models/chronos-3-small/history",
+      "elapsed_seconds": 15.6,
       "summary": {
         "total_stocks": 457,
-        "bullish_count": 125,
-        "bearish_count": 332,
-        "avg_pred_return_pct": -1.51,
+        "bullish_count": 176,
+        "bearish_count": 272,
+        "avg_pred_return_pct": -0.1,
         "top_gainers": [
+          "IIFL",
+          "CUB",
+          "MAHABANK",
           "SCI",
-          "CHENNPETRO",
-          "THANGAMAYL",
-          "INOXWIND",
-          "MRPL"
+          "PREMIERENE"
         ],
         "top_losers": [
-          "INOXINDIA",
-          "FORCEMOT",
+          "POLYMED",
           "BLS",
-          "NAVINFLUOR",
-          "RKFORGE"
+          "DATAPATTNS",
+          "DOMS",
+          "SWIGGY"
         ]
       }
     },
     {
-      "id": "chronos-2",
-      "label": "Chronos-2",
-      "repo": "amazon/chronos-2",
+      "id": "chronos-3-base",
+      "label": "Chronos-3 Base",
+      "repo": "amazon/chronos-3-base",
       "type": "quantile",
-      "path": "data/models/chronos-2/latest.json",
-      "history_prefix": "data/models/chronos-2/history",
-      "elapsed_seconds": 6.51,
+      "path": "data/models/chronos-3-base/latest.json",
+      "history_prefix": "data/models/chronos-3-base/history",
+      "elapsed_seconds": 36.68,
       "summary": {
         "total_stocks": 457,
-        "bullish_count": 213,
-        "bearish_count": 241,
-        "avg_pred_return_pct": -0.04,
+        "bullish_count": 164,
+        "bearish_count": 293,
+        "avg_pred_return_pct": -0.19,
         "top_gainers": [
-          "HYUNDAI",
-          "NAVINFLUOR",
-          "POLICYBZR",
-          "WAAREEENER",
-          "SANSERA"
+          "IIFL",
+          "CUB",
+          "BANKINDIA",
+          "MAHABANK",
+          "UNIONBANK"
         ],
         "top_losers": [
-          "INOXWIND",
-          "THANGAMAYL",
-          "RPOWER",
-          "CIPLA",
-          "KEC"
-        ]
-      }
-    },
-    {
-      "id": "chronos-bolt",
-      "label": "Chronos Bolt",
-      "repo": "amazon/chronos-bolt-base",
-      "type": "quantile",
-      "path": "data/models/chronos-bolt/latest.json",
-      "history_prefix": "data/models/chronos-bolt/history",
-      "elapsed_seconds": 8.1,
-      "summary": {
-        "total_stocks": 457,
-        "bullish_count": 272,
-        "bearish_count": 184,
-        "avg_pred_return_pct": 0.25,
-        "top_gainers": [
           "INOXWIND",
           "KEC",
-          "JINDALSAW",
-          "ACC",
-          "CEMPRO"
-        ],
-        "top_losers": [
-          "OLECTRA",
-          "SUMICHEM",
-          "KAYNES",
-          "TEJASNET",
-          "CROMPTON"
+          "ENGINERSIN",
+          "PIIND",
+          "BLS"
         ]
       }
     }
@@ -299,13 +305,13 @@
     "label": "Weak Bullish",
     "tone": "bullish",
     "score": 2,
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-21",
     "nifty50": {
-      "close": 25728.55,
-      "ema50": 24954.55,
-      "ema200": 24503.34,
-      "vs_ema50_pct": 3.1,
-      "vs_ema200_pct": 5.0
+      "close": 25562.55,
+      "ema50": 24978.4,
+      "ema200": 24513.87,
+      "vs_ema50_pct": 2.34,
+      "vs_ema200_pct": 4.28
     },
     "breadth": {
       "pct_advancing": 56.5,

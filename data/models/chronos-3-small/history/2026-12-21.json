@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-22T15:28:24.363832+00:00",
+  "generated_at_utc": "2026-12-22T16:33:08.466197+00:00",
   "last_market_date": "2026-12-21",
   "universe": "nifty500",
   "model": "amazon/chronos-3-small",
@@ -8,7 +8,7 @@
   "model_label": "Chronos-3 Small",
   "model_type": "quantile",
   "pred_len": 5,
-  "elapsed_seconds": 5.86,
+  "elapsed_seconds": 15.6,
   "devices": [
     "cuda:0",
     "cuda:1"
@@ -25170,6 +25170,162 @@
       ]
     }
   ],
-  "errors": [],
-  "backfilled": true
+  "errors": [
+    {
+      "symbol": "CPPLUS",
+      "error": "only 341 candles"
+    },
+    {
+      "symbol": "AEGISVOPAK",
+      "error": "only 387 candles"
+    },
+    {
+      "symbol": "ANTHEM",
+      "error": "only 352 candles"
+    },
+    {
+      "symbol": "ATHERENERG",
+      "error": "only 406 candles"
+    },
+    {
+      "symbol": "BELRISE",
+      "error": "only 390 candles"
+    },
+    {
+      "symbol": "BHARATCOAL",
+      "error": "only 229 candles"
+    },
+    {
+      "symbol": "GROWW",
+      "error": "only 275 candles"
+    },
+    {
+      "symbol": "CANHLIFE",
+      "error": "only 291 candles"
+    },
+    {
+      "symbol": "CMPDI",
+      "error": "only 181 candles"
+    },
+    {
+      "symbol": "CLEANMAX",
+      "error": "only 199 candles"
+    },
+    {
+      "symbol": "EMMVEE",
+      "error": "only 271 candles"
+    },
+    {
+      "symbol": "FRACTAL",
+      "error": "only 209 candles"
+    },
+    {
+      "symbol": "HDBFS",
+      "error": "only 365 candles"
+    },
+    {
+      "symbol": "HEXT",
+      "error": "only 453 candles"
+    },
+    {
+      "symbol": "ICICIAMC",
+      "error": "only 248 candles"
+    },
+    {
+      "symbol": "ITCHOTELS",
+      "error": "only 469 candles"
+    },
+    {
+      "symbol": "IGIL",
+      "error": "only 496 candles"
+    },
+    {
+      "symbol": "IKS",
+      "error": "only 497 candles"
+    },
+    {
+      "symbol": "JSWCEMENT",
+      "error": "only 334 candles"
+    },
+    {
+      "symbol": "JAINREC",
+      "error": "only 302 candles"
+    },
+    {
+      "symbol": "LGEINDIA",
+      "error": "only 294 candles"
+    },
+    {
+      "symbol": "LENSKART",
+      "error": "only 277 candles"
+    },
+    {
+      "symbol": "MEESHO",
+      "error": "only 255 candles"
+    },
+    {
+      "symbol": "ONESOURCE",
+      "error": "only 472 candles"
+    },
+    {
+      "symbol": "PWL",
+      "error": "only 271 candles"
+    },
+    {
+      "symbol": "PINELABS",
+      "error": "only 273 candles"
+    },
+    {
+      "symbol": "PIRAMALFIN",
+      "error": "only 278 candles"
+    },
+    {
+      "symbol": "RUBICON",
+      "error": "only 292 candles"
+    },
+    {
+      "symbol": "SAILIFE",
+      "error": "only 498 candles"
+    },
+    {
+      "symbol": "ENRIN",
+      "error": "only 374 candles"
+    },
+    {
+      "symbol": "TATACAP",
+      "error": "only 295 candles"
+    },
+    {
+      "symbol": "TMCV",
+      "error": "only 275 candles"
+    },
+    {
+      "symbol": "TENNIND",
+      "error": "only 270 candles"
+    },
+    {
+      "symbol": "URBANCO",
+      "error": "only 312 candles"
+    },
+    {
+      "symbol": "VAML",
+      "error": "only 131 candles"
+    },
+    {
+      "symbol": "VISL",
+      "error": "only 131 candles"
+    },
+    {
+      "symbol": "VOGL",
+      "error": "only 131 candles"
+    },
+    {
+      "symbol": "VEDPOWER",
+      "error": "only 131 candles"
+    },
+    {
+      "symbol": "VMM",
+      "error": "only 498 candles"
+    }
+  ]
 }
