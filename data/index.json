@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "latest_market_date": "2026-12-23",
-  "generated_at_utc": "2026-12-24T06:35:20.169648+00:00",
+  "latest_market_date": "2026-12-24",
+  "generated_at_utc": "2026-12-25T20:37:36.385160+00:00",
   "universe": "nifty500",
   "model": "internal/lgbm-reg-rank",
   "primary_model_id": "lgbm-5d",
   "pred_len": 5,
-  "elapsed_seconds": 330.16,
+  "elapsed_seconds": 319.18,
   "devices": [
     "cuda:0",
     "cuda:1"
@@ -15,41 +15,41 @@
     "total_stocks": 457,
     "bullish_count": 225,
     "bearish_count": 231,
-    "avg_pred_return_pct": -0.15,
+    "avg_pred_return_pct": -0.16,
     "top_gainers": [
-      "WOCKPHARMA",
       "LAURUSLABS",
-      "PREMIERENE",
+      "WOCKPHARMA",
       "RRKABEL",
-      "WAAREEENER"
+      "EMCURE",
+      "TECHM"
     ],
     "top_losers": [
       "HEGAM",
-      "OLAELEC",
-      "SWIGGY",
       "SJVN",
-      "AVANTIFEED"
+      "SWIGGY",
+      "CGCL",
+      "OLAELEC"
     ]
   },
   "consensus_summary": {
     "total_stocks": 457,
-    "bullish_count": 228,
-    "bearish_count": 228,
-    "unanimous_count": 190,
-    "avg_pred_return_pct": -0.07,
+    "bullish_count": 234,
+    "bearish_count": 223,
+    "unanimous_count": 186,
+    "avg_pred_return_pct": -0.08,
     "top_gainers": [
       "LAURUSLABS",
-      "TEGA",
-      "GAIL",
+      "NH",
       "DRREDDY",
-      "NAVINFLUOR"
+      "GAIL",
+      "GLAND"
     ],
     "top_losers": [
       "SJVN",
       "BLS",
-      "AVANTIFEED",
-      "BBOX",
-      "MTARTECH"
+      "JBMA",
+      "HEGAM",
+      "JUBLINGREA"
     ]
   },
   "consensus_calibration": {
@@ -61,17 +61,17 @@
       "chronos-3-base"
     ],
     "weights": {
-      "lgbm-5d": 0.333,
-      "lgbm-3d": 0.3335,
-      "chronos-3-small": 0.1814,
-      "chronos-3-base": 0.1521
+      "lgbm-5d": 0.3361,
+      "lgbm-3d": 0.3322,
+      "chronos-3-small": 0.1816,
+      "chronos-3-base": 0.1501
     },
     "pruned_models": [],
     "gate": {
       "min_settled_dates": 5,
       "min_mean_ic": 0.02,
       "min_ic_t": 1.5,
-      "as_of_before_date": "2026-12-23"
+      "as_of_before_date": "2026-12-24"
     },
     "smoothing": {
       "enabled": true,
@@ -80,10 +80,10 @@
         "lgbm-3d",
         "lgbm-5d"
       ],
-      "prior_date": "2026-12-22",
+      "prior_date": "2026-12-23",
       "smoothed_counts": {
-        "lgbm-3d": 456,
-        "lgbm-5d": 456
+        "lgbm-3d": 457,
+        "lgbm-5d": 457
       }
     }
   },
@@ -96,25 +96,25 @@
       "type": "quantile",
       "path": "data/models/lgbm-5d/latest.json",
       "history_prefix": "data/models/lgbm-5d/history",
-      "elapsed_seconds": 48.5,
+      "elapsed_seconds": 43.62,
       "summary": {
         "total_stocks": 457,
         "bullish_count": 225,
         "bearish_count": 231,
-        "avg_pred_return_pct": -0.15,
+        "avg_pred_return_pct": -0.16,
         "top_gainers": [
-          "WOCKPHARMA",
           "LAURUSLABS",
-          "PREMIERENE",
+          "WOCKPHARMA",
           "RRKABEL",
-          "WAAREEENER"
+          "EMCURE",
+          "TECHM"
         ],
         "top_losers": [
           "HEGAM",
-          "OLAELEC",
-          "SWIGGY",
           "SJVN",
-          "AVANTIFEED"
+          "SWIGGY",
+          "CGCL",
+          "OLAELEC"
         ]
       }
     },
@@ -125,25 +125,25 @@
       "type": "quantile",
       "path": "data/models/lgbm-3d/latest.json",
       "history_prefix": "data/models/lgbm-3d/history",
-      "elapsed_seconds": 49.75,
+      "elapsed_seconds": 64.7,
       "summary": {
         "total_stocks": 457,
-        "bullish_count": 227,
-        "bearish_count": 229,
-        "avg_pred_return_pct": -0.15,
+        "bullish_count": 229,
+        "bearish_count": 228,
+        "avg_pred_return_pct": -0.16,
         "top_gainers": [
           "LAURUSLABS",
+          "TECHM",
           "WOCKPHARMA",
-          "CUPID",
-          "VIJAYA",
-          "FINCABLES"
+          "FINCABLES",
+          "DRREDDY"
         ],
         "top_losers": [
           "HEGAM",
-          "OLAELEC",
-          "SWIGGY",
           "SJVN",
-          "BOSCHLTD"
+          "BOSCHLTD",
+          "OLAELEC",
+          "SWIGGY"
         ]
       }
     },
@@ -154,24 +154,24 @@
       "type": "quantile",
       "path": "data/models/chronos-3-small/latest.json",
       "history_prefix": "data/models/chronos-3-small/history",
-      "elapsed_seconds": 22.52,
+      "elapsed_seconds": 18.71,
       "summary": {
         "total_stocks": 457,
-        "bullish_count": 159,
-        "bearish_count": 292,
-        "avg_pred_return_pct": -0.17,
+        "bullish_count": 122,
+        "bearish_count": 329,
+        "avg_pred_return_pct": -0.32,
         "top_gainers": [
           "CGCL",
-          "IIFL",
           "CUPID",
-          "WAAREEENER",
-          "ANURAS"
+          "CARTRADE",
+          "USHAMART",
+          "IIFL"
         ],
         "top_losers": [
           "SJVN",
           "JBMA",
-          "OLECTRA",
-          "KEC",
+          "JUBLINGREA",
+          "MMTC",
           "BLS"
         ]
       }
@@ -183,33 +183,34 @@
       "type": "quantile",
       "path": "data/models/chronos-3-base/latest.json",
       "history_prefix": "data/models/chronos-3-base/history",
-      "elapsed_seconds": 38.06,
+      "elapsed_seconds": 38.76,
       "summary": {
         "total_stocks": 457,
-        "bullish_count": 171,
-        "bearish_count": 279,
-        "avg_pred_return_pct": -0.22,
+        "bullish_count": 151,
+        "bearish_count": 302,
+        "avg_pred_return_pct": -0.28,
         "top_gainers": [
           "CGCL",
           "IIFL",
-          "POLYCAB",
-          "ZFCVINDIA",
-          "INOXINDIA"
+          "SAGILITY",
+          "ASTRAL",
+          "INDUSTOWER"
         ],
         "top_losers": [
           "SJVN",
-          "BOSCHLTD",
+          "JUBLINGREA",
           "JBMA",
-          "OLECTRA",
-          "BLS"
+          "BOSCHLTD",
+          "RPOWER"
         ]
       }
     }
   ],
   "model_errors": {},
   "latest_path": "data/latest.json",
-  "history_count": 97,
+  "history_count": 98,
   "history_dates": [
+    "2026-12-24",
     "2026-12-23",
     "2026-12-22",
     "2026-12-21",
@@ -298,27 +299,26 @@
     "2026-08-20",
     "2026-08-19",
     "2026-08-18",
-    "2026-08-17",
-    "2026-08-14"
+    "2026-08-17"
   ],
   "regime": {
-    "label": "Sideways",
-    "tone": "neutral",
-    "score": 0,
-    "as_of": "2026-12-23",
+    "label": "Weak Bullish",
+    "tone": "bullish",
+    "score": 1,
+    "as_of": "2026-12-24",
     "nifty50": {
-      "close": 25526.0,
-      "ema50": 25018.21,
-      "ema200": 24535.24,
-      "vs_ema50_pct": 2.03,
-      "vs_ema200_pct": 4.04
+      "close": 25280.4,
+      "ema50": 25028.5,
+      "ema200": 24544.78,
+      "vs_ema50_pct": 1.01,
+      "vs_ema200_pct": 3.0
     },
     "breadth": {
-      "pct_advancing": 23.8,
-      "pct_above_ema50": 39.6
+      "pct_advancing": 58.3,
+      "pct_above_ema50": 40.3
     },
     "volatility": {
-      "median_atr20_pct": 3.14,
+      "median_atr20_pct": 3.09,
       "label": "High"
     }
   }
